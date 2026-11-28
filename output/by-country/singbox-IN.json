@@ -22,8 +22,7 @@
         "🇮🇳 印度 (India) 08 - xiaohe",
         "🇮🇳 印度 (India) 09 - xiaohe",
         "🇮🇳 印度 (India) 10 - xiaohe",
-        "🇮🇳 印度 (India) 11 - xiaohe",
-        "🇮🇳 印度 (India) 12 - xiaohe"
+        "🇮🇳 印度 (India) 11 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -39,20 +38,14 @@
       "tag": "🇮🇳 印度 (India) 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "43.174.195.1",
-      "port": 443,
-      "uuid": "24916ad0-847d-4522-9e17-f4347dee57fd",
+      "server": "13.140.56.100",
+      "port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "kv.074167.xyz",
-        "insecure": true,
-        "client_fingerprint": null
-      },
       "ws": {
-        "path": "/",
+        "path": "/vless",
         "headers": {
-          "Host": "kv.074167.xyz"
+          "Host": "13.140.56.100"
         }
       }
     },
@@ -60,28 +53,7 @@
       "tag": "🇮🇳 印度 (India) 02 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "147.93.171.8",
-      "port": 8443,
-      "uuid": "591e7de6-f2dd-4ff9-ae21-8e00d5affa2a",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "147-93-171-8.sslip.io",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/vpn-live",
-        "headers": {
-          "Host": "147-93-171-8.sslip.io"
-        }
-      }
-    },
-    {
-      "tag": "🇮🇳 印度 (India) 03 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "178.212.35.198",
+      "server": "in.smrtai.top",
       "port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "flow": "",
@@ -89,10 +61,25 @@
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "insecure": true,
-        "client_fingerprint": "chrome",
+        "client_fingerprint": "random",
         "reality": true,
         "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
         "short_id": ""
+      }
+    },
+    {
+      "tag": "🇮🇳 印度 (India) 03 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "13.140.56.100",
+      "port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "flow": "",
+      "ws": {
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
       }
     },
     {
@@ -129,18 +116,15 @@
       "tag": "🇮🇳 印度 (India) 06 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "178.212.35.198",
-      "port": 443,
-      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
+      "server": "13.140.56.100",
+      "port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
-        "short_id": ""
+      "ws": {
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
       }
     },
     {
@@ -162,7 +146,7 @@
       "tag": "🇮🇳 印度 (India) 08 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "in.smrtai.top",
+      "server": "178.212.35.198",
       "port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "flow": "",
@@ -170,7 +154,7 @@
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "insecure": true,
-        "client_fingerprint": "random",
+        "client_fingerprint": "firefox",
         "reality": true,
         "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
         "short_id": ""
@@ -180,34 +164,22 @@
       "tag": "🇮🇳 印度 (India) 09 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "13.140.56.100",
-      "port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "server": "178.212.35.198",
+      "port": 443,
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "flow": "",
-      "ws": {
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+        "short_id": ""
       }
     },
     {
       "tag": "🇮🇳 印度 (India) 10 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "13.140.56.100",
-      "port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "flow": "",
-      "ws": {
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
-      }
-    },
-    {
-      "tag": "🇮🇳 印度 (India) 11 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "in.smrtai.top",
@@ -225,17 +197,23 @@
       }
     },
     {
-      "tag": "🇮🇳 印度 (India) 12 - xiaohe",
+      "tag": "🇮🇳 印度 (India) 11 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "13.140.56.100",
-      "port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "server": "147.93.171.8",
+      "port": 8443,
+      "uuid": "591e7de6-f2dd-4ff9-ae21-8e00d5affa2a",
       "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "147-93-171-8.sslip.io",
+        "insecure": true,
+        "client_fingerprint": null
+      },
       "ws": {
-        "path": "/vless",
+        "path": "/vpn-live",
         "headers": {
-          "Host": "13.140.56.100"
+          "Host": "147-93-171-8.sslip.io"
         }
       }
     }

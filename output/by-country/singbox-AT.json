@@ -14,8 +14,7 @@
       "outbounds": [
         "🇦🇹 AT 01 - xiaohe",
         "🇦🇹 AT 02 - xiaohe",
-        "🇦🇹 AT 03 - xiaohe",
-        "🇦🇹 AT 04 - xiaohe"
+        "🇦🇹 AT 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -53,27 +52,6 @@
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇦🇹 AT 04 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "172.67.199.12",
-      "port": 443,
-      "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "ancient-haze-d203.vpnetwork3567.workers.dev",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "ancient-haze-d203.vpnetwork3567.workers.dev"
-        }
-      }
     }
   ]
 }
