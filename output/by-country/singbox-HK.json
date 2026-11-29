@@ -29,32 +29,28 @@
     {
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "156.245.232.239",
-      "port": 35043,
-      "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a",
-      "alterId": 0,
-      "security": "auto",
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "156.245.232.239"
-        }
-      }
+      "type": "shadowsocks",
+      "server": "27.124.5.86",
+      "port": 8388,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A="
     },
     {
       "tag": "🇭🇰 中国香港 (Hong Kong) 02 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "136.148.83.71",
+      "server": "210.0.244.192",
       "port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "uuid": "e94942af-e33f-4b1b-8b36-c1a8518d71c3",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "wccfu-ru-79dc.my-fade.cloud",
+        "server_name": "cloudflare.com",
         "insecure": true,
-        "client_fingerprint": null
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw",
+        "short_id": ""
       }
     },
     {
