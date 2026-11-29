@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇪🇪 EE 01 - xiaohe",
+        "🇪🇪 EE 02 - xiaohe"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    },
+    {
+      "tag": "🇪🇪 EE 01 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "82.202.182.12",
+      "port": 5269,
+      "uuid": "0d4807a7-260b-4d66-a71e-5e793c46c66e",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "max.ru",
+        "insecure": true,
+        "client_fingerprint": "qq",
+        "reality": true,
+        "public_key": "dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇪🇪 EE 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "82.202.182.32",
+      "port": 5269,
+      "uuid": "0d4807a7-260b-4d66-a71e-5e793c46c66e",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "max.ru",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA",
+        "short_id": ""
+      }
+    }
+  ]
+}
