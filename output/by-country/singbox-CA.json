@@ -58,7 +58,9 @@
         "🇨🇦 加拿大 (Canada) 44 - xiaohe",
         "🇨🇦 加拿大 (Canada) 45 - xiaohe",
         "🇨🇦 加拿大 (Canada) 46 - xiaohe",
-        "🇨🇦 加拿大 (Canada) 47 - xiaohe"
+        "🇨🇦 加拿大 (Canada) 47 - xiaohe",
+        "🇨🇦 加拿大 (Canada) 48 - xiaohe",
+        "🇨🇦 加拿大 (Canada) 49 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -74,19 +76,19 @@
       "tag": "🇨🇦 加拿大 (Canada) 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "51.222.136.236",
-      "port": 8882,
+      "server": "51.222.12.127",
+      "port": 445,
       "method": "aes-256-gcm",
-      "password": "kDWvXYZoTBcGkC4"
+      "password": "zDNVedRFPQexG9v"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 02 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "51.79.85.185",
-      "port": 8118,
+      "server": "184.107.106.77",
+      "port": 8388,
       "method": "aes-256-gcm",
-      "password": "cdBIDV42DCwnfIN"
+      "password": "itzvpn@321"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 03 - xiaohe",
@@ -111,12 +113,17 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 05 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "23.162.200.198",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "vless",
+      "server": "66.163.113.9",
+      "port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "kuruish.org",
+        "insecure": true,
+        "client_fingerprint": null
+      }
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 06 - xiaohe",
@@ -141,27 +148,6 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 08 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "148.113.196.75",
-      "port": 8443,
-      "uuid": "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "ov-canada1.09vpn.com",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/vless/",
-        "headers": {
-          "Host": "148.113.196.75"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 09 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "23.162.200.198",
       "port": 18000,
@@ -170,16 +156,16 @@
       "security": "auto"
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 10 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 09 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "184.107.106.77",
+      "server": "192.99.151.230",
       "port": 8388,
       "method": "aes-256-gcm",
       "password": "itzvpn@321"
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 11 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 10 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "134.195.196.211",
@@ -189,13 +175,23 @@
       "security": "auto"
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 12 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 11 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "149.22.95.183",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
+      "server": "51.79.85.185",
+      "port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 12 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "134.195.196.211",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 13 - xiaohe",
@@ -221,7 +217,7 @@
       "tag": "🇨🇦 加拿大 (Canada) 15 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "134.195.196.211",
+      "server": "23.162.200.198",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
@@ -230,17 +226,18 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 16 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "51.222.141.125",
-      "port": 445,
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
+      "type": "vmess",
+      "server": "23.162.200.198",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 17 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "134.195.196.211",
+      "server": "23.162.200.198",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
@@ -250,7 +247,7 @@
       "tag": "🇨🇦 加拿大 (Canada) 18 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "23.162.200.198",
+      "server": "134.195.196.211",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
@@ -259,12 +256,11 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 19 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "23.162.200.198",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "shadowsocks",
+      "server": "51.222.136.236",
+      "port": 8882,
+      "method": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 20 - xiaohe",
@@ -289,11 +285,17 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 22 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "51.222.155.113",
-      "port": 5601,
-      "method": "aes-256-gcm",
-      "password": "Y6R9pAtvxxzmGC"
+      "type": "vless",
+      "server": "66.163.113.9",
+      "port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "kuruish.org",
+        "insecure": true,
+        "client_fingerprint": null
+      }
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 23 - xiaohe",
@@ -319,7 +321,7 @@
       "tag": "🇨🇦 加拿大 (Canada) 25 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "23.162.200.198",
+      "server": "134.195.196.211",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
@@ -338,27 +340,27 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 27 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "184.107.106.78",
+      "port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 28 - xiaohe",
+      "udp": true,
       "type": "vmess",
-      "server": "134.195.196.211",
+      "server": "23.162.200.198",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
       "security": "auto"
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 28 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "51.222.12.127",
-      "port": 445,
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
-    },
-    {
       "tag": "🇨🇦 加拿大 (Canada) 29 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "134.195.196.211",
+      "server": "23.162.200.198",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
@@ -377,26 +379,22 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 31 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "184.107.106.78",
-      "port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "type": "vmess",
+      "server": "134.195.196.211",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 32 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "66.163.113.9",
-      "port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org",
-        "insecure": true,
-        "client_fingerprint": null
-      }
+      "type": "vmess",
+      "server": "23.162.200.198",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 33 - xiaohe",
@@ -421,6 +419,15 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 35 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "51.222.200.165",
+      "port": 5000,
+      "method": "aes-256-gcm",
+      "password": "Y6R9pAtvxxzmGC"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 36 - xiaohe",
+      "udp": true,
       "type": "vmess",
       "server": "134.195.196.211",
       "port": 18000,
@@ -429,42 +436,32 @@
       "security": "auto"
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 36 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 37 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "23.162.200.198",
+      "server": "134.195.196.211",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
       "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 37 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "192.99.151.230",
-      "port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 38 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "51.222.12.127",
-      "port": 445,
+      "server": "51.79.49.116",
+      "port": 8882,
       "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
+      "password": "kDWvXYZoTBcGkC4"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 39 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "23.162.200.198",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "shadowsocks",
+      "server": "51.222.141.125",
+      "port": 445,
+      "method": "aes-256-gcm",
+      "password": "zDNVedRFPQexG9v"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 40 - xiaohe",
@@ -479,18 +476,17 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 41 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "shadowsocks",
+      "server": "51.222.12.127",
+      "port": 445,
+      "method": "aes-256-gcm",
+      "password": "zDNVedRFPQexG9v"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 42 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "23.162.200.198",
+      "server": "134.195.196.211",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
@@ -509,25 +505,14 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 44 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "shadowsocks",
+      "server": "51.222.155.113",
+      "port": 5601,
+      "method": "aes-256-gcm",
+      "password": "Y6R9pAtvxxzmGC"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 45 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 46 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "23.162.200.198",
@@ -537,10 +522,51 @@
       "security": "auto"
     },
     {
+      "tag": "🇨🇦 加拿大 (Canada) 46 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "148.113.196.75",
+      "port": 8443,
+      "uuid": "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "ov-canada1.09vpn.com",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/vless/",
+        "headers": {
+          "Host": "148.113.196.75"
+        }
+      }
+    },
+    {
       "tag": "🇨🇦 加拿大 (Canada) 47 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "134.195.196.211",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 48 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "134.195.196.211",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 49 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "23.162.200.198",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
