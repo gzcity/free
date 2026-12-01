@@ -22,7 +22,17 @@
         "🇰🇷 韩国 (South Korea) 08 - xiaohe",
         "🇰🇷 韩国 (South Korea) 09 - xiaohe",
         "🇰🇷 韩国 (South Korea) 10 - xiaohe",
-        "🇰🇷 韩国 (South Korea) 11 - xiaohe"
+        "🇰🇷 韩国 (South Korea) 11 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 12 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 13 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 14 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 15 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 16 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 17 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 18 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 19 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 20 - xiaohe",
+        "🇰🇷 韩国 (South Korea) 21 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -53,39 +63,37 @@
       "tag": "🇰🇷 韩国 (South Korea) 02 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "152.69.226.63",
-      "port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "server": "151.245.106.49",
+      "port": 2053,
+      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
       "flow": "",
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
-        }
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
+        "short_id": ""
       }
     },
     {
       "tag": "🇰🇷 韩国 (South Korea) 03 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "152.69.226.63",
-      "port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "flow": "",
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
-        }
-      }
+      "type": "vmess",
+      "server": "140.238.2.250",
+      "port": 443,
+      "uuid": "41a7089a-040b-4538-8b8d-010902405bde",
+      "alterId": 0,
+      "security": "auto"
     },
     {
       "tag": "🇰🇷 韩国 (South Korea) 04 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "129.154.61.196",
-      "port": 800,
-      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
+      "server": "140.238.2.250",
+      "port": 443,
+      "uuid": "41a7089a-040b-4538-8b8d-010902405bde",
       "alterId": 0,
       "security": "auto"
     },
@@ -93,20 +101,20 @@
       "tag": "🇰🇷 韩国 (South Korea) 05 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "43.164.191.170",
+      "server": "162.159.135.234",
       "port": 443,
-      "uuid": "db906786-8c49-4b17-9182-cea680ef954d",
+      "uuid": "0e0582c8-4a9a-48eb-b877-b463a6ec38f1",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "krd.80782636.xyz",
+        "server_name": "realistic-artist-settled-ladder.trycloudflare.com",
         "insecure": true,
         "client_fingerprint": null
       },
       "ws": {
-        "path": "/kw7x2mq9",
+        "path": "/vl-0e0582c8",
         "headers": {
-          "Host": "krd.80782636.xyz"
+          "Host": "realistic-artist-settled-ladder.trycloudflare.com"
         }
       }
     },
@@ -123,27 +131,30 @@
     {
       "tag": "🇰🇷 韩国 (South Korea) 07 - xiaohe",
       "udp": true,
+      "type": "vless",
+      "server": "151.245.106.49",
+      "port": 2053,
+      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 08 - xiaohe",
+      "udp": true,
       "type": "vmess",
       "server": "140.238.2.250",
       "port": 443,
       "uuid": "41a7089a-040b-4538-8b8d-010902405bde",
       "alterId": 0,
       "security": "auto"
-    },
-    {
-      "tag": "🇰🇷 韩国 (South Korea) 08 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "152.69.226.63",
-      "port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "flow": "",
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
-        }
-      }
     },
     {
       "tag": "🇰🇷 韩国 (South Korea) 09 - xiaohe",
@@ -157,6 +168,15 @@
     {
       "tag": "🇰🇷 韩国 (South Korea) 10 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "211.233.33.228",
+      "port": 8388,
+      "method": "aes-256-gcm",
+      "password": "qpowi_vip_tunnel_2026_secure"
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 11 - xiaohe",
+      "udp": true,
       "type": "vless",
       "server": "152.69.226.63",
       "port": 25555,
@@ -170,7 +190,132 @@
       }
     },
     {
-      "tag": "🇰🇷 韩国 (South Korea) 11 - xiaohe",
+      "tag": "🇰🇷 韩国 (South Korea) 12 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "152.69.226.63",
+      "port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "flow": "",
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "152.69.226.63"
+        }
+      }
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 13 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "152.69.226.63",
+      "port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "flow": "",
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "152.69.226.63"
+        }
+      }
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 14 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "152.69.226.63",
+      "port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "flow": "",
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "152.69.226.63"
+        }
+      }
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 15 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "152.69.226.63",
+      "port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "flow": "",
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "152.69.226.63"
+        }
+      }
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 16 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "152.69.226.63",
+      "port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "flow": "",
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "152.69.226.63"
+        }
+      }
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 17 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "146.56.112.110",
+      "port": 8888,
+      "uuid": "e7c302f3-90d6-42dd-9d7d-94a3683a3707",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 18 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "43.203.223.135",
+      "port": 8443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 19 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "129.154.61.196",
+      "port": 800,
+      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 20 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "162.159.130.234",
+      "port": 443,
+      "uuid": "0e0582c8-4a9a-48eb-b877-b463a6ec38f1",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "realistic-artist-settled-ladder.trycloudflare.com",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/vl-0e0582c8",
+        "headers": {
+          "Host": "realistic-artist-settled-ladder.trycloudflare.com"
+        }
+      }
+    },
+    {
+      "tag": "🇰🇷 韩国 (South Korea) 21 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "152.69.226.63",

@@ -30,74 +30,59 @@
     {
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "saas.sin.fan",
-      "port": 443,
-      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "vp22.1145678.xyz",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/playlist",
-        "headers": {
-          "Host": "vp22.1145678.xyz"
-        }
-      }
+      "type": "shadowsocks",
+      "server": "194.87.69.12",
+      "port": 18443,
+      "method": "aes-256-gcm",
+      "password": "5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe"
     },
     {
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "104.18.20.69",
+      "server": "193.41.86.1",
       "port": 443,
-      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "freeceshi6.frii.site",
+        "server_name": "193.41.86.1",
         "insecure": true,
         "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "headers": {
-          "Host": "freeceshi6.frii.site"
-        }
       }
     },
     {
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "172.66.47.74",
-      "port": 2083,
-      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
+      "server": "164.37.224.51",
+      "port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "freeceshi6.frii.site",
+        "server_name": "5d0319t.nl7.h1clayd.click",
         "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "freeceshi6.frii.site"
-        }
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+        "short_id": ""
       }
     },
     {
       "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "194.87.69.12",
-      "port": 18443,
-      "method": "aes-256-gcm",
-      "password": "5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe"
+      "type": "vless",
+      "server": "193.41.86.1",
+      "port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "193.41.86.1",
+        "insecure": true,
+        "client_fingerprint": null
+      }
     }
   ]
 }

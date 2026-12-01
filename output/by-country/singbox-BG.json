@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇦 SA 01 - xiaohe"
+        "🇧🇬 BG 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,17 +25,23 @@
       "tag": "block"
     },
     {
-      "tag": "🇸🇦 SA 01 - xiaohe",
+      "tag": "🇧🇬 BG 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "platform128.golnamakcert.top",
-      "port": 80,
-      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
+      "server": "213.183.53.49",
+      "port": 8465,
+      "uuid": "9708a7c5-cf08-454c-bde8-c2100d854b56",
       "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "packs.plumstatic.com",
+        "insecure": true,
+        "client_fingerprint": null
+      },
       "ws": {
-        "path": "/platform128",
+        "path": "/ws",
         "headers": {
-          "Host": "platform128.halalkhor.info"
+          "Host": "213.183.53.49"
         }
       }
     }

@@ -12,7 +12,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 TH 01 - xiaohe"
+        "🇹🇭 TH 01 - xiaohe",
+        "🇹🇭 TH 02 - xiaohe",
+        "🇹🇭 TH 03 - xiaohe",
+        "🇹🇭 TH 04 - xiaohe",
+        "🇹🇭 TH 05 - xiaohe",
+        "🇹🇭 TH 06 - xiaohe",
+        "🇹🇭 TH 07 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -33,6 +39,75 @@
       "uuid": "9b76bc31-17a5-4454-934a-8d5fb602cd70",
       "alterId": 0,
       "security": "auto"
+    },
+    {
+      "tag": "🇹🇭 TH 02 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "119.46.51.45",
+      "port": 37515,
+      "uuid": "9b76bc31-17a5-4454-934a-8d5fb602cd70",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇹🇭 TH 03 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "119.46.51.45",
+      "port": 37515,
+      "uuid": "9b76bc31-17a5-4454-934a-8d5fb602cd70",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇹🇭 TH 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "119.46.51.45",
+      "port": 37515,
+      "uuid": "9b76bc31-17a5-4454-934a-8d5fb602cd70",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇹🇭 TH 05 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "188.114.97.1",
+      "port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "orc.a56.me",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/cdnws",
+        "headers": {
+          "Host": "orc.a56.me"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇭 TH 06 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "th-xi.giize.com",
+      "port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "7y5p39w3q87ndmj8"
+    },
+    {
+      "tag": "🇹🇭 TH 07 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "45.144.164.241",
+      "port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ilo6o4xrzbcphakg"
     }
   ]
 }

@@ -12,7 +12,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -28,10 +30,46 @@
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "107.181.155.27",
+      "server": "tr.subscriptionservice.ir",
       "port": 2089,
       "method": "chacha20-ietf-poly1305",
-      "password": "lZZzfo1mqH7PqnloAogdi2XBhlgiofMy"
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+    },
+    {
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "188.132.174.62",
+      "port": 42238,
+      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+      "flow": "",
+      "ws": {
+        "path": "/websocket",
+        "headers": {
+          "Host": "188.132.174.62"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "104.239.72.115",
+      "port": 443,
+      "uuid": "50414e45-4c5f-5a45-5553-280b0a7588b1",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "2rzim6eyu4cs.eizekdesu9es.workers.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/stream/PANEL_ZEUS/280b0a7588b1/loc-3",
+        "headers": {
+          "Host": "2rzim6eyu4cs.eizekdesu9es.workers.dev"
+        }
+      }
     }
   ]
 }
