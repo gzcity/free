@@ -15,9 +15,7 @@
         "🇸🇨 SC 01 - xiaohe",
         "🇸🇨 SC 02 - xiaohe",
         "🇸🇨 SC 03 - xiaohe",
-        "🇸🇨 SC 04 - xiaohe",
-        "🇸🇨 SC 05 - xiaohe",
-        "🇸🇨 SC 06 - xiaohe"
+        "🇸🇨 SC 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -32,21 +30,6 @@
     {
       "tag": "🇸🇨 SC 01 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "45.145.56.191",
-      "port": 443,
-      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇸🇨 SC 02 - xiaohe",
-      "udp": true,
       "type": "shadowsocks",
       "server": "45.207.207.25",
       "port": 443,
@@ -54,7 +37,7 @@
       "password": "gj1+XKulKV0nmw6IThckOkkJh5DSM7+C"
     },
     {
-      "tag": "🇸🇨 SC 03 - xiaohe",
+      "tag": "🇸🇨 SC 02 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "154.218.15.250",
@@ -75,37 +58,7 @@
       }
     },
     {
-      "tag": "🇸🇨 SC 04 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "185.126.67.30",
-      "port": 443,
-      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "de4.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇸🇨 SC 05 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "leviko-de5219.shopingggg.ir",
-      "port": 443,
-      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "de.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇸🇨 SC 06 - xiaohe",
+      "tag": "🇸🇨 SC 03 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "154.211.8.227",
@@ -123,6 +76,21 @@
         "headers": {
           "Host": "proxy-34l.pages.dev"
         }
+      }
+    },
+    {
+      "tag": "🇸🇨 SC 04 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "45.145.56.134",
+      "port": 443,
+      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "de5.omgcloud.ru",
+        "insecure": true,
+        "client_fingerprint": null
       }
     }
   ]

@@ -12,7 +12,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇱 IL 01 - xiaohe"
+        "🇮🇱 IL 01 - xiaohe",
+        "🇮🇱 IL 02 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -39,6 +40,24 @@
         "client_fingerprint": "chrome",
         "reality": true,
         "public_key": "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇮🇱 IL 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "196.196.148.247",
+      "port": 443,
+      "uuid": "d667b167-9fb1-46b9-a1fc-0893028bc8da",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "6bab49t.pl4.h1clayd.click",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8",
         "short_id": ""
       }
     }

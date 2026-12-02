@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 RO 01 - xiaohe"
+        "🇲🇽 MX 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,13 +25,14 @@
       "tag": "block"
     },
     {
-      "tag": "🇷🇴 RO 01 - xiaohe",
+      "tag": "🇲🇽 MX 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "82.152.132.211",
-      "port": 8044,
-      "method": "chacha20-ietf-poly1305",
-      "password": "k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q"
+      "type": "vmess",
+      "server": "38.60.224.173",
+      "port": 32153,
+      "uuid": "5cf1f470-3f70-4589-a2a4-4657ea3a1edf",
+      "alterId": 0,
+      "security": "auto"
     }
   ]
 }

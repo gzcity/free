@@ -6,43 +6,24 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - xiaohe
   type: vless
-  server: 164.37.224.51
+  server: 144.31.171.12
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 02 - xiaohe
-  type: vless
-  server: 104.20.50.208
-  port: 443
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: weikeduo.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.FR.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
+  servername: pl2.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇱 PL 01 - xiaohe
-  - 🇵🇱 PL 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇵🇱 PL 01 - xiaohe
-  - 🇵🇱 PL 02 - xiaohe
 rules:
 - MATCH,PROXIES

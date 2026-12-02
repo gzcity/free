@@ -27,22 +27,14 @@
     {
       "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "172.64.145.202",
-      "port": 2083,
-      "uuid": "d342d11e-d424-4583-b36e-524ab1f0afa4",
-      "flow": "",
+      "type": "trojan",
+      "server": "12.217.32.106",
+      "port": 443,
+      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
       "tls": {
         "enabled": true,
-        "server_name": "newwk1.f1w.de5.net",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "newwk1.f1w.de5.net"
-        }
+        "server_name": "a7x2a06a22.boredgamings.xyz",
+        "insecure": true
       }
     }
   ]

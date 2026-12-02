@@ -12,8 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 PL 01 - xiaohe",
-        "🇵🇱 PL 02 - xiaohe"
+        "🇵🇱 PL 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -29,39 +28,15 @@
       "tag": "🇵🇱 PL 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "164.37.224.51",
+      "server": "144.31.171.12",
       "port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "5d0319t.nl7.h1clayd.click",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇵🇱 PL 02 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "104.20.50.208",
-      "port": 443,
-      "uuid": "bedea47f-393b-4064-a80d-443ffb1b4e10",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "weikeduo.dpdns.org",
+        "server_name": "pl2.omgcloud.ru",
         "insecure": true,
         "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/pyip=ProxyIP.FR.CMLiussss.net",
-        "headers": {
-          "Host": "weikeduo.dpdns.org"
-        }
       }
     }
   ]
