@@ -12,7 +12,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 PL 01 - xiaohe"
+        "🇵🇱 PL 01 - xiaohe",
+        "🇵🇱 PL 02 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -26,6 +27,21 @@
     },
     {
       "tag": "🇵🇱 PL 01 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "144.31.171.12",
+      "port": 443,
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "insecure": true,
+        "client_fingerprint": null
+      }
+    },
+    {
+      "tag": "🇵🇱 PL 02 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "144.31.171.12",

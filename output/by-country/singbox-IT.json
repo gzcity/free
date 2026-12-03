@@ -13,7 +13,10 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇹 意大利 (Italy) 01 - xiaohe",
-        "🇮🇹 意大利 (Italy) 02 - xiaohe"
+        "🇮🇹 意大利 (Italy) 02 - xiaohe",
+        "🇮🇹 意大利 (Italy) 03 - xiaohe",
+        "🇮🇹 意大利 (Italy) 04 - xiaohe",
+        "🇮🇹 意大利 (Italy) 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -29,19 +32,67 @@
       "tag": "🇮🇹 意大利 (Italy) 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
+      "server": "57.131.27.21",
+      "port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "tag": "🇮🇹 意大利 (Italy) 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "4.232.64.201",
+      "port": 443,
+      "uuid": "5e610f80-fc6a-479d-8621-b672355b96a1",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "cf-1rm.pages.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/fp=chrome",
+        "headers": {
+          "Host": "cf-1rm.pages.dev"
+        }
+      }
+    },
+    {
+      "tag": "🇮🇹 意大利 (Italy) 03 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
       "server": "185.164.175.81",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇮🇹 意大利 (Italy) 02 - xiaohe",
+      "tag": "🇮🇹 意大利 (Italy) 04 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "57.131.38.163",
+      "port": 2053,
+      "uuid": "06184d34-c8c0-403b-9df7-f5cbd865650f",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇮🇹 意大利 (Italy) 05 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "57.131.27.21",
-      "port": 8388,
+      "server": "185.164.175.81",
+      "port": 19999,
       "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ]
 }
