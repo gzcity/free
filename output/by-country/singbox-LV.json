@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 EE 01 - xiaohe"
+        "🇱🇻 LV 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,24 +25,21 @@
       "tag": "block"
     },
     {
-      "tag": "🇪🇪 EE 01 - xiaohe",
+      "tag": "🇱🇻 LV 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "141.0.187.228",
-      "port": 2083,
-      "uuid": "71b9b927-f2bd-4443-bd61-85518410be69",
+      "server": "45.38.143.210",
+      "port": 30584,
+      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "speedtestmark.com",
+        "server_name": "m.vk.com",
         "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/vless-ws",
-        "headers": {
-          "Host": "141.0.187.228"
-        }
+        "client_fingerprint": "edge",
+        "reality": true,
+        "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
+        "short_id": ""
       }
     }
   ]

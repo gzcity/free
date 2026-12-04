@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 MX 01 - xiaohe"
+        "🇹🇭 TH 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,14 +25,19 @@
       "tag": "block"
     },
     {
-      "tag": "🇲🇽 MX 01 - xiaohe",
+      "tag": "🇹🇭 TH 01 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "38.60.224.173",
-      "port": 32153,
-      "uuid": "5cf1f470-3f70-4589-a2a4-4657ea3a1edf",
-      "alterId": 0,
-      "security": "auto"
+      "type": "vless",
+      "server": "aisplay.ais.co.th",
+      "port": 80,
+      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
+      "flow": "",
+      "ws": {
+        "path": "/zaya",
+        "headers": {
+          "Host": "d18hybc8il36ui.cloudfront.net"
+        }
+      }
     }
   ]
 }
