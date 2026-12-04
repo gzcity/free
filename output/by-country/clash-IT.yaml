@@ -11,37 +11,17 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 02 - xiaohe
-  type: vless
-  server: 91.98.102.195
-  port: 443
-  uuid: 93e81c90-4691-4012-85d1-1f04706f0da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: static.162.118.47.78.clients.your-server.de
-- name: 🇮🇹 意大利 (Italy) 03 - xiaohe
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇹 意大利 (Italy) 01 - xiaohe
-  - 🇮🇹 意大利 (Italy) 02 - xiaohe
-  - 🇮🇹 意大利 (Italy) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇹 意大利 (Italy) 01 - xiaohe
-  - 🇮🇹 意大利 (Italy) 02 - xiaohe
-  - 🇮🇹 意大利 (Italy) 03 - xiaohe
 rules:
 - MATCH,PROXIES

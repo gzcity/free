@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - xiaohe"
+        "🇷🇴 RO 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,17 +25,13 @@
       "tag": "block"
     },
     {
-      "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
+      "tag": "🇷🇴 RO 01 - xiaohe",
       "udp": true,
-      "type": "trojan",
-      "server": "12.217.32.106",
-      "port": 443,
-      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
-      "tls": {
-        "enabled": true,
-        "server_name": "a7x2a06a22.boredgamings.xyz",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "82.152.132.211",
+      "port": 8044,
+      "method": "chacha20-ietf-poly1305",
+      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
     }
   ]
 }

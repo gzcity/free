@@ -62,21 +62,23 @@
     {
       "tag": "🇸🇨 SC 03 - xiaohe",
       "udp": true,
-      "type": "trojan",
-      "server": "156.226.174.41",
-      "port": 8773,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "type": "vless",
+      "server": "45.145.56.134",
+      "port": 443,
+      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "t21.emnode.top",
-        "insecure": true
+        "server_name": "de5.omgcloud.ru",
+        "insecure": true,
+        "client_fingerprint": null
       }
     },
     {
       "tag": "🇸🇨 SC 04 - xiaohe",
       "udp": true,
       "type": "trojan",
-      "server": "t21.emnode.top",
+      "server": "156.226.174.41",
       "port": 8773,
       "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
       "tls": {
@@ -88,19 +90,6 @@
     {
       "tag": "🇸🇨 SC 05 - xiaohe",
       "udp": true,
-      "type": "trojan",
-      "server": "156.226.174.41",
-      "port": 3232,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
-      "tls": {
-        "enabled": true,
-        "server_name": "t29.emnode.top",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇨 SC 06 - xiaohe",
-      "udp": true,
       "type": "vless",
       "server": "45.145.56.134",
       "port": 443,
@@ -109,6 +98,21 @@
       "tls": {
         "enabled": true,
         "server_name": "de5.omgcloud.ru",
+        "insecure": true,
+        "client_fingerprint": null
+      }
+    },
+    {
+      "tag": "🇸🇨 SC 06 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "45.145.56.45",
+      "port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
         "insecure": true,
         "client_fingerprint": null
       }

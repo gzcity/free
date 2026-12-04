@@ -12,7 +12,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 TH 01 - xiaohe"
+        "🇹🇭 TH 01 - xiaohe",
+        "🇹🇭 TH 02 - xiaohe",
+        "🇹🇭 TH 03 - xiaohe",
+        "🇹🇭 TH 04 - xiaohe",
+        "🇹🇭 TH 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -26,6 +30,72 @@
     },
     {
       "tag": "🇹🇭 TH 01 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "aisplay.ais.co.th",
+      "port": 80,
+      "uuid": "75af387f-99c5-47a8-9f1b-1eb9703a5707",
+      "flow": "",
+      "ws": {
+        "path": "/pro",
+        "headers": {
+          "Host": "d3ovxdam53bl8f.cloudfront.net"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇭 TH 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "aisplay.ais.co.th",
+      "port": 80,
+      "uuid": "75af387f-99c5-47a8-9f1b-1eb9703a5707",
+      "flow": "",
+      "ws": {
+        "path": "/pro",
+        "headers": {
+          "Host": "d3ovxdam53bl8f.cloudfront.net"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇭 TH 03 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "aisplay.ais.co.th",
+      "port": 80,
+      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
+      "flow": "",
+      "ws": {
+        "path": "/zaya",
+        "headers": {
+          "Host": "d18hybc8il36ui.cloudfront.net"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇭 TH 04 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "188.114.97.1",
+      "port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "orc.a56.me",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/cdnws",
+        "headers": {
+          "Host": "orc.a56.me"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇭 TH 05 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "aisplay.ais.co.th",
