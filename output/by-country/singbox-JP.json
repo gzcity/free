@@ -78,7 +78,34 @@
         "🇯🇵 日本 (Japan) 64 - xiaohe",
         "🇯🇵 日本 (Japan) 65 - xiaohe",
         "🇯🇵 日本 (Japan) 66 - xiaohe",
-        "🇯🇵 日本 (Japan) 67 - xiaohe"
+        "🇯🇵 日本 (Japan) 67 - xiaohe",
+        "🇯🇵 日本 (Japan) 68 - xiaohe",
+        "🇯🇵 日本 (Japan) 69 - xiaohe",
+        "🇯🇵 日本 (Japan) 70 - xiaohe",
+        "🇯🇵 日本 (Japan) 71 - xiaohe",
+        "🇯🇵 日本 (Japan) 72 - xiaohe",
+        "🇯🇵 日本 (Japan) 73 - xiaohe",
+        "🇯🇵 日本 (Japan) 74 - xiaohe",
+        "🇯🇵 日本 (Japan) 75 - xiaohe",
+        "🇯🇵 日本 (Japan) 76 - xiaohe",
+        "🇯🇵 日本 (Japan) 77 - xiaohe",
+        "🇯🇵 日本 (Japan) 78 - xiaohe",
+        "🇯🇵 日本 (Japan) 79 - xiaohe",
+        "🇯🇵 日本 (Japan) 80 - xiaohe",
+        "🇯🇵 日本 (Japan) 81 - xiaohe",
+        "🇯🇵 日本 (Japan) 82 - xiaohe",
+        "🇯🇵 日本 (Japan) 83 - xiaohe",
+        "🇯🇵 日本 (Japan) 84 - xiaohe",
+        "🇯🇵 日本 (Japan) 85 - xiaohe",
+        "🇯🇵 日本 (Japan) 86 - xiaohe",
+        "🇯🇵 日本 (Japan) 87 - xiaohe",
+        "🇯🇵 日本 (Japan) 88 - xiaohe",
+        "🇯🇵 日本 (Japan) 89 - xiaohe",
+        "🇯🇵 日本 (Japan) 90 - xiaohe",
+        "🇯🇵 日本 (Japan) 91 - xiaohe",
+        "🇯🇵 日本 (Japan) 92 - xiaohe",
+        "🇯🇵 日本 (Japan) 93 - xiaohe",
+        "🇯🇵 日本 (Japan) 94 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -93,23 +120,112 @@
     {
       "tag": "🇯🇵 日本 (Japan) 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.9.151",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
+      "type": "vmess",
+      "server": "161.33.20.255",
+      "port": 8880,
+      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "/e0856508-d693-450a-a099-455091dc4f25-vm",
+        "headers": {
+          "Host": "161.33.20.255"
+        }
+      }
     },
     {
       "tag": "🇯🇵 日本 (Japan) 02 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "161.33.20.255",
+      "port": 8880,
+      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "e0856508-d693-450a-a099-455091dc4f25-vm",
+        "headers": {
+          "Host": "161.33.20.255"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 03 - xiaohe",
+      "udp": true,
       "type": "shadowsocks",
-      "server": "47.245.54.15",
+      "server": "8.216.0.168",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 03 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 04 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.8.135",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 05 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.209.249.205",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 06 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "62.106.70.68",
+      "port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 07 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "47.74.24.29",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 08 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.17.19",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 09 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.9.142",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 10 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "168.110.63.247",
@@ -125,73 +241,19 @@
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 04 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.9.41",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 05 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "jpa.123069.xyz",
-      "port": 53758,
-      "method": "aes-128-gcm",
-      "password": "Bwlqh7GcFB"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 06 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.4.158",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 07 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.3.160",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 08 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "47.74.24.29",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 09 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.18.170",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 10 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "47.74.0.207",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
       "tag": "🇯🇵 日本 (Japan) 11 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.7.10",
+      "port": 6666,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 12 - xiaohe",
+      "udp": true,
       "type": "vless",
-      "server": "104.19.33.25",
+      "server": "104.16.10.2",
       "port": 443,
       "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "flow": "",
@@ -202,20 +264,11 @@
         "client_fingerprint": null
       },
       "ws": {
-        "path": "tyxyws",
+        "path": "/tyxyws",
         "headers": {
           "Host": "jp3.yohototo.top"
         }
       }
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 12 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.9.154",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
     },
     {
       "tag": "🇯🇵 日本 (Japan) 13 - xiaohe",
@@ -237,105 +290,6 @@
       "tag": "🇯🇵 日本 (Japan) 14 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "168.138.43.75",
-      "port": 80,
-      "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
-      "alterId": 0,
-      "security": "auto",
-      "ws": {
-        "path": "/cctv13.m3u8",
-        "headers": {
-          "Host": "168.138.43.75"
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 15 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.5.230",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 16 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.17.19",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 17 - xiaohe",
-      "udp": true,
-      "type": "trojan",
-      "server": "jpk.wentibuxiaobuda.xyz",
-      "port": 9443,
-      "password": "gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs",
-      "tls": {
-        "enabled": true,
-        "server_name": "jpk.wentibuxiaobuda.xyz",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 18 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "47.74.49.154",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 19 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.18.189",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 20 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.8.84",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 21 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.8.185",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 22 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "161.33.20.255",
-      "port": 8880,
-      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
-      "alterId": 0,
-      "security": "auto",
-      "ws": {
-        "path": "/e0856508-d693-450a-a099-455091dc4f25-vm",
-        "headers": {
-          "Host": ""
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 23 - xiaohe",
-      "udp": true,
-      "type": "vmess",
       "server": "161.33.20.255",
       "port": 8880,
       "uuid": "e0856508-d693-450a-a099-455091dc4f25",
@@ -349,25 +303,85 @@
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 24 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 15 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "162.159.254.3",
+      "port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 16 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.18.167",
+      "server": "8.211.130.59",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 25 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 17 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.18.139",
+      "server": "8.209.197.190",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 26 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 18 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.10.204",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 19 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "84.22.150.39",
+      "port": 7443,
+      "uuid": "9d5cbb90-876b-448d-9874-27ab35bae6e7",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 20 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "47.245.42.226",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 21 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "168.110.63.247",
@@ -383,16 +397,25 @@
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 27 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 22 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.209.221.90",
+      "server": "47.74.0.207",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 28 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 23 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.18.189",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 24 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "84.247.155.196",
@@ -401,10 +424,53 @@
       "password": "3eOFeNssde7PYYMv"
     },
     {
+      "tag": "🇯🇵 日本 (Japan) 25 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.3.83",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 26 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "47.245.40.193",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 27 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.18.167",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 28 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "168.138.43.75",
+      "port": 80,
+      "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "/cctv13.m3u8",
+        "headers": {
+          "Host": "jp01.a0a.xyz"
+        }
+      }
+    },
+    {
       "tag": "🇯🇵 日本 (Japan) 29 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.7.48",
+      "server": "47.74.40.243",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
@@ -413,7 +479,7 @@
       "tag": "🇯🇵 日本 (Japan) 30 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.15.55",
+      "server": "8.209.249.190",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
@@ -421,33 +487,33 @@
     {
       "tag": "🇯🇵 日本 (Japan) 31 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "103.106.228.33",
-      "port": 17938,
-      "method": "aes-128-gcm",
-      "password": "2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 32 - xiaohe",
-      "udp": true,
       "type": "vmess",
-      "server": "161.33.20.255",
-      "port": 8880,
-      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
+      "server": "168.110.63.247",
+      "port": 8081,
+      "uuid": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
       "alterId": 0,
       "security": "auto",
       "ws": {
-        "path": "e0856508-d693-450a-a099-455091dc4f25-vm",
+        "path": "/vless",
         "headers": {
           "Host": ""
         }
       }
     },
     {
+      "tag": "🇯🇵 日本 (Japan) 32 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "a.xstupid.com",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "nz5ZH0UdJ3ETvoF48hSwtxbp"
+    },
+    {
       "tag": "🇯🇵 日本 (Japan) 33 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.6.19",
+      "server": "8.209.221.90",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
@@ -456,7 +522,7 @@
       "tag": "🇯🇵 日本 (Japan) 34 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.9.15",
+      "server": "47.74.17.125",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
@@ -464,21 +530,90 @@
     {
       "tag": "🇯🇵 日本 (Japan) 35 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.18.170",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 36 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.14.94",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 37 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "47.74.41.139",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 38 - xiaohe",
+      "udp": true,
       "type": "vmess",
-      "server": "161.33.20.255",
-      "port": 8880,
-      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
+      "server": "168.138.43.75",
+      "port": 80,
+      "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
       "alterId": 0,
       "security": "auto",
       "ws": {
-        "path": "e0856508-d693-450a-a099-455091dc4f25-vm",
+        "path": "/cctv13.m3u8",
         "headers": {
           "Host": ""
         }
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 36 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 39 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "57.129.130.57",
+      "port": 52014,
+      "uuid": "47ba5dc6-8961-48a0-8b54-f57ec524627a",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 40 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "104.21.219.160",
+      "port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 41 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "185.200.66.193",
@@ -499,7 +634,246 @@
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 37 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 42 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.9.154",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 43 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.8.84",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 44 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "168.110.63.247",
+      "port": 8081,
+      "uuid": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "/vless",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 45 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.209.236.164",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 46 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.15.55",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 47 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "104.16.10.72",
+      "port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 48 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.9.41",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 49 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.8.185",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 50 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.17.189",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 51 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.18.139",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 52 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.5.230",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 53 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "jpa.123069.xyz",
+      "port": 53758,
+      "method": "aes-128-gcm",
+      "password": "Bwlqh7GcFB"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 54 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.14.14",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 55 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.211.132.94",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 56 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.7.248",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 57 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "47.74.49.154",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 58 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "47.91.2.13",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 59 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "84.247.155.196",
+      "port": 443,
+      "method": "aes-256-gcm",
+      "password": "3eOFeNssde7PYYMv"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 60 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.18.173",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 61 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.209.199.75",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 62 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.17.52",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 63 - xiaohe",
+      "udp": true,
+      "type": "trojan",
+      "server": "jpk.wentibuxiaobuda.xyz",
+      "port": 9443,
+      "password": "gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs",
+      "tls": {
+        "enabled": true,
+        "server_name": "jpk.wentibuxiaobuda.xyz",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 64 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.211.174.191",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 65 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.4.158",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 66 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "8.216.6.223",
@@ -508,7 +882,7 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 38 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 67 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "161.33.20.255",
@@ -524,154 +898,67 @@
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 39 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 68 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "168.110.63.247",
-      "port": 8081,
-      "uuid": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
-      "alterId": 0,
-      "security": "auto",
+      "type": "vless",
+      "server": "45.77.241.190",
+      "port": 8441,
+      "uuid": "3011e40c-228f-4f2e-9dbf-5b256887e071",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
       "ws": {
-        "path": "/vless",
+        "path": "/@Marisa_kristi",
         "headers": {
-          "Host": ""
+          "Host": "jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev"
         }
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 40 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 69 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "168.138.205.100",
-      "port": 53758,
-      "method": "aes-128-gcm",
-      "password": "Bwlqh7GcFB"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 41 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "47.91.2.13",
+      "server": "8.209.236.2",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 42 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 70 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "8.211.131.30",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 43 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.209.196.11",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 44 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.14.14",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 45 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "168.110.63.247",
-      "port": 8081,
-      "uuid": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
-      "alterId": 0,
-      "security": "auto",
+      "type": "vless",
+      "server": "8.219.155.125",
+      "port": 443,
+      "uuid": "7b102311-43fd-4e8f-877e-8090623c101d",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "vp10.pages.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
       "ws": {
-        "path": "/vless",
+        "path": "/",
         "headers": {
-          "Host": "168.110.63.247"
+          "Host": "vp10.pages.dev"
         }
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 46 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 71 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "47.74.41.139",
+      "server": "8.216.16.98",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 47 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "161.33.20.255",
-      "port": 8880,
-      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
-      "alterId": 0,
-      "security": "auto",
-      "ws": {
-        "path": "e0856508-d693-450a-a099-455091dc4f25-vm",
-        "headers": {
-          "Host": "161.33.20.255"
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 48 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.17.52",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 49 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.19.169",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 50 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "47.74.18.249",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 51 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.8.0",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 52 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.209.198.176",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 53 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 72 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "172.64.190.13",
@@ -692,16 +979,126 @@
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 54 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 73 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.3.83",
+      "server": "8.216.9.15",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 55 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 74 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "104.21.219.160",
+      "port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 75 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.216.8.176",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 76 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "47.74.18.249",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 77 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "62.106.75.37",
+      "port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 78 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "161.33.20.255",
+      "port": 8880,
+      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "e0856508-d693-450a-a099-455091dc4f25-vm",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 79 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "168.110.63.247",
+      "port": 8081,
+      "uuid": "c3bde296-8e44-4b8c-a325-577d5b3cc7c8",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "/vless",
+        "headers": {
+          "Host": "168.110.63.247"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 80 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.211.131.30",
+      "port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 81 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "167.17.179.141",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "wZMrP9NAAYp7RVDmqUjnEg"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 82 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "8.216.1.127",
@@ -710,61 +1107,46 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 56 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 83 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.9.142",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 57 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.209.253.213",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 58 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "84.247.155.196",
+      "type": "vless",
+      "server": "172.64.190.13",
       "port": 443,
-      "method": "aes-256-gcm",
-      "password": "3eOFeNssde7PYYMv"
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 59 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 84 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.209.222.150",
+      "server": "47.91.15.175",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 60 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 85 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.7.248",
+      "server": "8.209.196.11",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 61 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "8.216.15.30",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "tag": "🇯🇵 日本 (Japan) 62 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 86 - xiaohe",
       "udp": true,
       "type": "trojan",
       "server": "jpk.wentibuxiaobuda.xyz",
@@ -777,49 +1159,95 @@
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 63 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 87 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "47.91.16.50",
+      "server": "8.209.198.176",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 64 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 88 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.5.89",
+      "server": "8.216.9.151",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 65 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 89 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.216.18.173",
+      "server": "8.216.17.86",
+      "port": 6666,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 90 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "161.33.20.255",
+      "port": 8880,
+      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "/e0856508-d693-450a-a099-455091dc4f25-vm",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 91 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "8.209.253.213",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 66 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 92 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "8.209.249.205",
+      "server": "47.74.9.21",
       "port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 67 - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 93 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "47.91.29.60",
-      "port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
+      "server": "103.106.228.33",
+      "port": 17938,
+      "method": "aes-128-gcm",
+      "password": "2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3"
+    },
+    {
+      "tag": "🇯🇵 日本 (Japan) 94 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "129.153.71.28",
+      "port": 28863,
+      "uuid": "3e956106-7f92-4cbf-bf77-715d3890fa84",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev"
+        }
+      }
     }
   ]
 }

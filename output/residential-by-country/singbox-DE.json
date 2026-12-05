@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 LV 01 - xiaohe"
+        "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,21 +25,24 @@
       "tag": "block"
     },
     {
-      "tag": "🇱🇻 LV 01 - xiaohe",
+      "tag": "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "45.38.143.210",
-      "port": 30584,
-      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
+      "server": "172.64.88.98",
+      "port": 443,
+      "uuid": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "m.vk.com",
+        "server_name": "1v5Vp5jsQ611A5dsm.PAges.dEV",
         "insecure": true,
-        "client_fingerprint": "edge",
-        "reality": true,
-        "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
-        "short_id": ""
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560",
+        "headers": {
+          "Host": "1v5vp5jsq611a5dsm.pages.dev"
+        }
       }
     }
   ]

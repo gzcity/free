@@ -12,7 +12,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇹 意大利 (Italy) 01 - xiaohe"
+        "🇮🇹 意大利 (Italy) 01 - xiaohe",
+        "🇮🇹 意大利 (Italy) 02 - xiaohe",
+        "🇮🇹 意大利 (Italy) 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -32,6 +34,33 @@
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇮🇹 意大利 (Italy) 02 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "185.164.175.81",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇮🇹 意大利 (Italy) 03 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "57.131.38.163",
+      "port": 2053,
+      "uuid": "06184d34-c8c0-403b-9df7-f5cbd865650f",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI",
+        "short_id": ""
+      }
     }
   ]
 }

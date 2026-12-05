@@ -24,13 +24,7 @@
         "🇨🇭 CH 10 - xiaohe",
         "🇨🇭 CH 11 - xiaohe",
         "🇨🇭 CH 12 - xiaohe",
-        "🇨🇭 CH 13 - xiaohe",
-        "🇨🇭 CH 14 - xiaohe",
-        "🇨🇭 CH 15 - xiaohe",
-        "🇨🇭 CH 16 - xiaohe",
-        "🇨🇭 CH 17 - xiaohe",
-        "🇨🇭 CH 18 - xiaohe",
-        "🇨🇭 CH 19 - xiaohe"
+        "🇨🇭 CH 13 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -46,7 +40,7 @@
       "tag": "🇨🇭 CH 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "23.166.88.127",
+      "server": "186.190.215.251",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -54,134 +48,29 @@
     {
       "tag": "🇨🇭 CH 02 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "186.190.215.251",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "186.190.215.4",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     },
     {
       "tag": "🇨🇭 CH 03 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "186.190.215.4",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 04 - xiaohe",
-      "udp": true,
       "type": "shadowsocks",
-      "server": "208.69.78.133",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ncIkubmoDGslAA"
-    },
-    {
-      "tag": "🇨🇭 CH 05 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "208.69.78.217",
-      "port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "insecure": true,
-        "client_fingerprint": "chrome",
-        "reality": true,
-        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 06 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "208.69.78.217",
-      "port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "insecure": true,
-        "client_fingerprint": "chrome",
-        "reality": true,
-        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 07 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "208.69.78.217",
-      "port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "insecure": true,
-        "client_fingerprint": "safari",
-        "reality": true,
-        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 08 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "79.127.184.75",
+      "server": "23.166.88.127",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 09 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "186.190.215.4",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 10 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "208.69.78.217",
-      "port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "insecure": true,
-        "client_fingerprint": "random",
-        "reality": true,
-        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 11 - xiaohe",
+      "tag": "🇨🇭 CH 04 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "208.69.78.217",
@@ -199,52 +88,34 @@
       }
     },
     {
-      "tag": "🇨🇭 CH 12 - xiaohe",
+      "tag": "🇨🇭 CH 05 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "79.127.184.104",
+      "server": "79.127.184.75",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 13 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "208.69.78.217",
-      "port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "insecure": true,
-        "client_fingerprint": "ios",
-        "reality": true,
-        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 14 - xiaohe",
+      "tag": "🇨🇭 CH 06 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "208.69.78.133",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ncIkubmoDGslAA"
-    },
-    {
-      "tag": "🇨🇭 CH 15 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "23.166.88.127",
+      "server": "23.166.88.189",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 16 - xiaohe",
+      "tag": "🇨🇭 CH 07 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "186.190.215.251",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇭 CH 08 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "186.190.215.4",
@@ -259,16 +130,34 @@
       }
     },
     {
-      "tag": "🇨🇭 CH 17 - xiaohe",
+      "tag": "🇨🇭 CH 09 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "23.166.88.189",
+      "server": "79.127.184.104",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 18 - xiaohe",
+      "tag": "🇨🇭 CH 10 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "23.166.88.127",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇭 CH 11 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "208.69.78.133",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ncIkubmoDGslAA"
+    },
+    {
+      "tag": "🇨🇭 CH 12 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "79.127.184.75",
@@ -277,22 +166,13 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 19 - xiaohe",
+      "tag": "🇨🇭 CH 13 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "208.69.78.217",
-      "port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "insecure": true,
-        "client_fingerprint": "ios",
-        "reality": true,
-        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
-        "short_id": ""
-      }
+      "type": "shadowsocks",
+      "server": "leviko-ch5435.shopingggg.ir",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ncIkubmoDGslAA"
     }
   ]
 }
