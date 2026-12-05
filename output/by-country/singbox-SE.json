@@ -48,23 +48,8 @@
     {
       "tag": "🇸🇪 SE 02 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "62.93.166.184",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇪 SE 03 - xiaohe",
-      "udp": true,
       "type": "vless",
-      "server": "6d0d3ct.se5.h1clayd.shop",
+      "server": "153.56.228.241",
       "port": 443,
       "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
       "flow": "",
@@ -79,22 +64,7 @@
       }
     },
     {
-      "tag": "🇸🇪 SE 04 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "5.178.109.174",
-      "port": 14430,
-      "uuid": "80de563a-cac8-40ea-8cb0-4cb082dd92f9",
-      "flow": "",
-      "ws": {
-        "path": "/vless",
-        "headers": {
-          "Host": "5.178.109.174"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇪 SE 05 - xiaohe",
+      "tag": "🇸🇪 SE 03 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "62.93.166.184",
@@ -109,13 +79,43 @@
       }
     },
     {
-      "tag": "🇸🇪 SE 06 - xiaohe",
+      "tag": "🇸🇪 SE 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "62.93.166.184",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 05 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "138.199.55.243",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇸🇪 SE 06 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "5.178.109.174",
+      "port": 14430,
+      "uuid": "80de563a-cac8-40ea-8cb0-4cb082dd92f9",
+      "flow": "",
+      "ws": {
+        "path": "/vless",
+        "headers": {
+          "Host": "5.178.109.174"
+        }
+      }
     },
     {
       "tag": "🇸🇪 SE 07 - xiaohe",
@@ -129,7 +129,7 @@
         "enabled": true,
         "server_name": "6d0d3ct.se5.h1clayd.shop",
         "insecure": true,
-        "client_fingerprint": "chrome",
+        "client_fingerprint": "firefox",
         "reality": true,
         "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
         "short_id": ""
