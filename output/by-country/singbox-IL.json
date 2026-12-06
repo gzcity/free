@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe"
+        "🇮🇱 IL 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,24 +25,21 @@
       "tag": "block"
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe",
+      "tag": "🇮🇱 IL 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "188.114.97.1",
+      "server": "153.52.85.198",
       "port": 443,
-      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "uuid": "26843758-24de-4f76-b5d0-624038e353c4",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "orc.a56.me",
+        "server_name": "15d7fft.nl11.h1clayd.click",
         "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/cdnws",
-        "headers": {
-          "Host": "orc.a56.me"
-        }
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4",
+        "short_id": ""
       }
     }
   ]
