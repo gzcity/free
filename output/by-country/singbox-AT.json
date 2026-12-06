@@ -22,8 +22,7 @@
         "🇦🇹 AT 08 - xiaohe",
         "🇦🇹 AT 09 - xiaohe",
         "🇦🇹 AT 10 - xiaohe",
-        "🇦🇹 AT 11 - xiaohe",
-        "🇦🇹 AT 12 - xiaohe"
+        "🇦🇹 AT 11 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -61,7 +60,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -83,6 +82,15 @@
     {
       "tag": "🇦🇹 AT 04 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "152.53.1.57",
+      "port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    },
+    {
+      "tag": "🇦🇹 AT 05 - xiaohe",
+      "udp": true,
       "type": "vmess",
       "server": "154.47.19.225",
       "port": 1270,
@@ -96,34 +104,19 @@
       }
     },
     {
-      "tag": "🇦🇹 AT 05 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "185.175.58.196",
-      "port": 443,
-      "uuid": "bf14dc50-e9f2-49fd-8642-620446edeafb",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "v5-4b5.pages.dev",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "v5-4b5.pages.dev"
-        }
-      }
-    },
-    {
       "tag": "🇦🇹 AT 06 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "152.53.1.57",
-      "port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+      "type": "vmess",
+      "server": "154.47.19.225",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     },
     {
       "tag": "🇦🇹 AT 07 - xiaohe",
@@ -145,7 +138,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true
       }
     },
@@ -175,27 +168,12 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 11 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "154.47.19.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
         "server_name": "",
         "insecure": true
       }
     },
     {
-      "tag": "🇦🇹 AT 12 - xiaohe",
+      "tag": "🇦🇹 AT 11 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "154.47.19.225",
