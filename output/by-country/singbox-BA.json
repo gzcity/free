@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 RO 01 - xiaohe"
+        "🇧🇦 BA 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,13 +25,17 @@
       "tag": "block"
     },
     {
-      "tag": "🇷🇴 RO 01 - xiaohe",
+      "tag": "🇧🇦 BA 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "82.152.132.211",
-      "port": 8044,
-      "method": "chacha20-ietf-poly1305",
-      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
+      "type": "trojan",
+      "server": "starlink-de1.251313.xyz",
+      "port": 443,
+      "password": "2tGvJsF7BayQpvr071fYtIYo",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true
+      }
     }
   ]
 }
