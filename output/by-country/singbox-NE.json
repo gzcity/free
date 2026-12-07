@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇦 BA 01 - xiaohe"
+        "🇳🇪 NE 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,16 +25,21 @@
       "tag": "block"
     },
     {
-      "tag": "🇧🇦 BA 01 - xiaohe",
+      "tag": "🇳🇪 NE 01 - xiaohe",
       "udp": true,
-      "type": "trojan",
-      "server": "starlink-de1.251313.xyz",
+      "type": "vless",
+      "server": "196.196.148.85",
       "port": 443,
-      "password": "2tGvJsF7BayQpvr071fYtIYo",
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true
+        "server_name": "5d0319t.nl7.h1clayd.click",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+        "short_id": ""
       }
     }
   ]
