@@ -13,7 +13,8 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇹 意大利 (Italy) 01 - xiaohe",
-        "🇮🇹 意大利 (Italy) 02 - xiaohe"
+        "🇮🇹 意大利 (Italy) 02 - xiaohe",
+        "🇮🇹 意大利 (Italy) 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -42,6 +43,27 @@
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇮🇹 意大利 (Italy) 03 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "audio.plumstatic.com",
+      "port": 443,
+      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "audio.plumstatic.com",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/ws",
+        "headers": {
+          "Host": "audio.plumstatic.com"
+        }
+      }
     }
   ]
 }

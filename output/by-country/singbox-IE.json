@@ -12,8 +12,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 - xiaohe"
+        "🇮🇪 IE 01 - xiaohe",
+        "🇮🇪 IE 02 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -26,22 +26,22 @@
       "tag": "block"
     },
     {
-      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
+      "tag": "🇮🇪 IE 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "194.87.41.228",
+      "server": "52.236.66.41",
       "port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "JU2q16VbzePsdasZEbPXWT"
+      "password": "6bfIEo8ZyJycDRxH"
     },
     {
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+      "tag": "🇮🇪 IE 02 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "188.132.174.237",
-      "port": 44309,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f",
-      "flow": ""
+      "type": "shadowsocks",
+      "server": "52.236.66.41",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "6bfIEo8ZyJycDRxH"
     }
   ]
 }

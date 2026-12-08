@@ -26,7 +26,12 @@
         "🇨🇭 CH 12 - xiaohe",
         "🇨🇭 CH 13 - xiaohe",
         "🇨🇭 CH 14 - xiaohe",
-        "🇨🇭 CH 15 - xiaohe"
+        "🇨🇭 CH 15 - xiaohe",
+        "🇨🇭 CH 16 - xiaohe",
+        "🇨🇭 CH 17 - xiaohe",
+        "🇨🇭 CH 18 - xiaohe",
+        "🇨🇭 CH 19 - xiaohe",
+        "🇨🇭 CH 20 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -41,47 +46,26 @@
     {
       "tag": "🇨🇭 CH 01 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "186.190.215.4",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
+      "type": "vless",
+      "server": "185.18.250.252",
+      "port": 443,
+      "uuid": "f77299ea-e13d-417d-8cdc-ce5566dfc94b",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "None",
-        "insecure": true
+        "server_name": "edu.ruangguru.com.r3xxe.eu.cc",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/nl-tw",
+        "headers": {
+          "Host": "edu.ruangguru.com.r3xxe.eu.cc"
+        }
       }
     },
     {
       "tag": "🇨🇭 CH 02 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "79.127.184.75",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇭 CH 03 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "13.141.36.121",
-      "port": 443,
-      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "bdc5a0t.lt1.h1clayd.click",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 04 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "23.166.88.127",
@@ -90,61 +74,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 05 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "79.127.184.104",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇭 CH 06 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "186.190.215.251",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇭 CH 07 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "208.69.78.217",
-      "port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "insecure": true,
-        "client_fingerprint": "safari",
-        "reality": true,
-        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 08 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "208.69.78.217",
-      "port": 2053,
-      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 09 - xiaohe",
+      "tag": "🇨🇭 CH 03 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "208.69.78.217",
@@ -162,28 +92,52 @@
       }
     },
     {
-      "tag": "🇨🇭 CH 10 - xiaohe",
+      "tag": "🇨🇭 CH 04 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "84.22.150.39",
-      "port": 7443,
-      "uuid": "9d5cbb90-876b-448d-9874-27ab35bae6e7",
+      "server": "208.69.78.217",
+      "port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev",
+        "server_name": "www.apple.com",
         "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev"
-        }
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+        "short_id": ""
       }
     },
     {
-      "tag": "🇨🇭 CH 11 - xiaohe",
+      "tag": "🇨🇭 CH 05 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "208.69.78.133",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ncIkubmoDGslAA"
+    },
+    {
+      "tag": "🇨🇭 CH 06 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "208.69.78.217",
+      "port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇨🇭 CH 07 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "23.166.88.127",
@@ -192,16 +146,52 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 12 - xiaohe",
+      "tag": "🇨🇭 CH 08 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "208.69.78.217",
+      "port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "client_fingerprint": "random",
+        "reality": true,
+        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇨🇭 CH 09 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "79.127.184.104",
+      "server": "79.127.184.75",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 13 - xiaohe",
+      "tag": "🇨🇭 CH 10 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "db66aft.ch1.h1clayd.click",
+      "port": 443,
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "db66aft.ch1.h1clayd.click",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇨🇭 CH 11 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "186.190.215.4",
@@ -216,22 +206,127 @@
       }
     },
     {
-      "tag": "🇨🇭 CH 14 - xiaohe",
+      "tag": "🇨🇭 CH 12 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "186.190.215.251",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "186.190.215.4",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
     },
     {
-      "tag": "🇨🇭 CH 15 - xiaohe",
+      "tag": "🇨🇭 CH 13 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "208.69.78.217",
+      "port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇨🇭 CH 14 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "208.69.78.133",
       "port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "ncIkubmoDGslAA"
+    },
+    {
+      "tag": "🇨🇭 CH 15 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "79.127.184.104",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇭 CH 16 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "79.127.184.104",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇭 CH 17 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "208.69.78.217",
+      "port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇨🇭 CH 18 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "208.69.78.217",
+      "port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "client_fingerprint": "ios",
+        "reality": true,
+        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇨🇭 CH 19 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "208.69.78.217",
+      "port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "client_fingerprint": "edge",
+        "reality": true,
+        "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇨🇭 CH 20 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "186.190.215.251",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ]
 }
