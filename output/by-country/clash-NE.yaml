@@ -4,31 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇦 MA 01 - xiaohe
+- name: 🇳🇪 NE 01 - xiaohe
   type: vless
-  server: 104.19.56.65
+  server: 196.196.148.85
   port: 443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: senflarelink-node-wvu0gh.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-wvu0gh.pages.dev
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇦 MA 01 - xiaohe
+  - 🇳🇪 NE 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇦 MA 01 - xiaohe
+  - 🇳🇪 NE 01 - xiaohe
 rules:
 - MATCH,PROXIES

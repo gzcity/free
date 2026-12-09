@@ -6,16 +6,13 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - xiaohe
   type: vless
-  server: 95.182.80.144
-  port: 8443
-  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
+  server: 81.177.219.9
+  port: 443
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
-  servername: www.speedtest.net
-  client-fingerprint: chrome
+  servername: qospnctxoflmacqsro.fcloudservices.site
 proxy-groups:
 - name: PROXIES
   type: select

@@ -16,7 +16,12 @@
         "🇸🇪 SE 02 - xiaohe",
         "🇸🇪 SE 03 - xiaohe",
         "🇸🇪 SE 04 - xiaohe",
-        "🇸🇪 SE 05 - xiaohe"
+        "🇸🇪 SE 05 - xiaohe",
+        "🇸🇪 SE 06 - xiaohe",
+        "🇸🇪 SE 07 - xiaohe",
+        "🇸🇪 SE 08 - xiaohe",
+        "🇸🇪 SE 09 - xiaohe",
+        "🇸🇪 SE 10 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -64,6 +69,54 @@
     {
       "tag": "🇸🇪 SE 03 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "62.93.166.184",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "62.93.166.184",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 05 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "196.196.148.227",
+      "port": 443,
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 06 - xiaohe",
+      "udp": true,
       "type": "vless",
       "server": "177.3.209.36",
       "port": 443,
@@ -83,16 +136,49 @@
       }
     },
     {
-      "tag": "🇸🇪 SE 04 - xiaohe",
+      "tag": "🇸🇪 SE 07 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "credit.last-man-app.tokenized.name",
-      "port": 21655,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
+      "type": "vmess",
+      "server": "62.93.166.184",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     },
     {
-      "tag": "🇸🇪 SE 05 - xiaohe",
+      "tag": "🇸🇪 SE 08 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "51.170.180.68",
+      "port": 45819,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "r7P6eQcp+Ta0r4761Gn6rsQ/72NWuGfUueF6OoPBHxk="
+    },
+    {
+      "tag": "🇸🇪 SE 09 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "196.196.148.227",
+      "port": 443,
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 10 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "138.199.55.243",
