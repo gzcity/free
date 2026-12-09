@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇮🇷 IR 01 - xiaohe",
+        "🇮🇷 IR 02 - xiaohe"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    },
+    {
+      "tag": "🇮🇷 IR 01 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "62.60.217.179",
+      "port": 8889,
+      "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇮🇷 IR 02 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "62.60.217.179",
+      "port": 8889,
+      "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
+      "alterId": 0,
+      "security": "auto"
+    }
+  ]
+}
