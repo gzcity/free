@@ -91,7 +91,21 @@
         "🇸🇬 新加坡 (Singapore) 77 - xiaohe",
         "🇸🇬 新加坡 (Singapore) 78 - xiaohe",
         "🇸🇬 新加坡 (Singapore) 79 - xiaohe",
-        "🇸🇬 新加坡 (Singapore) 80 - xiaohe"
+        "🇸🇬 新加坡 (Singapore) 80 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 81 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 82 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 83 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 84 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 85 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 86 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 87 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 88 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 89 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 90 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 91 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 92 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 93 - xiaohe",
+        "🇸🇬 新加坡 (Singapore) 94 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -107,7 +121,7 @@
       "tag": "🇸🇬 新加坡 (Singapore) 01 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "149.88.23.202",
+      "server": "149.88.23.207",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
@@ -126,14 +140,61 @@
     {
       "tag": "🇸🇬 新加坡 (Singapore) 03 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "149.88.107.47",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "149.88.23.202",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 04 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21002,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 05 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21004,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 06 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.202",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 07 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "149.88.107.51",
@@ -148,67 +209,43 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 05 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.202",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 06 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 08 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "leviko-sg1123.shopingggg.ir",
+      "server": "149.88.106.73",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 07 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 08 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "129.150.59.74",
-      "port": 14384,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
-    },
-    {
       "tag": "🇸🇬 新加坡 (Singapore) 09 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "188.114.99.137",
-      "port": 80,
-      "uuid": "018a0a24-2004-4a65-9a84-45b90773ba2a",
-      "flow": "",
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "sg2.encryzon.com"
-        }
+      "type": "vmess",
+      "server": "149.88.107.51",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
       }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 10 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "server": "149.88.107.51",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
-      "security": "auto"
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 11 - xiaohe",
@@ -229,26 +266,29 @@
       "tag": "🇸🇬 新加坡 (Singapore) 12 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 13 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.202",
+      "server": "149.88.23.207",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
       "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 13 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 14 - xiaohe",
@@ -261,22 +301,31 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true
       }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 15 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "149.88.106.73",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 16 - xiaohe",
+      "udp": true,
       "type": "vmess",
-      "server": "149.88.23.202",
+      "server": "149.88.23.207",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
       "security": "auto"
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 16 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 17 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "149.88.107.51",
@@ -286,26 +335,8 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 17 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "103.106.229.177",
-      "port": 21001,
-      "uuid": "67952583-8572-42e1-943d-0602794f885b",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-        "short_id": ""
       }
     },
     {
@@ -320,7 +351,7 @@
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "insecure": true,
-        "client_fingerprint": "chrome",
+        "client_fingerprint": "firefox",
         "reality": true,
         "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
         "short_id": ""
@@ -329,12 +360,20 @@
     {
       "tag": "🇸🇬 新加坡 (Singapore) 19 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21002,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "random",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 20 - xiaohe",
@@ -349,17 +388,11 @@
     {
       "tag": "🇸🇬 新加坡 (Singapore) 21 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "149.88.107.74",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 22 - xiaohe",
@@ -382,40 +415,87 @@
     {
       "tag": "🇸🇬 新加坡 (Singapore) 23 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21002,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 24 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
       }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 25 - xiaohe",
       "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21003,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 26 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21004,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "random",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 27 - xiaohe",
+      "udp": true,
       "type": "vmess",
-      "server": "149.88.23.207",
+      "server": "149.88.23.202",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
       "security": "auto"
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 26 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 28 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "103.106.229.177",
@@ -433,77 +513,90 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 27 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 28 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "149.88.106.74",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "tag": "🇸🇬 新加坡 (Singapore) 29 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21003,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 30 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.202",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21004,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 31 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21004,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "random",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 32 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.202",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
+      "type": "vless",
+      "server": "support.zoom.us",
+      "port": 80,
+      "uuid": "018a0a24-2004-4a65-9a84-45b90773ba2a",
+      "flow": "",
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "sg2.encryzon.com"
+        }
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 33 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21002,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "",
-        "insecure": true
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
       }
     },
     {
@@ -520,46 +613,42 @@
       "tag": "🇸🇬 新加坡 (Singapore) 35 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
+      "security": "auto"
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 36 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "149.88.106.73",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "random",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 37 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "149.88.107.74",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 38 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "149.88.107.47",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 39 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "149.88.107.51",
@@ -574,7 +663,35 @@
       }
     },
     {
+      "tag": "🇸🇬 新加坡 (Singapore) 39 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21003,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "random",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
       "tag": "🇸🇬 新加坡 (Singapore) 40 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 41 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "103.106.229.177",
@@ -592,37 +709,64 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 41 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "103.106.229.177",
-      "port": 21001,
-      "uuid": "67952583-8572-42e1-943d-0602794f885b",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-        "short_id": ""
-      }
-    },
-    {
       "tag": "🇸🇬 新加坡 (Singapore) 42 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "server": "149.88.107.51",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
-      "security": "auto"
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 43 - xiaohe",
       "udp": true,
       "type": "vmess",
+      "server": "8.222.172.146",
+      "port": 54327,
+      "uuid": "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "/pages",
+        "headers": {
+          "Host": "8.222.172.146"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 44 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.107.51",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 45 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "129.150.59.74",
+      "port": 14384,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 46 - xiaohe",
+      "udp": true,
+      "type": "vmess",
       "server": "149.88.23.207",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -630,11 +774,26 @@
       "security": "auto"
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 44 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 47 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.107.51",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 48 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "103.106.229.177",
-      "port": 21002,
+      "port": 21003,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "flow": "",
       "tls": {
@@ -646,53 +805,6 @@
         "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
         "short_id": ""
       }
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 45 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "103.106.229.177",
-      "port": 21001,
-      "uuid": "67952583-8572-42e1-943d-0602794f885b",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 46 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "149.88.106.74",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 47 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.202",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 48 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
     },
     {
       "tag": "🇸🇬 新加坡 (Singapore) 49 - xiaohe",
@@ -717,43 +829,62 @@
     {
       "tag": "🇸🇬 新加坡 (Singapore) 51 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 52 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 53 - xiaohe",
-      "udp": true,
       "type": "vless",
       "server": "103.106.229.177",
-      "port": 21001,
+      "port": 21004,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "flow": "",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "insecure": true,
-        "client_fingerprint": "random",
+        "client_fingerprint": "chrome",
         "reality": true,
         "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
         "short_id": ""
       }
     },
     {
+      "tag": "🇸🇬 新加坡 (Singapore) 52 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "leviko-sg1123.shopingggg.ir",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 53 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
       "tag": "🇸🇬 新加坡 (Singapore) 54 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 55 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.202",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 56 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "149.88.107.51",
@@ -768,7 +899,74 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 55 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 57 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 58 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.202",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 59 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 60 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21004,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 61 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 62 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "149.88.106.74",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 63 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "103.106.229.177",
@@ -786,118 +984,17 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 56 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "103.106.229.177",
-      "port": 21002,
-      "uuid": "67952583-8572-42e1-943d-0602794f885b",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "random",
-        "reality": true,
-        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 57 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 58 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "149.88.106.73",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 59 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 60 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "8.222.172.146",
-      "port": 54327,
-      "uuid": "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d",
-      "alterId": 0,
-      "security": "auto",
-      "ws": {
-        "path": "/pages",
-        "headers": {
-          "Host": ""
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 61 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 62 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 63 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "103.106.229.177",
-      "port": 21002,
-      "uuid": "67952583-8572-42e1-943d-0602794f885b",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-        "short_id": ""
-      }
-    },
-    {
       "tag": "🇸🇬 新加坡 (Singapore) 64 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 65 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "103.106.229.177",
@@ -915,16 +1012,6 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 65 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
       "tag": "🇸🇬 新加坡 (Singapore) 66 - xiaohe",
       "udp": true,
       "type": "vmess",
@@ -937,40 +1024,9 @@
     {
       "tag": "🇸🇬 新加坡 (Singapore) 67 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.202",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 68 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "141.193.213.21",
-      "port": 8443,
-      "uuid": "bd67fcd2-ec34-40a6-aac6-67731f2d7011",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "matrix.phonicsindia.mobi",
-        "insecure": true
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "matrix.phonicsindia.mobi"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 69 - xiaohe",
-      "udp": true,
       "type": "vless",
       "server": "103.106.229.177",
-      "port": 21001,
+      "port": 21002,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "flow": "",
       "tls": {
@@ -984,27 +1040,7 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 70 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.202",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 71 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 72 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 68 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "149.88.107.51",
@@ -1019,7 +1055,7 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 73 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 69 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "103.106.229.177",
@@ -1037,16 +1073,7 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 74 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "149.88.107.74",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇸🇬 新加坡 (Singapore) 75 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 70 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "149.88.23.207",
@@ -1056,10 +1083,88 @@
       "security": "auto"
     },
     {
+      "tag": "🇸🇬 新加坡 (Singapore) 71 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.107.51",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 72 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 73 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21002,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 74 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 75 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "149.88.107.47",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "tag": "🇸🇬 新加坡 (Singapore) 76 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "149.88.23.202",
+      "server": "149.88.23.207",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
@@ -1069,6 +1174,21 @@
       "tag": "🇸🇬 新加坡 (Singapore) 77 - xiaohe",
       "udp": true,
       "type": "vmess",
+      "server": "149.88.107.51",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 78 - xiaohe",
+      "udp": true,
+      "type": "vmess",
       "server": "149.88.23.207",
       "port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -1076,7 +1196,93 @@
       "security": "auto"
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 78 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 79 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 80 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 81 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21002,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "random",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 82 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.202",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 83 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 84 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 85 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.202",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 86 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "149.88.107.51",
@@ -1091,7 +1297,73 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 79 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 87 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "random",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 88 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 89 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "103.106.229.177",
+      "port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 90 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.202",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 91 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.202",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 92 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "103.106.229.177",
@@ -1109,19 +1381,24 @@
       }
     },
     {
-      "tag": "🇸🇬 新加坡 (Singapore) 80 - xiaohe",
+      "tag": "🇸🇬 新加坡 (Singapore) 93 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
+      "security": "auto"
+    },
+    {
+      "tag": "🇸🇬 新加坡 (Singapore) 94 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "149.88.23.207",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
     }
   ]
 }
