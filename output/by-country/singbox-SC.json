@@ -15,7 +15,9 @@
         "🇸🇨 SC 01 - xiaohe",
         "🇸🇨 SC 02 - xiaohe",
         "🇸🇨 SC 03 - xiaohe",
-        "🇸🇨 SC 04 - xiaohe"
+        "🇸🇨 SC 04 - xiaohe",
+        "🇸🇨 SC 05 - xiaohe",
+        "🇸🇨 SC 06 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -30,16 +32,14 @@
     {
       "tag": "🇸🇨 SC 01 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "45.145.56.45",
-      "port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "flow": "",
+      "type": "trojan",
+      "server": "156.226.174.41",
+      "port": 3232,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
       "tls": {
         "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": true,
-        "client_fingerprint": null
+        "server_name": "t29.emnode.top",
+        "insecure": true
       }
     },
     {
@@ -74,6 +74,36 @@
     },
     {
       "tag": "🇸🇨 SC 04 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "45.145.56.45",
+      "port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": true,
+        "client_fingerprint": null
+      }
+    },
+    {
+      "tag": "🇸🇨 SC 05 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "45.145.56.45",
+      "port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": true,
+        "client_fingerprint": null
+      }
+    },
+    {
+      "tag": "🇸🇨 SC 06 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "45.145.56.45",

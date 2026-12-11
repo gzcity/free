@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01 - xiaohe"
+        "🇳🇪 NE 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,18 +25,21 @@
       "tag": "block"
     },
     {
-      "tag": "🇦🇺 澳大利亚 (Australia) 01 - xiaohe",
+      "tag": "🇳🇪 NE 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "82.117.225.12",
+      "server": "196.196.148.85",
       "port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "kuruish.org",
+        "server_name": "5d0319t.nl7.h1clayd.click",
         "insecure": true,
-        "client_fingerprint": null
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+        "short_id": ""
       }
     }
   ]
