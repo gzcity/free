@@ -29,29 +29,7 @@
         "🇬🇧 英国 (United Kingdom) 15 - xiaohe",
         "🇬🇧 英国 (United Kingdom) 16 - xiaohe",
         "🇬🇧 英国 (United Kingdom) 17 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 18 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 19 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 20 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 21 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 22 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 23 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 24 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 25 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 26 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 27 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 28 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 29 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 30 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 31 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 32 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 33 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 34 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 35 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 36 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 37 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 38 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 39 - xiaohe",
-        "🇬🇧 英国 (United Kingdom) 40 - xiaohe"
+        "🇬🇧 英国 (United Kingdom) 18 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -67,28 +45,25 @@
       "tag": "🇬🇧 英国 (United Kingdom) 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "46.250.240.80",
-      "port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
+      "server": "51.38.71.147",
+      "port": 8443,
+      "uuid": "c08f0056-7a6d-4931-813b-aaa3cdd00aed",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "node-uk.connectsuite.org",
         "insecure": true,
-        "client_fingerprint": "ios",
-        "reality": true,
-        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-        "short_id": ""
+        "client_fingerprint": null
       }
     },
     {
       "tag": "🇬🇧 英国 (United Kingdom) 02 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "57.129.131.200",
-      "port": 4443,
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872",
-      "flow": ""
+      "type": "shadowsocks",
+      "server": "66.163.117.245",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "n87cM0Lv7Y3T"
     },
     {
       "tag": "🇬🇧 英国 (United Kingdom) 03 - xiaohe",
@@ -102,7 +77,7 @@
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "insecure": true,
-        "client_fingerprint": "edge",
+        "client_fingerprint": "ios",
         "reality": true,
         "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
         "short_id": ""
@@ -111,23 +86,44 @@
     {
       "tag": "🇬🇧 英国 (United Kingdom) 04 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "46.250.240.80",
-      "port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "edge",
-        "reality": true,
-        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-        "short_id": ""
-      }
+      "type": "shadowsocks",
+      "server": "141.98.101.178",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
     },
     {
       "tag": "🇬🇧 英国 (United Kingdom) 05 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "94.156.250.148",
+      "port": 7001,
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
+    },
+    {
+      "tag": "🇬🇧 英国 (United Kingdom) 06 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "51.38.71.147",
+      "port": 443,
+      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk1.connectsuite.org",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/cdn-cgi/ws",
+        "headers": {
+          "Host": "uk1.connectsuite.org"
+        }
+      }
+    },
+    {
+      "tag": "🇬🇧 英国 (United Kingdom) 07 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "141.98.101.182",
@@ -136,103 +132,55 @@
       "password": "shadowsocks"
     },
     {
-      "tag": "🇬🇧 英国 (United Kingdom) 06 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "141.98.101.179",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 07 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.240.80",
-      "port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "random",
-        "reality": true,
-        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-        "short_id": ""
-      }
-    },
-    {
       "tag": "🇬🇧 英国 (United Kingdom) 08 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "46.250.240.80",
-      "port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "chrome",
-        "reality": true,
-        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-        "short_id": ""
-      }
+      "type": "shadowsocks",
+      "server": "198.244.202.215",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇬🇧 英国 (United Kingdom) 09 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "149.7.16.228",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
+      "type": "vless",
+      "server": "57.129.131.200",
+      "port": 4443,
+      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872",
+      "flow": ""
     },
     {
       "tag": "🇬🇧 英国 (United Kingdom) 10 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "142.202.51.42",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
+      "type": "vless",
+      "server": "46.250.240.80",
+      "port": 2053,
+      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "",
-        "insecure": true
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
+        "short_id": ""
       }
     },
     {
       "tag": "🇬🇧 英国 (United Kingdom) 11 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "46.250.240.80",
-      "port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "safari",
-        "reality": true,
-        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-        "short_id": ""
-      }
+      "type": "shadowsocks",
+      "server": "leviko-gb2311.shopingggg.ir",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇬🇧 英国 (United Kingdom) 12 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "149.7.16.228",
+      "server": "142.202.51.42",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -246,382 +194,6 @@
     {
       "tag": "🇬🇧 英国 (United Kingdom) 13 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "node-uk.connectsuite.org",
-      "port": 8443,
-      "uuid": "c08f0056-7a6d-4931-813b-aaa3cdd00aed",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "node-uk.connectsuite.org",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 14 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.250.149",
-      "port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "ios",
-        "reality": true,
-        "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 15 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.240.80",
-      "port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 16 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "51.38.71.147",
-      "port": 8443,
-      "uuid": "c08f0056-7a6d-4931-813b-aaa3cdd00aed",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "node-uk.connectsuite.org",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 17 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "198.244.201.129",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 18 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.250.149",
-      "port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "safari",
-        "reality": true,
-        "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 19 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.250.149",
-      "port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "chrome",
-        "reality": true,
-        "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 20 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.250.149",
-      "port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "random",
-        "reality": true,
-        "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 21 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.250.149",
-      "port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "chrome",
-        "reality": true,
-        "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 22 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.250.149",
-      "port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "ios",
-        "reality": true,
-        "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 23 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "198.244.202.215",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 24 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.240.80",
-      "port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "safari",
-        "reality": true,
-        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 25 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.240.80",
-      "port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "chrome",
-        "reality": true,
-        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 26 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "149.7.16.228",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 27 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.250.149",
-      "port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 28 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "57.129.131.200",
-      "port": 4443,
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872",
-      "flow": ""
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 29 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "94.156.250.148",
-      "port": 7001,
-      "method": "aes-256-gcm",
-      "password": "RexnBgU7EV5ADxG"
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 30 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.250.149",
-      "port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "edge",
-        "reality": true,
-        "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 31 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "141.98.101.181",
-      "port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 32 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "66.163.117.245",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "n87cM0Lv7Y3T"
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 33 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "66.163.117.245",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "n87cM0Lv7Y3T"
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 34 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.240.80",
-      "port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 35 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "84.75.64.48",
-      "port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "db66aft.ch1.h1clayd.click",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 36 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "46.250.250.149",
-      "port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true,
-        "client_fingerprint": "firefox",
-        "reality": true,
-        "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-        "short_id": ""
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 37 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "57.129.132.223",
-      "port": 80,
-      "uuid": "a25cbf11-2908-4a1b-a3a8-9a571777dca3",
-      "alterId": 0,
-      "security": "auto",
-      "ws": {
-        "path": "/vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "headers": {
-          "Host": "google.com"
-        }
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 (United Kingdom) 38 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "142.202.51.42",
       "port": 1270,
@@ -635,28 +207,61 @@
       }
     },
     {
-      "tag": "🇬🇧 英国 (United Kingdom) 39 - xiaohe",
+      "tag": "🇬🇧 英国 (United Kingdom) 14 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "57.129.131.200",
-      "port": 4443,
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872",
-      "flow": ""
+      "type": "shadowsocks",
+      "server": "141.98.101.181",
+      "port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
     },
     {
-      "tag": "🇬🇧 英国 (United Kingdom) 40 - xiaohe",
+      "tag": "🇬🇧 英国 (United Kingdom) 15 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "149.7.16.228",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "server": "uk01a.anyco.vip",
+      "port": 443,
+      "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "www.bing.com",
         "insecure": true
+      },
+      "ws": {
+        "path": "/ccLS/fsldse_192.m3u8",
+        "headers": {
+          "Host": "www.bing.com"
+        }
       }
+    },
+    {
+      "tag": "🇬🇧 英国 (United Kingdom) 16 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "38.114.120.221",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇬🇧 英国 (United Kingdom) 17 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "leviko-gb7769.shopingggg.ir",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇬🇧 英国 (United Kingdom) 18 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "104.194.145.26",
+      "port": 35546,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f",
+      "flow": ""
     }
   ]
 }
