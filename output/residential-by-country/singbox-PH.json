@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 KZ 01 - xiaohe"
+        "🇵🇭 PH 01 (家宽) - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,24 +25,16 @@
       "tag": "block"
     },
     {
-      "tag": "🇰🇿 KZ 01 - xiaohe",
+      "tag": "🇵🇭 PH 01 (家宽) - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "38.107.234.57",
-      "port": 8443,
-      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
-      "flow": "",
+      "type": "trojan",
+      "server": "f01.fzvip1.com",
+      "port": 27305,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
       "tls": {
         "enabled": true,
-        "server_name": "3h-kazakhstan1.09vpn.com",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/vless/",
-        "headers": {
-          "Host": "38.107.234.57"
-        }
+        "server_name": "www.biliimg.com",
+        "insecure": true
       }
     }
   ]
