@@ -17,7 +17,10 @@
         "🇵🇱 PL 03 - xiaohe",
         "🇵🇱 PL 04 - xiaohe",
         "🇵🇱 PL 05 - xiaohe",
-        "🇵🇱 PL 06 - xiaohe"
+        "🇵🇱 PL 06 - xiaohe",
+        "🇵🇱 PL 07 - xiaohe",
+        "🇵🇱 PL 08 - xiaohe",
+        "🇵🇱 PL 09 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -33,9 +36,9 @@
       "tag": "🇵🇱 PL 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "144.31.171.12",
+      "server": "144.31.171.20",
       "port": 443,
-      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
       "flow": "",
       "tls": {
         "enabled": true,
@@ -48,24 +51,27 @@
       "tag": "🇵🇱 PL 02 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "144.31.171.12",
+      "server": "45.92.143.22",
       "port": 443,
-      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
+        "server_name": "95e489t.pl17.hopnode.icu",
         "insecure": true,
-        "client_fingerprint": null
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4",
+        "short_id": ""
       }
     },
     {
       "tag": "🇵🇱 PL 03 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "144.31.171.20",
+      "server": "144.31.171.12",
       "port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
       "flow": "",
       "tls": {
         "enabled": true,
@@ -117,6 +123,55 @@
         "server_name": "pl2.omgcloud.ru",
         "insecure": true,
         "client_fingerprint": null
+      }
+    },
+    {
+      "tag": "🇵🇱 PL 07 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "45.92.143.22",
+      "port": 443,
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "95e489t.pl17.hopnode.icu",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇵🇱 PL 08 - xiaohe",
+      "udp": true,
+      "type": "trojan",
+      "server": "151.115.101.137",
+      "port": 443,
+      "password": "2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.24ip.me",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇵🇱 PL 09 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "45.92.143.22",
+      "port": 443,
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "95e489t.pl17.hopnode.icu",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4",
+        "short_id": ""
       }
     }
   ]

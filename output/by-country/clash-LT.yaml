@@ -6,18 +6,6 @@ log-level: info
 proxies:
 - name: 🇱🇹 LT 01 - xiaohe
   type: vless
-  server: 195.206.235.74
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
-  servername: f0d7aft.nl13.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇱🇹 LT 02 - xiaohe
-  type: vless
   server: 45.15.179.54
   port: 443
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
@@ -34,13 +22,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇱🇹 LT 01 - xiaohe
-  - 🇱🇹 LT 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇱🇹 LT 01 - xiaohe
-  - 🇱🇹 LT 02 - xiaohe
 rules:
 - MATCH,PROXIES

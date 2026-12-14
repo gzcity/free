@@ -33,51 +33,55 @@
       "tag": "🇸🇨 SC 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "ridge79.nookandladle.xyz",
-      "port": 443,
-      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
+      "server": "154.218.15.250",
+      "port": 2083,
+      "uuid": "40af9131-d540-448a-bc56-5bba147a1dc3",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "ridge79.nookandladle.xyz",
+        "server_name": "proxy-1cu.pages.dev",
         "insecure": true,
         "client_fingerprint": null
       },
       "ws": {
-        "path": "/api/ridge/r79-nl",
+        "path": "/",
         "headers": {
-          "Host": "ridge79.nookandladle.xyz"
+          "Host": "proxy-1cu.pages.dev"
         }
       }
     },
     {
       "tag": "🇸🇨 SC 02 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "45.145.56.45",
-      "port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "flow": "",
+      "type": "trojan",
+      "server": "156.226.174.41",
+      "port": 8773,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
       "tls": {
         "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": true,
-        "client_fingerprint": null
+        "server_name": "t21.emnode.top",
+        "insecure": true
       }
     },
     {
       "tag": "🇸🇨 SC 03 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "45.145.56.45",
-      "port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "server": "154.211.8.227",
+      "port": 2087,
+      "uuid": "40af9131-d540-448a-bc56-5bba147a1dc3",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "45.145.56.78",
+        "server_name": "proxy-34l.pages.dev",
         "insecure": true,
         "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "proxy-34l.pages.dev"
+        }
       }
     },
     {
@@ -111,14 +115,16 @@
     {
       "tag": "🇸🇨 SC 06 - xiaohe",
       "udp": true,
-      "type": "trojan",
-      "server": "156.226.174.41",
-      "port": 8773,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "type": "vless",
+      "server": "45.145.56.45",
+      "port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "t21.emnode.top",
-        "insecure": true
+        "server_name": "45.145.56.78",
+        "insecure": true,
+        "client_fingerprint": null
       }
     }
   ]

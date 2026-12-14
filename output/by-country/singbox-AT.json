@@ -23,15 +23,7 @@
         "🇦🇹 AT 09 - xiaohe",
         "🇦🇹 AT 10 - xiaohe",
         "🇦🇹 AT 11 - xiaohe",
-        "🇦🇹 AT 12 - xiaohe",
-        "🇦🇹 AT 13 - xiaohe",
-        "🇦🇹 AT 14 - xiaohe",
-        "🇦🇹 AT 15 - xiaohe",
-        "🇦🇹 AT 16 - xiaohe",
-        "🇦🇹 AT 17 - xiaohe",
-        "🇦🇹 AT 18 - xiaohe",
-        "🇦🇹 AT 19 - xiaohe",
-        "🇦🇹 AT 20 - xiaohe"
+        "🇦🇹 AT 12 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -46,62 +38,20 @@
     {
       "tag": "🇦🇹 AT 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "82.110.60.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "154.47.19.225",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     },
     {
       "tag": "🇦🇹 AT 02 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "leviko-at5939.shopingggg.ir",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 03 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "152.53.1.57",
-      "port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    },
-    {
-      "tag": "🇦🇹 AT 04 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "leviko-at8730.shopingggg.ir",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇦🇹 AT 05 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "leviko-at5939.shopingggg.ir",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 06 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "154.47.19.225",
@@ -111,9 +61,63 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
+    },
+    {
+      "tag": "🇦🇹 AT 03 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "154.47.19.225",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇹 AT 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "154.47.19.225",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇹 AT 05 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "154.47.19.225",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇹 AT 06 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "82.110.60.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇦🇹 AT 07 - xiaohe",
@@ -133,11 +137,17 @@
     {
       "tag": "🇦🇹 AT 08 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "82.110.60.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "154.47.19.225",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
     },
     {
       "tag": "🇦🇹 AT 09 - xiaohe",
@@ -150,24 +160,18 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
     {
       "tag": "🇦🇹 AT 10 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "154.47.19.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "/?telegram---planb_net---planb_net---planb_net---planb_net",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "152.53.1.57",
+      "port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
       "tag": "🇦🇹 AT 11 - xiaohe",
@@ -180,24 +184,15 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true
       }
     },
     {
       "tag": "🇦🇹 AT 12 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "152.53.1.57",
-      "port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    },
-    {
-      "tag": "🇦🇹 AT 13 - xiaohe",
-      "udp": true,
       "type": "vmess",
-      "server": "leviko-at5452.shopingggg.ir",
+      "server": "154.47.19.225",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -205,111 +200,6 @@
       "tls": {
         "enabled": true,
         "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 14 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "154.47.19.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 15 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "154.47.19.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 16 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "154.47.19.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 17 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "leviko-at5939.shopingggg.ir",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 18 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "leviko-at5939.shopingggg.ir",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 19 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "154.47.19.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇹 AT 20 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "154.47.19.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     }

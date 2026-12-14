@@ -12,7 +12,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 FI 01 - xiaohe"
+        "🇫🇮 FI 01 - xiaohe",
+        "🇫🇮 FI 02 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -28,18 +29,30 @@
       "tag": "🇫🇮 FI 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "95.216.27.15",
-      "port": 2054,
-      "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
+      "server": "65.109.182.74",
+      "port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
+      "flow": ""
+    },
+    {
+      "tag": "🇫🇮 FI 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "37.139.40.128",
+      "port": 443,
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "www.google.com",
+        "server_name": "notes128.gazette.help",
         "insecure": true,
-        "client_fingerprint": "chrome",
-        "reality": true,
-        "public_key": "Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM",
-        "short_id": ""
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/api/notes/v128-fi",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        }
       }
     }
   ]
