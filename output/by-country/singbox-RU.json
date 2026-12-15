@@ -12,7 +12,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 - xiaohe"
+        "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
+        "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
+        "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
+        "🇷🇺 俄罗斯 (Russia) 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -27,11 +30,71 @@
     {
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
       "udp": true,
+      "type": "vless",
+      "server": "80.66.79.158",
+      "port": 443,
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "90ac46t.msk1.safetunn.shop",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
+      "udp": true,
       "type": "shadowsocks",
       "server": "130.49.189.158",
       "port": 43558,
       "method": "chacha20-ietf-poly1305",
       "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+    },
+    {
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "104.17.213.101",
+      "port": 2083,
+      "uuid": "9f534ac4-3c58-4a16-8b74-13dff09a0cf1",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "d39333476.pages.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/zip/items/ads",
+        "headers": {
+          "Host": "d39333476.pages.dev"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "104.17.189.34",
+      "port": 2087,
+      "uuid": "9f534ac4-3c58-4a16-8b74-13dff09a0cf1",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "d39333476.pages.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/films/events/documents",
+        "headers": {
+          "Host": "d39333476.pages.dev"
+        }
+      }
     }
   ]
 }

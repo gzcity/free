@@ -15,9 +15,7 @@
         "🇹🇭 TH 01 - xiaohe",
         "🇹🇭 TH 02 - xiaohe",
         "🇹🇭 TH 03 - xiaohe",
-        "🇹🇭 TH 04 - xiaohe",
-        "🇹🇭 TH 05 - xiaohe",
-        "🇹🇭 TH 06 - xiaohe"
+        "🇹🇭 TH 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -62,17 +60,12 @@
     {
       "tag": "🇹🇭 TH 03 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "13.227.65.121",
-      "port": 80,
-      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
-      "flow": "",
-      "ws": {
-        "path": "/zaya",
-        "headers": {
-          "Host": "d18hybc8il36ui.cloudfront.net"
-        }
-      }
+      "type": "vmess",
+      "server": "43.152.242.198",
+      "port": 39796,
+      "uuid": "e30edbbd-c5cf-4547-ec6b-4496a7fa643f",
+      "alterId": 0,
+      "security": "auto"
     },
     {
       "tag": "🇹🇭 TH 04 - xiaohe",
@@ -80,42 +73,12 @@
       "type": "vless",
       "server": "aisplay.ais.co.th",
       "port": 80,
-      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
       "flow": "",
       "ws": {
-        "path": "/zaya",
+        "path": "/yay",
         "headers": {
-          "Host": "d18hybc8il36ui.cloudfront.net"
-        }
-      }
-    },
-    {
-      "tag": "🇹🇭 TH 05 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "aisplay.ais.co.th",
-      "port": 80,
-      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
-      "flow": "",
-      "ws": {
-        "path": "/zaya",
-        "headers": {
-          "Host": "d18hybc8il36ui.cloudfront.net"
-        }
-      }
-    },
-    {
-      "tag": "🇹🇭 TH 06 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "aisplay.ais.co.th",
-      "port": 80,
-      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
-      "flow": "",
-      "ws": {
-        "path": "/zaya",
-        "headers": {
-          "Host": "d18hybc8il36ui.cloudfront.net"
+          "Host": "d37bawnvqx75hf.cloudfront.net"
         }
       }
     }
