@@ -13,7 +13,8 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇿 CZ 01 - xiaohe",
-        "🇨🇿 CZ 02 - xiaohe"
+        "🇨🇿 CZ 02 - xiaohe",
+        "🇨🇿 CZ 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -36,6 +37,24 @@
     },
     {
       "tag": "🇨🇿 CZ 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "95.182.80.144",
+      "port": 8443,
+      "uuid": "2db97b2a-8ce7-484c-99b2-51d96e563937",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.speedtest.net",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 03 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "152.233.16.130",

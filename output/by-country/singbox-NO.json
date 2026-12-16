@@ -15,7 +15,8 @@
         "🇳🇴 NO 01 - xiaohe",
         "🇳🇴 NO 02 - xiaohe",
         "🇳🇴 NO 03 - xiaohe",
-        "🇳🇴 NO 04 - xiaohe"
+        "🇳🇴 NO 04 - xiaohe",
+        "🇳🇴 NO 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -53,7 +54,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "82.40.51.15",
+        "server_name": "",
         "insecure": true
       }
     },
@@ -61,8 +62,23 @@
       "tag": "🇳🇴 NO 03 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "82.40.51.15",
-      "port": 11371,
+      "server": "82.40.51.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "82.40.51.17",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇳🇴 NO 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.40.51.17",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -73,7 +89,7 @@
       }
     },
     {
-      "tag": "🇳🇴 NO 04 - xiaohe",
+      "tag": "🇳🇴 NO 05 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "82.40.51.17",
