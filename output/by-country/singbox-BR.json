@@ -17,10 +17,7 @@
         "🇧🇷 BR 03 - xiaohe",
         "🇧🇷 BR 04 - xiaohe",
         "🇧🇷 BR 05 - xiaohe",
-        "🇧🇷 BR 06 - xiaohe",
-        "🇧🇷 BR 07 - xiaohe",
-        "🇧🇷 BR 08 - xiaohe",
-        "🇧🇷 BR 09 - xiaohe"
+        "🇧🇷 BR 06 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -35,17 +32,11 @@
     {
       "tag": "🇧🇷 BR 01 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "186.241.190.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "186.241.190.8",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "200.102.179.179",
+      "port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
     },
     {
       "tag": "🇧🇷 BR 02 - xiaohe",
@@ -66,8 +57,8 @@
       "tag": "🇧🇷 BR 03 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "186.241.190.8",
-      "port": 1270,
+      "server": "186.241.190.6",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -80,56 +71,35 @@
     {
       "tag": "🇧🇷 BR 04 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "8.219.155.125",
-      "port": 443,
-      "uuid": "7b102311-43fd-4e8f-877e-8090623c101d",
-      "flow": "",
+      "type": "vmess",
+      "server": "186.241.190.6",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "vp10.pages.dev",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "vp10.pages.dev"
-        }
+        "server_name": "186.241.190.6",
+        "insecure": true
       }
     },
     {
       "tag": "🇧🇷 BR 05 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "186.241.190.8",
-      "port": 1270,
+      "server": "186.241.190.6",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "186.241.190.8",
+        "server_name": "186.241.190.6",
         "insecure": true
       }
     },
     {
       "tag": "🇧🇷 BR 06 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "103.88.232.55",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇷 BR 07 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "103.14.27.207",
@@ -140,36 +110,6 @@
       "tls": {
         "enabled": true,
         "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇷 BR 08 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "103.14.27.239",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "103.14.27.239",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇷 BR 09 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "103.14.27.239",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "103.14.27.239",
         "insecure": true
       }
     }
