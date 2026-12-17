@@ -23,8 +23,7 @@
         "🇨🇭 CH 09 - xiaohe",
         "🇨🇭 CH 10 - xiaohe",
         "🇨🇭 CH 11 - xiaohe",
-        "🇨🇭 CH 12 - xiaohe",
-        "🇨🇭 CH 13 - xiaohe"
+        "🇨🇭 CH 12 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -40,7 +39,7 @@
       "tag": "🇨🇭 CH 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "79.127.184.75",
+      "server": "23.166.88.147",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -48,17 +47,29 @@
     {
       "tag": "🇨🇭 CH 02 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "186.190.215.207",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "server": "57.129.130.10",
+      "port": 52014,
+      "uuid": "bca740c6-6704-48ba-99da-7d7a31768d73",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev"
+        }
+      }
     },
     {
       "tag": "🇨🇭 CH 03 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "23.166.88.63",
+      "server": "82.153.233.45",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -67,7 +78,7 @@
       "tag": "🇨🇭 CH 04 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "178.94.213.9",
+      "server": "23.166.88.127",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -75,23 +86,17 @@
     {
       "tag": "🇨🇭 CH 05 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.94.213.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.94.213.8",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "79.127.184.118",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇨🇭 CH 06 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "79.127.184.104",
+      "server": "178.94.213.9",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -100,7 +105,7 @@
       "tag": "🇨🇭 CH 07 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "23.166.88.127",
+      "server": "23.166.88.65",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -109,7 +114,7 @@
       "tag": "🇨🇭 CH 08 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "23.166.88.147",
+      "server": "79.127.184.104",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -117,29 +122,14 @@
     {
       "tag": "🇨🇭 CH 09 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.94.213.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.94.213.8",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇭 CH 10 - xiaohe",
-      "udp": true,
       "type": "shadowsocks",
-      "server": "178.94.213.9",
+      "server": "79.127.184.75",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 11 - xiaohe",
+      "tag": "🇨🇭 CH 10 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "186.190.215.207",
@@ -148,28 +138,22 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 12 - xiaohe",
+      "tag": "🇨🇭 CH 11 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "23.166.88.65",
+      "server": "82.153.233.45",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇭 CH 13 - xiaohe",
+      "tag": "🇨🇭 CH 12 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.94.213.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "23.166.88.63",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ]
 }
