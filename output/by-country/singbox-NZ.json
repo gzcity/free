@@ -14,8 +14,7 @@
       "outbounds": [
         "🇳🇿 NZ 01 - xiaohe",
         "🇳🇿 NZ 02 - xiaohe",
-        "🇳🇿 NZ 03 - xiaohe",
-        "🇳🇿 NZ 04 - xiaohe"
+        "🇳🇿 NZ 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -38,7 +37,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "None",
         "insecure": true
       }
     },
@@ -69,21 +68,6 @@
       "tls": {
         "enabled": true,
         "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇳🇿 NZ 04 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "62.93.164.113",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
         "insecure": true
       }
     }
