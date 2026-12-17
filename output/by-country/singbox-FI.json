@@ -14,7 +14,9 @@
       "outbounds": [
         "🇫🇮 FI 01 - xiaohe",
         "🇫🇮 FI 02 - xiaohe",
-        "🇫🇮 FI 03 - xiaohe"
+        "🇫🇮 FI 03 - xiaohe",
+        "🇫🇮 FI 04 - xiaohe",
+        "🇫🇮 FI 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -47,8 +49,32 @@
     {
       "tag": "🇫🇮 FI 03 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "107.149.35.15",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇮 FI 04 - xiaohe",
+      "udp": true,
       "type": "vless",
-      "server": "82.41.162.83",
+      "server": "65.109.182.74",
+      "port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
+      "flow": ""
+    },
+    {
+      "tag": "🇫🇮 FI 05 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "82.24.154.90",
       "port": 443,
       "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
       "flow": "",

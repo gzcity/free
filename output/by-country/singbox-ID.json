@@ -19,7 +19,8 @@
         "🇮🇩 ID 05 - xiaohe",
         "🇮🇩 ID 06 - xiaohe",
         "🇮🇩 ID 07 - xiaohe",
-        "🇮🇩 ID 08 - xiaohe"
+        "🇮🇩 ID 08 - xiaohe",
+        "🇮🇩 ID 09 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -42,7 +43,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true
       }
     },
@@ -72,7 +73,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -87,7 +88,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "None",
+        "server_name": "",
         "insecure": true
       }
     },
@@ -148,6 +149,21 @@
       "tls": {
         "enabled": true,
         "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇮🇩 ID 09 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "87.229.48.6",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
         "insecure": true
       }
     }
