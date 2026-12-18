@@ -12,7 +12,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 CZ 01 - xiaohe"
+        "🇨🇿 CZ 01 - xiaohe",
+        "🇨🇿 CZ 02 - xiaohe",
+        "🇨🇿 CZ 03 - xiaohe",
+        "🇨🇿 CZ 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -26,6 +29,51 @@
     },
     {
       "tag": "🇨🇿 CZ 01 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "91.146.124.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "91.146.124.8",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 02 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "91.146.124.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 03 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "91.146.124.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "91.146.124.8",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 04 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "152.233.16.130",

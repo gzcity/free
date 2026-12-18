@@ -13,9 +13,7 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 SC 01 - xiaohe",
-        "🇸🇨 SC 02 - xiaohe",
-        "🇸🇨 SC 03 - xiaohe",
-        "🇸🇨 SC 04 - xiaohe"
+        "🇸🇨 SC 02 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -55,34 +53,6 @@
         "server_name": "45.145.56.78",
         "insecure": true,
         "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇸🇨 SC 03 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "45.145.56.45",
-      "port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇸🇨 SC 04 - xiaohe",
-      "udp": true,
-      "type": "trojan",
-      "server": "gzcmtj.alibabaapi6.com",
-      "port": 33028,
-      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
       }
     }
   ]
