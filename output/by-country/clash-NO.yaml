@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - xiaohe
   type: vmess
-  server: 82.47.148.24
+  server: 82.47.148.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇴 NO 02 - xiaohe
   type: vmess
   server: 82.47.148.24
@@ -25,10 +25,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇴 NO 03 - xiaohe
   type: vmess
-  server: 82.47.148.24
+  server: 82.47.148.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇴 NO 04 - xiaohe
   type: vmess
   server: 82.47.148.24
@@ -50,6 +50,17 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 05 - xiaohe
   type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 06 - xiaohe
+  type: vmess
   server: 82.47.148.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -58,18 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇴 NO 06 - xiaohe
-  type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇳🇴 NO 07 - xiaohe
   type: vmess
   server: 82.47.148.24
@@ -83,7 +83,7 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 08 - xiaohe
   type: vmess
-  server: 82.47.148.24
+  server: 82.47.148.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -94,7 +94,7 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 09 - xiaohe
   type: vmess
-  server: 82.47.148.24
+  server: 82.47.148.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -127,18 +127,7 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 12 - xiaohe
   type: vmess
-  server: 82.40.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.40.51.17
-- name: 🇳🇴 NO 13 - xiaohe
-  type: vmess
-  server: 82.47.148.24
+  server: 82.47.148.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -146,7 +135,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇳🇴 NO 13 - xiaohe
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇳🇴 NO 14 - xiaohe
   type: vmess
   server: 82.47.148.24
@@ -157,8 +157,70 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇴 NO 15 - xiaohe
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
+- name: 🇳🇴 NO 16 - xiaohe
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 17 - xiaohe
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇴 NO 18 - xiaohe
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 19 - xiaohe
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 20 - xiaohe
+  type: ss
+  server: 217.79.117.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇴 NO 21 - xiaohe
   type: vmess
   server: 82.47.148.24
   port: 11371
@@ -169,6 +231,72 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇴 NO 22 - xiaohe
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 23 - xiaohe
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 24 - xiaohe
+  type: vmess
+  server: 82.40.51.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇴 NO 25 - xiaohe
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇴 NO 26 - xiaohe
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 27 - xiaohe
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -189,6 +317,18 @@ proxy-groups:
   - 🇳🇴 NO 13 - xiaohe
   - 🇳🇴 NO 14 - xiaohe
   - 🇳🇴 NO 15 - xiaohe
+  - 🇳🇴 NO 16 - xiaohe
+  - 🇳🇴 NO 17 - xiaohe
+  - 🇳🇴 NO 18 - xiaohe
+  - 🇳🇴 NO 19 - xiaohe
+  - 🇳🇴 NO 20 - xiaohe
+  - 🇳🇴 NO 21 - xiaohe
+  - 🇳🇴 NO 22 - xiaohe
+  - 🇳🇴 NO 23 - xiaohe
+  - 🇳🇴 NO 24 - xiaohe
+  - 🇳🇴 NO 25 - xiaohe
+  - 🇳🇴 NO 26 - xiaohe
+  - 🇳🇴 NO 27 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -209,5 +349,17 @@ proxy-groups:
   - 🇳🇴 NO 13 - xiaohe
   - 🇳🇴 NO 14 - xiaohe
   - 🇳🇴 NO 15 - xiaohe
+  - 🇳🇴 NO 16 - xiaohe
+  - 🇳🇴 NO 17 - xiaohe
+  - 🇳🇴 NO 18 - xiaohe
+  - 🇳🇴 NO 19 - xiaohe
+  - 🇳🇴 NO 20 - xiaohe
+  - 🇳🇴 NO 21 - xiaohe
+  - 🇳🇴 NO 22 - xiaohe
+  - 🇳🇴 NO 23 - xiaohe
+  - 🇳🇴 NO 24 - xiaohe
+  - 🇳🇴 NO 25 - xiaohe
+  - 🇳🇴 NO 26 - xiaohe
+  - 🇳🇴 NO 27 - xiaohe
 rules:
 - MATCH,PROXIES
