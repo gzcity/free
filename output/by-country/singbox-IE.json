@@ -19,7 +19,10 @@
         "🇮🇪 IE 05 - xiaohe",
         "🇮🇪 IE 06 - xiaohe",
         "🇮🇪 IE 07 - xiaohe",
-        "🇮🇪 IE 08 - xiaohe"
+        "🇮🇪 IE 08 - xiaohe",
+        "🇮🇪 IE 09 - xiaohe",
+        "🇮🇪 IE 10 - xiaohe",
+        "🇮🇪 IE 11 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -35,10 +38,10 @@
       "tag": "🇮🇪 IE 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "168.63.59.158",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "EBR89GTXOv0eyVUx"
+      "server": "151.245.149.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇮🇪 IE 02 - xiaohe",
@@ -58,11 +61,17 @@
     {
       "tag": "🇮🇪 IE 03 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "168.63.59.158",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "EBR89GTXOv0eyVUx"
+      "type": "vmess",
+      "server": "185.204.92.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     },
     {
       "tag": "🇮🇪 IE 04 - xiaohe",
@@ -113,14 +122,14 @@
       "tag": "🇮🇪 IE 07 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "185.204.92.17",
-      "port": 1270,
+      "server": "151.245.149.15",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "151.245.149.15",
         "insecure": true
       }
     },
@@ -136,6 +145,51 @@
       "tls": {
         "enabled": true,
         "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇮🇪 IE 09 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "185.204.92.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇮🇪 IE 10 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "185.204.92.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇮🇪 IE 11 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "185.204.92.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     }

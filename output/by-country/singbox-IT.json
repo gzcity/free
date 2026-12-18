@@ -52,21 +52,6 @@
       "tag": "🇮🇹 意大利 (Italy) 03 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "185.164.175.26",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "185.164.175.26",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇮🇹 意大利 (Italy) 04 - xiaohe",
-      "udp": true,
-      "type": "vmess",
       "server": "185.164.175.33",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -75,6 +60,21 @@
       "tls": {
         "enabled": true,
         "server_name": "185.164.175.33",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇮🇹 意大利 (Italy) 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "185.164.175.26",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "185.164.175.26",
         "insecure": true
       }
     },
@@ -97,14 +97,14 @@
       "tag": "🇮🇹 意大利 (Italy) 06 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "185.164.175.26",
-      "port": 1270,
+      "server": "185.164.175.42",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "185.164.175.26",
+        "server_name": "185.164.175.42",
         "insecure": true
       }
     },
@@ -112,14 +112,14 @@
       "tag": "🇮🇹 意大利 (Italy) 07 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "185.164.175.33",
+      "server": "185.164.175.42",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "185.164.175.33",
+        "server_name": "185.164.175.42",
         "insecure": true
       }
     }
