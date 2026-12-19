@@ -13,7 +13,8 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇻 LV 01 - xiaohe",
-        "🇱🇻 LV 02 - xiaohe"
+        "🇱🇻 LV 02 - xiaohe",
+        "🇱🇻 LV 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -29,7 +30,25 @@
       "tag": "🇱🇻 LV 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "e842det.lv1.hopnode.icu",
+      "server": "82.24.145.222",
+      "port": 443,
+      "uuid": "c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "e842det.lv1.hopnode.icu",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇱🇻 LV 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "82.41.162.98",
       "port": 443,
       "uuid": "c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd",
       "flow": "",
@@ -44,10 +63,10 @@
       }
     },
     {
-      "tag": "🇱🇻 LV 02 - xiaohe",
+      "tag": "🇱🇻 LV 03 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "82.24.145.222",
+      "server": "e842det.lv1.hopnode.icu",
       "port": 443,
       "uuid": "c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd",
       "flow": "",
@@ -55,7 +74,7 @@
         "enabled": true,
         "server_name": "e842det.lv1.hopnode.icu",
         "insecure": true,
-        "client_fingerprint": "firefox",
+        "client_fingerprint": "chrome",
         "reality": true,
         "public_key": "7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw",
         "short_id": ""
