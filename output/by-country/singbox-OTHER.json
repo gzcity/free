@@ -12,8 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe",
-        "🌐 其他地区 (Other) 02 - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -28,21 +27,8 @@
     {
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
       "udp": true,
-      "type": "trojan",
-      "server": "104.18.152.175",
-      "port": 443,
-      "password": "humanity",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ignitelimit.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🌐 其他地区 (Other) 02 - xiaohe",
-      "udp": true,
       "type": "vless",
-      "server": "104.16.10.9",
+      "server": "162.159.254.3",
       "port": 443,
       "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "flow": "",

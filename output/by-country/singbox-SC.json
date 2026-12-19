@@ -45,16 +45,14 @@
     {
       "tag": "🇸🇨 SC 02 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "156.226.168.118",
-      "port": 56045,
-      "uuid": "d482e657-ef11-45d1-8fc9-1533a26ae35a",
-      "flow": "",
+      "type": "trojan",
+      "server": "156.226.174.41",
+      "port": 8773,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
       "tls": {
         "enabled": true,
-        "server_name": "156.226.168.118",
-        "insecure": true,
-        "client_fingerprint": null
+        "server_name": "t21.emnode.top",
+        "insecure": true
       }
     },
     {
