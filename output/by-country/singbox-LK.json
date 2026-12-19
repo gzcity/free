@@ -50,16 +50,16 @@
     {
       "tag": "🇱🇰 LK 02 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "104.26.12.54",
-      "port": 8080,
-      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
-      "flow": "",
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "free.nadun.store"
-        }
+      "type": "vmess",
+      "server": "158.173.246.98",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
       }
     },
     {
@@ -110,21 +110,6 @@
     {
       "tag": "🇱🇰 LK 06 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "158.173.246.98",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇱🇰 LK 07 - xiaohe",
-      "udp": true,
       "type": "vless",
       "server": "104.16.148.244",
       "port": 8080,
@@ -135,6 +120,21 @@
         "headers": {
           "Host": "free.nadun.store"
         }
+      }
+    },
+    {
+      "tag": "🇱🇰 LK 07 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "158.173.246.98",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
       }
     },
     {
@@ -155,16 +155,16 @@
     {
       "tag": "🇱🇰 LK 09 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "158.173.246.98",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
+      "type": "vless",
+      "server": "104.16.148.244",
+      "port": 8080,
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
+      "flow": "",
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "free.nadun.store"
+        }
       }
     }
   ]

@@ -24,7 +24,15 @@
         "🇸🇪 SE 10 - xiaohe",
         "🇸🇪 SE 11 - xiaohe",
         "🇸🇪 SE 12 - xiaohe",
-        "🇸🇪 SE 13 - xiaohe"
+        "🇸🇪 SE 13 - xiaohe",
+        "🇸🇪 SE 14 - xiaohe",
+        "🇸🇪 SE 15 - xiaohe",
+        "🇸🇪 SE 16 - xiaohe",
+        "🇸🇪 SE 17 - xiaohe",
+        "🇸🇪 SE 18 - xiaohe",
+        "🇸🇪 SE 19 - xiaohe",
+        "🇸🇪 SE 20 - xiaohe",
+        "🇸🇪 SE 21 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -40,7 +48,7 @@
       "tag": "🇸🇪 SE 01 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "45.159.13.8",
+      "server": "62.93.166.148",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -69,6 +77,45 @@
     {
       "tag": "🇸🇪 SE 03 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "151.247.88.60",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "151.247.88.60",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "45.159.13.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 05 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "45.159.13.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇸🇪 SE 06 - xiaohe",
+      "udp": true,
       "type": "shadowsocks",
       "server": "45.159.13.18",
       "port": 19999,
@@ -76,22 +123,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇪 SE 04 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "151.247.88.33",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "151.247.88.33",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇪 SE 05 - xiaohe",
+      "tag": "🇸🇪 SE 07 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "151.247.88.62",
@@ -101,31 +133,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇪 SE 06 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "45.159.13.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇸🇪 SE 07 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "151.247.88.87",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "151.247.88.62",
         "insecure": true
       }
     },
@@ -133,14 +141,14 @@
       "tag": "🇸🇪 SE 08 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "151.247.88.44",
+      "server": "151.247.88.53",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "151.247.88.53",
         "insecure": true
       }
     },
@@ -162,6 +170,21 @@
     {
       "tag": "🇸🇪 SE 10 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "151.247.88.26",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 11 - xiaohe",
+      "udp": true,
       "type": "shadowsocks",
       "server": "138.199.55.243",
       "port": 19999,
@@ -169,22 +192,22 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇪 SE 11 - xiaohe",
+      "tag": "🇸🇪 SE 12 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "151.247.88.33",
+      "server": "151.247.88.60",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "151.247.88.33",
+        "server_name": "151.247.88.60",
         "insecure": true
       }
     },
     {
-      "tag": "🇸🇪 SE 12 - xiaohe",
+      "tag": "🇸🇪 SE 13 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "151.247.88.27",
@@ -193,7 +216,22 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇪 SE 13 - xiaohe",
+      "tag": "🇸🇪 SE 14 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.247.88.60",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "151.247.88.60",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 15 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "151.247.88.69",
@@ -203,7 +241,97 @@
       "security": "auto",
       "tls": {
         "enabled": true,
+        "server_name": "151.247.88.69",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 16 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.247.88.62",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "151.247.88.62",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 17 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.247.88.62",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 18 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.247.88.53",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "151.247.88.53",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 19 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.247.88.44",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 20 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "45.159.13.6",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
         "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇪 SE 21 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.247.88.87",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     }
