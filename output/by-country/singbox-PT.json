@@ -13,7 +13,8 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇹 PT 01 - xiaohe",
-        "🇵🇹 PT 02 - xiaohe"
+        "🇵🇹 PT 02 - xiaohe",
+        "🇵🇹 PT 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -28,6 +29,21 @@
     {
       "tag": "🇵🇹 PT 01 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "185.222.203.6",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇵🇹 PT 02 - xiaohe",
+      "udp": true,
       "type": "shadowsocks",
       "server": "185.231.233.146",
       "port": 19999,
@@ -35,7 +51,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇵🇹 PT 02 - xiaohe",
+      "tag": "🇵🇹 PT 03 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "185.222.203.6",

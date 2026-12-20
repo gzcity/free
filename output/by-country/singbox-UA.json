@@ -19,8 +19,7 @@
         "🇺🇦 UA 05 - xiaohe",
         "🇺🇦 UA 06 - xiaohe",
         "🇺🇦 UA 07 - xiaohe",
-        "🇺🇦 UA 08 - xiaohe",
-        "🇺🇦 UA 09 - xiaohe"
+        "🇺🇦 UA 08 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -36,7 +35,7 @@
       "tag": "🇺🇦 UA 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "212.189.119.151",
+      "server": "78.232.2.237",
       "port": 443,
       "uuid": "7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30",
       "flow": "",
@@ -51,7 +50,7 @@
       "tag": "🇺🇦 UA 02 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "78.232.2.237",
+      "server": "78.232.4.117",
       "port": 443,
       "uuid": "7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30",
       "flow": "",
@@ -66,7 +65,7 @@
       "tag": "🇺🇦 UA 03 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "212.189.119.153",
+      "server": "78.232.6.168",
       "port": 443,
       "uuid": "7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30",
       "flow": "",
@@ -81,7 +80,7 @@
       "tag": "🇺🇦 UA 04 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "78.232.5.178",
+      "server": "78.232.4.205",
       "port": 443,
       "uuid": "7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30",
       "flow": "",
@@ -95,23 +94,23 @@
     {
       "tag": "🇺🇦 UA 05 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.94.237.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
+      "type": "vless",
+      "server": "212.189.119.153",
+      "port": 443,
+      "uuid": "7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "",
-        "insecure": true
+        "server_name": "a7hyvz.qevdul.ir",
+        "insecure": true,
+        "client_fingerprint": null
       }
     },
     {
       "tag": "🇺🇦 UA 06 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "78.232.4.205",
+      "server": "78.232.32.197",
       "port": 443,
       "uuid": "7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30",
       "flow": "",
@@ -126,7 +125,7 @@
       "tag": "🇺🇦 UA 07 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "78.232.6.168",
+      "server": "212.189.119.151",
       "port": 443,
       "uuid": "7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30",
       "flow": "",
@@ -139,21 +138,6 @@
     },
     {
       "tag": "🇺🇦 UA 08 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "78.232.4.117",
-      "port": 443,
-      "uuid": "7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "a7hyvz.qevdul.ir",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇺🇦 UA 09 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "178.94.237.9",
