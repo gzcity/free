@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - xiaohe
   type: vless
-  server: 78.232.2.237
+  server: 78.232.4.117
   port: 443
   uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
@@ -15,7 +15,7 @@ proxies:
   servername: a7hyvz.qevdul.ir
 - name: 🇺🇦 UA 02 - xiaohe
   type: vless
-  server: 78.232.4.117
+  server: 78.232.32.197
   port: 443
   uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
@@ -24,7 +24,7 @@ proxies:
   servername: a7hyvz.qevdul.ir
 - name: 🇺🇦 UA 03 - xiaohe
   type: vless
-  server: 78.232.6.168
+  server: 212.189.119.153
   port: 443
   uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
@@ -42,7 +42,7 @@ proxies:
   servername: a7hyvz.qevdul.ir
 - name: 🇺🇦 UA 05 - xiaohe
   type: vless
-  server: 212.189.119.153
+  server: 78.232.6.168
   port: 443
   uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
@@ -50,15 +50,22 @@ proxies:
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
 - name: 🇺🇦 UA 06 - xiaohe
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 07 - xiaohe
   type: vless
-  server: 78.232.32.197
+  server: 78.232.5.178
   port: 443
   uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
-- name: 🇺🇦 UA 07 - xiaohe
+- name: 🇺🇦 UA 08 - xiaohe
   type: vless
   server: 212.189.119.151
   port: 443
@@ -67,13 +74,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
-- name: 🇺🇦 UA 08 - xiaohe
-  type: ss
-  server: 178.94.237.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 UA 09 - xiaohe
+  type: vless
+  server: 78.232.2.237
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -87,6 +96,7 @@ proxy-groups:
   - 🇺🇦 UA 06 - xiaohe
   - 🇺🇦 UA 07 - xiaohe
   - 🇺🇦 UA 08 - xiaohe
+  - 🇺🇦 UA 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -100,5 +110,6 @@ proxy-groups:
   - 🇺🇦 UA 06 - xiaohe
   - 🇺🇦 UA 07 - xiaohe
   - 🇺🇦 UA 08 - xiaohe
+  - 🇺🇦 UA 09 - xiaohe
 rules:
 - MATCH,PROXIES
