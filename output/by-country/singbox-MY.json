@@ -13,7 +13,8 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇾 MY 01 - xiaohe",
-        "🇲🇾 MY 02 - xiaohe"
+        "🇲🇾 MY 02 - xiaohe",
+        "🇲🇾 MY 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -28,15 +29,6 @@
     {
       "tag": "🇲🇾 MY 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "152.233.3.33",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇲🇾 MY 02 - xiaohe",
-      "udp": true,
       "type": "trojan",
       "server": "47.250.84.25",
       "port": 443,
@@ -46,6 +38,24 @@
         "server_name": "47.250.84.25",
         "insecure": true
       }
+    },
+    {
+      "tag": "🇲🇾 MY 02 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "152.233.3.33",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇲🇾 MY 03 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "152.233.3.33",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ]
 }
