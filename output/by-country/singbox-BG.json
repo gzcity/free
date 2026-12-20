@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - xiaohe"
+        "🇧🇬 BG 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,13 +25,19 @@
       "tag": "block"
     },
     {
-      "tag": "🇻🇳 VN 01 (家宽) - xiaohe",
+      "tag": "🇧🇬 BG 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "171.244.3.121",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "server": "78.232.2.237",
+      "port": 443,
+      "uuid": "7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "e2wvh8.qevdul.ir",
+        "insecure": true,
+        "client_fingerprint": null
+      }
     }
   ]
 }

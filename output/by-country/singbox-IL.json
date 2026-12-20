@@ -30,13 +30,22 @@
       "tag": "🇮🇱 IL 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "79.176.255.9",
+      "server": "79.176.255.18",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇮🇱 IL 02 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "79.176.255.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇮🇱 IL 03 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "79.176.255.15",
@@ -49,15 +58,6 @@
         "server_name": "79.176.255.15",
         "insecure": true
       }
-    },
-    {
-      "tag": "🇮🇱 IL 03 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "79.176.255.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ]
 }

@@ -44,6 +44,21 @@
     {
       "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "87.83.235.15",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "87.83.235.15",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
+      "udp": true,
       "type": "vless",
       "server": "210.0.244.253",
       "port": 443,
@@ -57,21 +72,6 @@
         "reality": true,
         "public_key": "sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE",
         "short_id": ""
-      }
-    },
-    {
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "87.83.235.15",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "87.83.235.15",
-        "insecure": true
       }
     }
   ]

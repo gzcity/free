@@ -17,23 +17,16 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 02 - xiaohe
   type: vmess
-  server: 186.241.190.8
-  port: 1270
+  server: 186.241.190.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇷 BR 03 - xiaohe
-  type: ss
-  server: 200.102.179.179
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇧🇷 BR 04 - xiaohe
   type: vmess
   server: 186.241.190.8
   port: 1270
@@ -43,8 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 186.241.190.8
-- name: 🇧🇷 BR 05 - xiaohe
+  servername: xmfhlpy.com
+- name: 🇧🇷 BR 04 - xiaohe
   type: vmess
   server: 186.241.190.17
   port: 1270
@@ -55,7 +48,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 06 - xiaohe
+- name: 🇧🇷 BR 05 - xiaohe
   type: vmess
   server: 186.241.190.6
   port: 11371
@@ -66,17 +59,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 07 - xiaohe
+- name: 🇧🇷 BR 06 - xiaohe
   type: vmess
-  server: 186.241.190.6
-  port: 11371
+  server: 186.241.190.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 186.241.190.8
+- name: 🇧🇷 BR 07 - xiaohe
+  type: ss
+  server: 200.102.179.179
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
 - name: 🇧🇷 BR 08 - xiaohe
   type: vmess
   server: 186.241.190.17
