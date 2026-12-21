@@ -12,11 +12,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 ID 01 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
-        "🇺🇸 美国 (United States) 03 (家宽) - xiaohe",
+        "🇮🇩 ID 03 (家宽) - xiaohe",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
-        "🇻🇳 VN 05 (家宽) - xiaohe"
+        "🇺🇸 美国 (United States) 05 (家宽) - xiaohe",
+        "🇺🇸 美国 (United States) 06 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -29,17 +31,15 @@
       "tag": "block"
     },
     {
-      "tag": "🇮🇩 ID 01 (家宽) - xiaohe",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "87.229.48.6",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
+      "type": "trojan",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
         "insecure": true
       }
     },
@@ -59,18 +59,18 @@
       }
     },
     {
-      "tag": "🇺🇸 美国 (United States) 03 (家宽) - xiaohe",
+      "tag": "🇮🇩 ID 03 (家宽) - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "2.27.243.120",
-      "port": 443,
-      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
-      "flow": "",
+      "type": "vmess",
+      "server": "87.229.48.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "germanyhetz.onlineblog.ir",
-        "insecure": true,
-        "client_fingerprint": null
+        "server_name": "",
+        "insecure": true
       }
     },
     {
@@ -92,13 +92,52 @@
       }
     },
     {
-      "tag": "🇻🇳 VN 05 (家宽) - xiaohe",
+      "tag": "🇺🇸 美国 (United States) 05 (家宽) - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "171.244.3.121",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "server": "2.27.243.120",
+      "port": 443,
+      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "germanyhetz.onlineblog.ir",
+        "insecure": true,
+        "client_fingerprint": null
+      }
+    },
+    {
+      "tag": "🇺🇸 美国 (United States) 06 (家宽) - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "3b4fabt.al1.safetunn.shop",
+      "port": 443,
+      "uuid": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "3b4fabt.al1.safetunn.shop",
+        "insecure": true,
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "87.83.235.15",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
     }
   ]
 }

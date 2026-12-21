@@ -33,21 +33,6 @@
       "tag": "🇸🇰 SK 01 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "217.79.119.67",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇸🇰 SK 02 - xiaohe",
-      "udp": true,
-      "type": "vmess",
       "server": "178.83.150.6",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -60,7 +45,7 @@
       }
     },
     {
-      "tag": "🇸🇰 SK 03 - xiaohe",
+      "tag": "🇸🇰 SK 02 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "217.79.119.67",
@@ -69,7 +54,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇰 SK 04 - xiaohe",
+      "tag": "🇸🇰 SK 03 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.83.150.8",
@@ -80,6 +65,21 @@
       "tls": {
         "enabled": true,
         "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇰 SK 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "217.79.119.67",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
         "insecure": true
       }
     },
