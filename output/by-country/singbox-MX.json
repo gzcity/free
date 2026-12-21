@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
+        "🇲🇽 MX 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,13 +25,13 @@
       "tag": "block"
     },
     {
-      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
+      "tag": "🇲🇽 MX 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "trtn.fusetea.ir",
-      "port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
+      "server": "178.93.231.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ]
 }

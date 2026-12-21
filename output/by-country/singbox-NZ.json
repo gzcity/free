@@ -31,6 +31,21 @@
     {
       "tag": "🇳🇿 NZ 01 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "151.241.36.6",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇳🇿 NZ 02 - xiaohe",
+      "udp": true,
       "type": "shadowsocks",
       "server": "151.241.36.9",
       "port": 19999,
@@ -38,7 +53,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇳🇿 NZ 02 - xiaohe",
+      "tag": "🇳🇿 NZ 03 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "62.93.164.113",
@@ -49,21 +64,6 @@
       "tls": {
         "enabled": true,
         "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇳🇿 NZ 03 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "151.241.36.15",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
         "insecure": true
       }
     },
@@ -86,7 +86,7 @@
       "tag": "🇳🇿 NZ 05 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "151.241.36.6",
+      "server": "151.241.36.15",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,

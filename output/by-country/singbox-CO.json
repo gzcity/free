@@ -14,7 +14,8 @@
       "outbounds": [
         "🇨🇴 CO 01 - xiaohe",
         "🇨🇴 CO 02 - xiaohe",
-        "🇨🇴 CO 03 - xiaohe"
+        "🇨🇴 CO 03 - xiaohe",
+        "🇨🇴 CO 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -37,7 +38,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "78.105.114.8",
         "insecure": true
       }
     },
@@ -58,6 +59,21 @@
     },
     {
       "tag": "🇨🇴 CO 03 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "78.105.114.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "78.105.114.8",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇴 CO 04 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "78.105.114.15",

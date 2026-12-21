@@ -16,7 +16,8 @@
         "🇲🇾 MY 02 - xiaohe",
         "🇲🇾 MY 03 - xiaohe",
         "🇲🇾 MY 04 - xiaohe",
-        "🇲🇾 MY 05 - xiaohe"
+        "🇲🇾 MY 05 - xiaohe",
+        "🇲🇾 MY 06 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -31,6 +32,15 @@
     {
       "tag": "🇲🇾 MY 01 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "152.233.3.33",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇲🇾 MY 02 - xiaohe",
+      "udp": true,
       "type": "vmess",
       "server": "152.233.3.33",
       "port": 1270,
@@ -42,15 +52,6 @@
         "server_name": "",
         "insecure": true
       }
-    },
-    {
-      "tag": "🇲🇾 MY 02 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "152.233.3.33",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇲🇾 MY 03 - xiaohe",
@@ -84,6 +85,21 @@
     },
     {
       "tag": "🇲🇾 MY 05 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "152.233.3.33",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇲🇾 MY 06 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "152.233.3.33",
