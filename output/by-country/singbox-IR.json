@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - xiaohe"
+        "🇮🇷 IR 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,18 +25,24 @@
       "tag": "block"
     },
     {
-      "tag": "🇬🇷 GR 01 - xiaohe",
+      "tag": "🇮🇷 IR 01 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "82.47.179.24",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
+      "type": "vless",
+      "server": "194.60.230.149",
+      "port": 8443,
+      "uuid": "9955847f-fa71-4179-8123-1a30c275f51a",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "82.47.179.24",
-        "insecure": true
+        "server_name": "uk.safebridge.ir",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "uk.safebridge.ir"
+        }
       }
     }
   ]
