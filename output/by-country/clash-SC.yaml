@@ -15,22 +15,32 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 02 - xiaohe
   type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
 - name: 🇸🇨 SC 03 - xiaohe
   type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  server: 172.67.130.187
+  port: 2053
+  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: FaNs.livErpoOl.qZZ.io
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiZXlpMnFWRURmWkp5ZCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0
+    headers:
+      Host: fans.liverpool.qzz.io
 - name: 🇸🇨 SC 04 - xiaohe
   type: vless
   server: 45.145.56.45
@@ -50,27 +60,36 @@ proxies:
   skip-cert-verify: true
 - name: 🇸🇨 SC 06 - xiaohe
   type: vless
-  server: 156.226.168.118
-  port: 56045
-  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 156.226.168.118
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 07 - xiaohe
   type: vless
-  server: 185.86.145.118
-  port: 2053
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  server: 154.218.15.250
+  port: 2083
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: smallyak.com
+  servername: proxy-1cu.pages.dev
   network: ws
   ws-opts:
-    path: /api/v2/events
+    path: /
     headers:
-      Host: smallyak.com
+      Host: proxy-1cu.pages.dev
+- name: 🇸🇨 SC 08 - xiaohe
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,6 +102,7 @@ proxy-groups:
   - 🇸🇨 SC 05 - xiaohe
   - 🇸🇨 SC 06 - xiaohe
   - 🇸🇨 SC 07 - xiaohe
+  - 🇸🇨 SC 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -95,5 +115,6 @@ proxy-groups:
   - 🇸🇨 SC 05 - xiaohe
   - 🇸🇨 SC 06 - xiaohe
   - 🇸🇨 SC 07 - xiaohe
+  - 🇸🇨 SC 08 - xiaohe
 rules:
 - MATCH,PROXIES

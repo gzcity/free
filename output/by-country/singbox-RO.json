@@ -12,7 +12,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 RO 01 - xiaohe"
+        "🇷🇴 RO 01 - xiaohe",
+        "🇷🇴 RO 02 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -32,6 +33,27 @@
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇷🇴 RO 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "188.114.99.0",
+      "port": 8443,
+      "uuid": "50414e45-4c5f-5a45-5553-07902cac71cb",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "drzv20e4uihs.pages.dev",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/stream/PANEL_ZEUS/07902cac71cb/loc-2",
+        "headers": {
+          "Host": "drzv20e4uihs.pages.dev"
+        }
+      }
     }
   ]
 }
