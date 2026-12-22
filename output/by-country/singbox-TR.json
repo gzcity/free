@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,24 +25,16 @@
       "tag": "block"
     },
     {
-      "tag": "🇮🇷 IR 01 - xiaohe",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "194.60.230.149",
-      "port": 8443,
-      "uuid": "9955847f-fa71-4179-8123-1a30c275f51a",
-      "flow": "",
+      "type": "trojan",
+      "server": "152.175.12.244",
+      "port": 55619,
+      "password": "2c9c8720-b76c-4249-a4dc-612732d6a469",
       "tls": {
         "enabled": true,
-        "server_name": "uk.safebridge.ir",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "uk.safebridge.ir"
-        }
+        "server_name": "www.biliimg.com",
+        "insecure": true
       }
     }
   ]

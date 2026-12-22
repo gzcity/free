@@ -15,8 +15,7 @@
         "🇫🇮 FI 01 - xiaohe",
         "🇫🇮 FI 02 - xiaohe",
         "🇫🇮 FI 03 - xiaohe",
-        "🇫🇮 FI 04 - xiaohe",
-        "🇫🇮 FI 05 - xiaohe"
+        "🇫🇮 FI 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -31,15 +30,6 @@
     {
       "tag": "🇫🇮 FI 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "107.149.35.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇫🇮 FI 02 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "107.149.35.6",
       "port": 11371,
@@ -53,22 +43,16 @@
       }
     },
     {
-      "tag": "🇫🇮 FI 03 - xiaohe",
+      "tag": "🇫🇮 FI 02 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "107.149.35.17",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "107.149.35.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇫🇮 FI 04 - xiaohe",
+      "tag": "🇫🇮 FI 03 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "107.149.35.15",
@@ -83,7 +67,7 @@
       }
     },
     {
-      "tag": "🇫🇮 FI 05 - xiaohe",
+      "tag": "🇫🇮 FI 04 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "107.149.35.15",

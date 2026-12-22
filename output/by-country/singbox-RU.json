@@ -30,6 +30,15 @@
     {
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "130.49.189.158",
+      "port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+    },
+    {
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
+      "udp": true,
       "type": "vmess",
       "server": "31.57.98.6",
       "port": 11371,
@@ -43,7 +52,7 @@
       }
     },
     {
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "31.57.98.9",
@@ -52,34 +61,17 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "104.25.0.1",
-      "port": 2096,
-      "uuid": "341832cc-ba98-425b-8225-b3db621a0da3",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "rainfall0705.cc.cd",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/fp=chromesecurity=tls",
-        "headers": {
-          "Host": "rainfall0705.cc.cd"
-        }
-      }
-    },
-    {
       "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "130.49.189.158",
-      "port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+      "type": "trojan",
+      "server": "152.175.12.244",
+      "port": 55619,
+      "password": "ec372a36-5e22-4901-84dc-a1b1f68bcb20",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
     }
   ]
 }

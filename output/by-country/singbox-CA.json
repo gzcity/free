@@ -97,10 +97,7 @@
         "🇨🇦 加拿大 (Canada) 83 - xiaohe",
         "🇨🇦 加拿大 (Canada) 84 - xiaohe",
         "🇨🇦 加拿大 (Canada) 85 - xiaohe",
-        "🇨🇦 加拿大 (Canada) 86 - xiaohe",
-        "🇨🇦 加拿大 (Canada) 87 - xiaohe",
-        "🇨🇦 加拿大 (Canada) 88 - xiaohe",
-        "🇨🇦 加拿大 (Canada) 89 - xiaohe"
+        "🇨🇦 加拿大 (Canada) 86 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -115,18 +112,24 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "51.222.12.127",
-      "port": 445,
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
+      "type": "vmess",
+      "server": "178.93.212.150",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 02 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.177",
-      "port": 11371,
+      "server": "178.93.212.125",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -140,8 +143,8 @@
       "tag": "🇨🇦 加拿大 (Canada) 03 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.186",
-      "port": 11371,
+      "server": "178.93.212.35",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -154,30 +157,9 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 04 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "148.113.196.75",
-      "port": 8443,
-      "uuid": "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "ov-canada1.09vpn.com",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/vless/",
-        "headers": {
-          "Host": "148.113.196.75"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 05 - xiaohe",
-      "udp": true,
       "type": "vmess",
-      "server": "178.93.212.8",
-      "port": 1270,
+      "server": "178.93.212.204",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -188,10 +170,19 @@
       }
     },
     {
+      "tag": "🇨🇦 加拿大 (Canada) 05 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.144",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "tag": "🇨🇦 加拿大 (Canada) 06 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.215",
+      "server": "178.93.212.224",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -206,17 +197,26 @@
       "tag": "🇨🇦 加拿大 (Canada) 07 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "178.93.212.180",
+      "server": "51.79.49.116",
+      "port": 8882,
+      "method": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 08 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.63",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 08 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 09 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.123",
-      "port": 11371,
+      "server": "178.93.212.170",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -227,7 +227,31 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 09 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 10 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "51.79.85.185",
+      "port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 11 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.96",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "178.93.212.96",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 12 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "178.93.212.144",
@@ -236,58 +260,19 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 10 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.45",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 11 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.81",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 12 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.35",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
       "tag": "🇨🇦 加拿大 (Canada) 13 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.168",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.93.212.168",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "178.93.212.225",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 14 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "178.93.212.27",
+      "server": "158.173.16.9",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -295,24 +280,18 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 15 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.89",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.93.212.89",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "178.93.212.207",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 16 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.150",
-      "port": 11371,
+      "server": "178.93.212.80",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -325,45 +304,33 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 17 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.177",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.93.212.177",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "178.93.212.36",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 18 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.60",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "51.222.12.127",
+      "port": 445,
+      "method": "aes-256-gcm",
+      "password": "zDNVedRFPQexG9v"
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 19 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.44",
-      "port": 1270,
+      "server": "178.93.212.231",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "None",
         "insecure": true
       }
     },
@@ -371,7 +338,7 @@
       "tag": "🇨🇦 加拿大 (Canada) 20 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "178.93.212.63",
+      "server": "178.93.212.108",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -379,8 +346,17 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 21 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.81",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 22 - xiaohe",
+      "udp": true,
       "type": "vmess",
-      "server": "178.93.212.161",
+      "server": "178.93.212.170",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -392,41 +368,43 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 22 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.90",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "tag": "🇨🇦 加拿大 (Canada) 23 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "51.79.85.185",
-      "port": 8118,
+      "server": "178.93.212.171",
+      "port": 19999,
       "method": "aes-256-gcm",
-      "password": "cdBIDV42DCwnfIN"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 24 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.99",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "178.93.212.150",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 25 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "23.162.200.198",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "server": "178.93.212.188",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
-      "security": "auto"
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 26 - xiaohe",
@@ -447,7 +425,7 @@
       "tag": "🇨🇦 加拿大 (Canada) 27 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "178.93.212.207",
+      "server": "158.173.16.9",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -456,14 +434,14 @@
       "tag": "🇨🇦 加拿大 (Canada) 28 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.204",
+      "server": "178.93.212.195",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "178.93.212.204",
+        "server_name": "None",
         "insecure": true
       }
     },
@@ -471,27 +449,23 @@
       "tag": "🇨🇦 加拿大 (Canada) 29 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "23.162.200.198",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "server": "178.93.212.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
-      "security": "auto"
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "178.93.212.8",
+        "insecure": true
+      }
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 30 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.117",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 31 - xiaohe",
-      "udp": true,
       "type": "vmess",
-      "server": "178.93.212.159",
-      "port": 11371,
+      "server": "178.93.212.197",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -502,36 +476,56 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 32 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.117",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 33 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 31 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "23.162.200.198",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 34 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.161",
+      "server": "178.93.212.8",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "178.93.212.161",
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 32 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.71",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 33 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.36",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 34 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.33",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
         "insecure": true
       }
     },
@@ -548,68 +542,14 @@
     {
       "tag": "🇨🇦 加拿大 (Canada) 36 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.150",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "178.93.212.117",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇨🇦 加拿大 (Canada) 37 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.171",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 38 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.161",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.93.212.161",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 39 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.198",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 40 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.60",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 41 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.93.212.143",
@@ -624,10 +564,25 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 42 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 38 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.132",
+      "server": "178.93.212.96",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "178.93.212.96",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 39 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.15",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -639,121 +594,7 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 43 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "172.67.74.177",
-      "port": 8443,
-      "uuid": "75689fde-9424-4005-aece-5718bb202b8a",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "lfk45ky1.zibayeman.com",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "lfk45ky1.zibayeman.com"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 44 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "155.138.156.13",
-      "port": 8443,
-      "uuid": "75689fde-9424-4005-aece-5718bb202b8a",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "lfk45ky1.zibayeman.com",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "lfk45ky1.zibayeman.com"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 45 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.96",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.93.212.96",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 46 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.96",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.93.212.96",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 47 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.207",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 48 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.36",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 49 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.72",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 50 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.51",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 51 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 40 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.93.212.231",
@@ -763,12 +604,65 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "None",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 52 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 41 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.198",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 42 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "23.162.200.198",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 43 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "23.162.200.198",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 44 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.33",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 45 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.216",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 46 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.93.212.143",
@@ -783,25 +677,19 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 53 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 47 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.114",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "178.93.212.27",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 54 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 48 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.195",
+      "server": "178.93.212.69",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -813,7 +701,7 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 55 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 49 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "51.222.12.127",
@@ -822,247 +710,7 @@
       "password": "zDNVedRFPQexG9v"
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 56 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "23.162.200.198",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 57 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.116",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 58 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.170",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 59 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "23.162.200.198",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 60 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.213",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 61 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.170",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 62 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.162",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 63 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.78",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.93.212.78",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 64 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 65 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.81",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 66 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.143",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 67 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.213",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 68 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.216",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 69 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 70 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.98",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 71 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.6",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 72 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 73 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 74 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "51.222.200.165",
-      "port": 5000,
-      "method": "aes-256-gcm",
-      "password": "Y6R9pAtvxxzmGC"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 75 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.126",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 76 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 50 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.93.212.222",
@@ -1077,59 +725,10 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 77 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 51 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.177",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.93.212.177",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 78 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "security": "auto"
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 79 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.224",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 80 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "158.173.16.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 81 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.168",
+      "server": "178.93.212.6",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -1141,10 +740,40 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 82 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 52 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.231",
+      "server": "178.93.212.44",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 53 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.150",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 54 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.222",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -1156,31 +785,7 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 83 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.93.212.116",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 84 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.212.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇦 加拿大 (Canada) 85 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 55 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.93.212.96",
@@ -1195,22 +800,50 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 86 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 56 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.198",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 57 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.93.212.159",
+      "server": "23.162.200.198",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 58 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.213",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "None",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 87 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 59 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.135",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 60 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.93.212.132",
@@ -1220,12 +853,87 @@
       "security": "auto",
       "tls": {
         "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 61 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 62 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.24",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 63 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.186",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 64 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.98",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
         "server_name": "None",
         "insecure": true
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 88 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 65 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.170",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 66 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.93.212.195",
@@ -1240,7 +948,104 @@
       }
     },
     {
-      "tag": "🇨🇦 加拿大 (Canada) 89 - xiaohe",
+      "tag": "🇨🇦 加拿大 (Canada) 67 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.24",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 68 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.207",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 69 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.87",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 70 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.80",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 71 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 72 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.126",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 73 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "23.162.200.198",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 74 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.62",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 75 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "134.195.196.211",
@@ -1248,6 +1053,137 @@
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "alterId": 0,
       "security": "auto"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 76 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.72",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 77 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.161",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "178.93.212.161",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 78 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.126",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 79 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.72",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 80 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "23.162.200.198",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 81 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.233",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 82 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.93.212.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 83 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.80",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 84 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "134.195.196.211",
+      "port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "alterId": 0,
+      "security": "auto"
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 85 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.71",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇦 加拿大 (Canada) 86 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.212.107",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     }
   ]
 }
