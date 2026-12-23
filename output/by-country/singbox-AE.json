@@ -26,7 +26,22 @@
         "🇦🇪 阿联酋 (UAE) 12 - xiaohe",
         "🇦🇪 阿联酋 (UAE) 13 - xiaohe",
         "🇦🇪 阿联酋 (UAE) 14 - xiaohe",
-        "🇦🇪 阿联酋 (UAE) 15 - xiaohe"
+        "🇦🇪 阿联酋 (UAE) 15 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 16 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 17 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 18 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 19 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 20 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 21 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 22 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 23 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 24 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 25 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 26 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 27 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 28 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 29 - xiaohe",
+        "🇦🇪 阿联酋 (UAE) 30 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -41,17 +56,47 @@
     {
       "tag": "🇦🇪 阿联酋 (UAE) 01 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "82.153.62.187",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 02 - xiaohe",
+      "udp": true,
       "type": "shadowsocks",
-      "server": "151.241.19.29",
+      "server": "151.242.20.9",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇦🇪 阿联酋 (UAE) 02 - xiaohe",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "151.242.20.17",
+      "server": "82.153.62.178",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.153.62.80",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -63,49 +108,34 @@
       }
     },
     {
-      "tag": "🇦🇪 阿联酋 (UAE) 03 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "31.56.102.36",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇦🇪 阿联酋 (UAE) 04 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "151.242.20.27",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "tag": "🇦🇪 阿联酋 (UAE) 05 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "95.174.68.188",
-      "port": 14430,
-      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
-      "flow": "",
-      "ws": {
-        "path": "/vless",
-        "headers": {
-          "Host": "95.174.68.188"
-        }
-      }
+      "type": "shadowsocks",
+      "server": "151.241.19.36",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇦🇪 阿联酋 (UAE) 06 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "82.153.62.154",
+      "server": "31.56.102.18",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇦🇪 阿联酋 (UAE) 07 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "151.242.20.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 08 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "82.153.62.69",
@@ -120,43 +150,220 @@
       }
     },
     {
-      "tag": "🇦🇪 阿联酋 (UAE) 08 - xiaohe",
+      "tag": "🇦🇪 阿联酋 (UAE) 09 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "82.153.62.162",
+      "server": "151.242.20.33",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "151.242.20.33",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 10 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.153.62.71",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "82.153.62.162",
+        "server_name": "None",
         "insecure": true
       }
     },
     {
-      "tag": "🇦🇪 阿联酋 (UAE) 09 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "151.242.20.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇦🇪 阿联酋 (UAE) 10 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "151.242.20.36",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "tag": "🇦🇪 阿联酋 (UAE) 11 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "151.242.20.27",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 12 - xiaohe",
+      "udp": true,
       "type": "vmess",
-      "server": "82.153.62.162",
+      "server": "151.242.20.6",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 13 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.153.62.69",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 14 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.153.62.71",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 15 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.242.20.33",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "151.242.20.33",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 16 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "31.56.102.36",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 17 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.242.20.15",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 18 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "151.241.19.29",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 19 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "82.153.62.190",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 20 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.153.62.187",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 21 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "82.153.62.154",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 22 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.153.62.62",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 23 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "95.174.68.188",
+      "port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "flow": "",
+      "ws": {
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 24 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "31.56.102.15",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 25 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.242.20.35",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -168,7 +375,52 @@
       }
     },
     {
-      "tag": "🇦🇪 阿联酋 (UAE) 12 - xiaohe",
+      "tag": "🇦🇪 阿联酋 (UAE) 26 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.153.62.153",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 27 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "151.242.20.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 28 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.153.62.89",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇪 阿联酋 (UAE) 29 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "151.242.20.24",
@@ -183,40 +435,10 @@
       }
     },
     {
-      "tag": "🇦🇪 阿联酋 (UAE) 13 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "84.235.244.108",
-      "port": 22573,
-      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
-      "flow": "",
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "uae.unixzone.us"
-        }
-      }
-    },
-    {
-      "tag": "🇦🇪 阿联酋 (UAE) 14 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "82.153.62.162",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "82.153.62.162",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇦🇪 阿联酋 (UAE) 15 - xiaohe",
+      "tag": "🇦🇪 阿联酋 (UAE) 30 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "151.241.19.36",
+      "server": "31.56.102.27",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="

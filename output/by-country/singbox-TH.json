@@ -15,10 +15,7 @@
         "🇹🇭 TH 01 - xiaohe",
         "🇹🇭 TH 02 - xiaohe",
         "🇹🇭 TH 03 - xiaohe",
-        "🇹🇭 TH 04 - xiaohe",
-        "🇹🇭 TH 05 - xiaohe",
-        "🇹🇭 TH 06 - xiaohe",
-        "🇹🇭 TH 07 - xiaohe"
+        "🇹🇭 TH 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -36,12 +33,12 @@
       "type": "vless",
       "server": "aisplay.ais.co.th",
       "port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
       "flow": "",
       "ws": {
-        "path": "/yay",
+        "path": "/put",
         "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
+          "Host": "ds6fb3q8fg3nh.cloudfront.net"
         }
       }
     },
@@ -51,21 +48,6 @@
       "type": "vless",
       "server": "aisplay.ais.co.th",
       "port": 80,
-      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
-      "flow": "",
-      "ws": {
-        "path": "/put",
-        "headers": {
-          "Host": "ds6fb3q8fg3nh.cloudfront.net"
-        }
-      }
-    },
-    {
-      "tag": "🇹🇭 TH 03 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "aisplay.ais.co.th",
-      "port": 80,
       "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
       "flow": "",
       "ws": {
@@ -76,37 +58,7 @@
       }
     },
     {
-      "tag": "🇹🇭 TH 04 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "aisplay.ais.co.th",
-      "port": 80,
-      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
-      "flow": "",
-      "ws": {
-        "path": "/ggf",
-        "headers": {
-          "Host": "dz1wsoabehhmc.cloudfront.net"
-        }
-      }
-    },
-    {
-      "tag": "🇹🇭 TH 05 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "aisplay.ais.co.th",
-      "port": 80,
-      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
-      "flow": "",
-      "ws": {
-        "path": "/put",
-        "headers": {
-          "Host": "ds6fb3q8fg3nh.cloudfront.net"
-        }
-      }
-    },
-    {
-      "tag": "🇹🇭 TH 06 - xiaohe",
+      "tag": "🇹🇭 TH 03 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "aisplay.ais.co.th",
@@ -121,17 +73,18 @@
       }
     },
     {
-      "tag": "🇹🇭 TH 07 - xiaohe",
+      "tag": "🇹🇭 TH 04 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "aisplay.ais.co.th",
-      "port": 80,
-      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
-      "flow": "",
+      "type": "vmess",
+      "server": "8.213.195.38",
+      "port": 31674,
+      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
+      "alterId": 0,
+      "security": "auto",
       "ws": {
-        "path": "/put",
+        "path": "/111",
         "headers": {
-          "Host": "ds6fb3q8fg3nh.cloudfront.net"
+          "Host": "None"
         }
       }
     }

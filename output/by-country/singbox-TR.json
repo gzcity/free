@@ -12,7 +12,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 02 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -35,6 +36,22 @@
         "enabled": true,
         "server_name": "www.biliimg.com",
         "insecure": true
+      }
+    },
+    {
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "153.52.92.229",
+      "port": 11652,
+      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "SwagMeli",
+        "headers": {
+          "Host": "SwagMeli"
+        }
       }
     }
   ]

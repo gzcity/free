@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - xiaohe"
+        "🇨🇾 CY 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,24 +25,21 @@
       "tag": "block"
     },
     {
-      "tag": "🇮🇷 IR 01 - xiaohe",
+      "tag": "🇨🇾 CY 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "194.60.230.149",
-      "port": 8443,
-      "uuid": "9955847f-fa71-4179-8123-1a30c275f51a",
+      "server": "82.24.154.213",
+      "port": 443,
+      "uuid": "e5d459ef-25e2-41dd-a831-99952c9f5805",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "uk.safebridge.ir",
+        "server_name": "a3196936.de36.h1clayd.shop",
         "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "uk.safebridge.ir"
-        }
+        "client_fingerprint": "firefox",
+        "reality": true,
+        "public_key": "xHVXc6expS0bsOsNYMin0j4ekHlc0q5OgDomyfS8_3o",
+        "short_id": ""
       }
     }
   ]
