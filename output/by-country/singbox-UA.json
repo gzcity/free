@@ -13,8 +13,7 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇦 UA 01 - xiaohe",
-        "🇺🇦 UA 02 - xiaohe",
-        "🇺🇦 UA 03 - xiaohe"
+        "🇺🇦 UA 02 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -58,21 +57,6 @@
         "headers": {
           "Host": "uk1.connectsuite.org"
         }
-      }
-    },
-    {
-      "tag": "🇺🇦 UA 03 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.94.237.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.94.237.8",
-        "insecure": true
       }
     }
   ]
