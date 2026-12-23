@@ -15,14 +15,7 @@
         "🇵🇱 PL 01 - xiaohe",
         "🇵🇱 PL 02 - xiaohe",
         "🇵🇱 PL 03 - xiaohe",
-        "🇵🇱 PL 04 - xiaohe",
-        "🇵🇱 PL 05 - xiaohe",
-        "🇵🇱 PL 06 - xiaohe",
-        "🇵🇱 PL 07 - xiaohe",
-        "🇵🇱 PL 08 - xiaohe",
-        "🇵🇱 PL 09 - xiaohe",
-        "🇵🇱 PL 10 - xiaohe",
-        "🇵🇱 PL 11 - xiaohe"
+        "🇵🇱 PL 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -38,13 +31,31 @@
       "tag": "🇵🇱 PL 01 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "84.20.4.84",
+      "server": "178.95.224.9",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇵🇱 PL 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "164.5.225.125",
+      "port": 443,
+      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "55661dt.nl9.hopnode.icu",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇵🇱 PL 03 - xiaohe",
       "udp": true,
       "type": "trojan",
       "server": "152.175.12.244",
@@ -57,133 +68,13 @@
       }
     },
     {
-      "tag": "🇵🇱 PL 03 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "144.31.171.12",
-      "port": 443,
-      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
       "tag": "🇵🇱 PL 04 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "178.95.224.9",
+      "server": "84.20.4.84",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇵🇱 PL 05 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "144.31.171.20",
-      "port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇵🇱 PL 06 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "144.31.171.1",
-      "port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇵🇱 PL 07 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "144.31.171.1",
-      "port": 443,
-      "uuid": "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇵🇱 PL 08 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "144.31.171.1",
-      "port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇵🇱 PL 09 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "144.31.171.20",
-      "port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇵🇱 PL 10 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "144.31.171.12",
-      "port": 443,
-      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇵🇱 PL 11 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "144.31.171.20",
-      "port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": true,
-        "client_fingerprint": null
-      }
     }
   ]
 }

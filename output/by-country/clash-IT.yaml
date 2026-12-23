@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇮🇹 意大利 (Italy) 02 - xiaohe
   type: vmess
-  server: 185.164.175.26
+  server: 185.164.175.153
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 185.164.175.153
 - name: 🇮🇹 意大利 (Italy) 03 - xiaohe
   type: vmess
   server: 185.164.175.133
@@ -39,6 +39,17 @@ proxies:
   servername: 185.164.175.133
 - name: 🇮🇹 意大利 (Italy) 04 - xiaohe
   type: vmess
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 05 - xiaohe
+  type: vmess
   server: 81.22.36.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -48,16 +59,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 05 - xiaohe
-  type: ss
-  server: 57.131.27.21
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
 - name: 🇮🇹 意大利 (Italy) 06 - xiaohe
   type: vmess
-  server: 185.164.175.153
+  server: 185.164.175.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,11 +69,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.164.175.153
+  servername: None
 - name: 🇮🇹 意大利 (Italy) 07 - xiaohe
   type: vmess
-  server: 81.22.36.8
-  port: 1270
+  server: 185.164.175.78
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -78,24 +82,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇹 意大利 (Italy) 08 - xiaohe
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 09 - xiaohe
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 10 - xiaohe
   type: vmess
   server: 185.164.175.151
   port: 11371
@@ -106,7 +92,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 11 - xiaohe
+- name: 🇮🇹 意大利 (Italy) 09 - xiaohe
+  type: vmess
+  server: 185.164.175.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 10 - xiaohe
   type: vmess
   server: 185.164.175.133
   port: 11371
@@ -117,7 +114,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 12 - xiaohe
+- name: 🇮🇹 意大利 (Italy) 11 - xiaohe
   type: vmess
   server: 185.164.175.114
   port: 11371
@@ -127,7 +124,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 185.164.175.114
+- name: 🇮🇹 意大利 (Italy) 12 - xiaohe
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
 - name: 🇮🇹 意大利 (Italy) 13 - xiaohe
   type: vmess
   server: 185.164.175.89
@@ -141,7 +146,7 @@ proxies:
   servername: None
 - name: 🇮🇹 意大利 (Italy) 14 - xiaohe
   type: vmess
-  server: 185.164.175.78
+  server: 185.164.175.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -149,18 +154,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 185.164.175.114
 - name: 🇮🇹 意大利 (Italy) 15 - xiaohe
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+  type: ss
+  server: 57.131.27.21
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
   udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
 - name: 🇮🇹 意大利 (Italy) 16 - xiaohe
   type: vmess
-  server: 185.164.175.62
+  server: 81.22.36.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -180,6 +184,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇹 意大利 (Italy) 18 - xiaohe
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -202,6 +213,7 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 15 - xiaohe
   - 🇮🇹 意大利 (Italy) 16 - xiaohe
   - 🇮🇹 意大利 (Italy) 17 - xiaohe
+  - 🇮🇹 意大利 (Italy) 18 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -224,5 +236,6 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 15 - xiaohe
   - 🇮🇹 意大利 (Italy) 16 - xiaohe
   - 🇮🇹 意大利 (Italy) 17 - xiaohe
+  - 🇮🇹 意大利 (Italy) 18 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -29,6 +29,15 @@
     {
       "tag": "🇿🇦 ZA 01 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "102.37.156.224",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aduB9HGxQHjA2SBMRjkHX6"
+    },
+    {
+      "tag": "🇿🇦 ZA 02 - xiaohe",
+      "udp": true,
       "type": "trojan",
       "server": "152.175.12.244",
       "port": 55619,
@@ -40,22 +49,13 @@
       }
     },
     {
-      "tag": "🇿🇦 ZA 02 - xiaohe",
+      "tag": "🇿🇦 ZA 03 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "40.123.249.37",
       "port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "PahfrX9tew2RhZ9I"
-    },
-    {
-      "tag": "🇿🇦 ZA 03 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "102.37.156.224",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "aduB9HGxQHjA2SBMRjkHX6"
     }
   ]
 }

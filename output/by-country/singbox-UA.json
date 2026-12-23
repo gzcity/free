@@ -13,7 +13,8 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇦 UA 01 - xiaohe",
-        "🇺🇦 UA 02 - xiaohe"
+        "🇺🇦 UA 02 - xiaohe",
+        "🇺🇦 UA 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -28,6 +29,40 @@
     {
       "tag": "🇺🇦 UA 01 - xiaohe",
       "udp": true,
+      "type": "trojan",
+      "server": "152.175.12.244",
+      "port": 55619,
+      "password": "e9f9014a-5c7e-4110-92bf-3823df3d1398",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇺🇦 UA 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "91.196.163.185",
+      "port": 443,
+      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk1.connectsuite.org",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/cdn-cgi/ws",
+        "headers": {
+          "Host": "uk1.connectsuite.org"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇦 UA 03 - xiaohe",
+      "udp": true,
       "type": "vmess",
       "server": "178.94.237.8",
       "port": 1270,
@@ -37,19 +72,6 @@
       "tls": {
         "enabled": true,
         "server_name": "178.94.237.8",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇺🇦 UA 02 - xiaohe",
-      "udp": true,
-      "type": "trojan",
-      "server": "152.175.12.244",
-      "port": 55619,
-      "password": "e9f9014a-5c7e-4110-92bf-3823df3d1398",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
         "insecure": true
       }
     }
