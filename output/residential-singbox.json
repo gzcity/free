@@ -14,7 +14,9 @@
       "outbounds": [
         "🇮🇩 ID 01 (家宽) - xiaohe",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
+        "🇻🇳 VN 04 (家宽) - xiaohe",
+        "🇺🇸 美国 (United States) 05 (家宽) - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -30,14 +32,14 @@
       "tag": "🇮🇩 ID 01 (家宽) - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "87.229.48.6",
-      "port": 11371,
+      "server": "87.229.48.8",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -45,7 +47,7 @@
       "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "leviko-eg9074.shopingggg.ir",
+      "server": "87.83.235.8",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -69,6 +71,30 @@
         "enabled": true,
         "server_name": "None",
         "insecure": true
+      }
+    },
+    {
+      "tag": "🇻🇳 VN 04 (家宽) - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "171.244.3.121",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸 美国 (United States) 05 (家宽) - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "2.27.243.120",
+      "port": 443,
+      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "germanyhetz.onlineblog.ir",
+        "insecure": true,
+        "client_fingerprint": null
       }
     }
   ]

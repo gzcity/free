@@ -14,9 +14,7 @@
       "outbounds": [
         "🇭🇷 HR 01 - xiaohe",
         "🇭🇷 HR 02 - xiaohe",
-        "🇭🇷 HR 03 - xiaohe",
-        "🇭🇷 HR 04 - xiaohe",
-        "🇭🇷 HR 05 - xiaohe"
+        "🇭🇷 HR 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -31,15 +29,6 @@
     {
       "tag": "🇭🇷 HR 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "82.47.142.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇭🇷 HR 02 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "82.47.142.17",
       "port": 1270,
@@ -48,54 +37,33 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "82.47.142.17",
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇭🇷 HR 02 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.47.142.6",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
         "insecure": true
       }
     },
     {
       "tag": "🇭🇷 HR 03 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "82.47.142.6",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "82.47.142.6",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇭🇷 HR 04 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "82.47.142.6",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇭🇷 HR 05 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "82.47.142.17",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "82.47.142.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ]
 }
