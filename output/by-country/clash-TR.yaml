@@ -5,13 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
+  type: vmess
+  server: 153.52.92.229
+  port: 11652
+  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: www.biliimg.com
+  tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: SwagMeli
+    headers:
+      Host: SwagMeli
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: vmess
   server: TR.SwagVip.sbs

@@ -28,14 +28,17 @@
     {
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
       "udp": true,
-      "type": "trojan",
-      "server": "152.175.12.244",
-      "port": 55619,
-      "password": "2c9c8720-b76c-4249-a4dc-612732d6a469",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
+      "type": "vmess",
+      "server": "153.52.92.229",
+      "port": 11652,
+      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "SwagMeli",
+        "headers": {
+          "Host": "SwagMeli"
+        }
       }
     },
     {

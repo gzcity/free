@@ -53,7 +53,12 @@
         "🇫🇷 法国 (France) 39 - xiaohe",
         "🇫🇷 法国 (France) 40 - xiaohe",
         "🇫🇷 法国 (France) 41 - xiaohe",
-        "🇫🇷 法国 (France) 42 - xiaohe"
+        "🇫🇷 法国 (France) 42 - xiaohe",
+        "🇫🇷 法国 (France) 43 - xiaohe",
+        "🇫🇷 法国 (France) 44 - xiaohe",
+        "🇫🇷 法国 (France) 45 - xiaohe",
+        "🇫🇷 法国 (France) 46 - xiaohe",
+        "🇫🇷 法国 (France) 47 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -68,56 +73,44 @@
     {
       "tag": "🇫🇷 法国 (France) 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "79.137.99.183",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 02 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "79.127.134.247",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 03 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.93.91.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 04 - xiaohe",
-      "udp": true,
       "type": "vmess",
-      "server": "178.92.58.44",
+      "server": "178.92.58.8",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "178.92.58.44",
+        "server_name": "178.92.58.8",
         "insecure": true
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 05 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 02 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.92.58.24",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 03 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "167.17.64.87",
+      "server": "91.134.82.243",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇫🇷 法国 (France) 06 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 04 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "167.17.64.27",
@@ -126,13 +119,49 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "tag": "🇫🇷 法国 (France) 05 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "167.17.64.54",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 06 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.91.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "178.93.91.17",
+        "insecure": true
+      }
+    },
+    {
       "tag": "🇫🇷 法国 (France) 07 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "178.92.58.27",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "178.92.58.26",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
     },
     {
       "tag": "🇫🇷 法国 (France) 08 - xiaohe",
@@ -153,14 +182,14 @@
       "tag": "🇫🇷 法国 (France) 09 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "178.92.58.8",
+      "server": "167.17.64.39",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "178.92.58.8",
+        "server_name": "",
         "insecure": true
       }
     },
@@ -168,7 +197,109 @@
       "tag": "🇫🇷 法国 (France) 10 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "91.134.82.254",
+      "server": "178.93.91.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "178.93.91.8",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 11 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "167.17.64.22",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 12 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "46.105.222.153",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "46.105.222.153",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 13 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "172.99.189.142",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 14 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.92.58.33",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "178.92.58.33",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 15 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "38.109.228.210",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 16 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "162.19.82.57",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 17 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.92.58.24",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 18 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.93.91.8",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -180,7 +311,37 @@
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 11 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 19 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "91.134.35.39",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 20 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "ov-france1.09vpn.com",
+      "port": 80,
+      "uuid": "25f86cb1-2140-4085-abcb-c3a0ea7a4be0",
+      "flow": "",
+      "ws": {
+        "path": "/vless/",
+        "headers": {
+          "Host": "ov-france1.09vpn.com"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 21 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "38.109.228.162",
@@ -189,7 +350,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇫🇷 法国 (France) 12 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 22 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "23.162.152.28",
@@ -204,124 +365,16 @@
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 13 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 23 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "178.92.58.36",
+      "server": "167.17.64.175",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇫🇷 法国 (France) 14 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "38.109.228.21",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 15 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "167.17.64.39",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 16 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.92.58.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 17 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "38.109.228.110",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 18 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "38.109.228.180",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 19 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "167.17.64.54",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 20 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "91.134.35.19",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 21 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "167.17.64.193",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 22 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 24 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "79.137.99.183",
@@ -336,20 +389,11 @@
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 23 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "167.17.64.22",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 24 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 25 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "91.134.35.72",
-      "port": 1270,
+      "server": "178.92.58.33",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -360,28 +404,25 @@
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 25 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "38.109.228.210",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "tag": "🇫🇷 法国 (France) 26 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "172.99.189.142",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "162.19.82.57",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "162.19.82.57",
+        "insecure": true
+      }
     },
     {
       "tag": "🇫🇷 法国 (France) 27 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "91.134.82.243",
+      "server": "178.92.58.36",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -390,14 +431,14 @@
       "tag": "🇫🇷 法国 (France) 28 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "91.134.35.39",
-      "port": 11371,
+      "server": "46.105.222.156",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "None",
+        "server_name": "46.105.222.156",
         "insecure": true
       }
     },
@@ -413,20 +454,29 @@
     {
       "tag": "🇫🇷 法国 (France) 30 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "178.92.58.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 31 - xiaohe",
+      "udp": true,
       "type": "vmess",
-      "server": "178.92.58.24",
-      "port": 11371,
+      "server": "172.99.189.239",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "None",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 31 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 32 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "91.134.82.254",
@@ -441,34 +491,13 @@
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 32 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.92.58.44",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
       "tag": "🇫🇷 法国 (France) 33 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "178.93.91.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "178.93.91.8",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "167.17.64.87",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇫🇷 法国 (France) 34 - xiaohe",
@@ -482,27 +511,9 @@
     {
       "tag": "🇫🇷 法国 (France) 35 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "23.162.152.245",
-      "port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ySGkGhr2sKHV"
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 36 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "167.17.64.175",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇫🇷 法国 (France) 37 - xiaohe",
-      "udp": true,
       "type": "vmess",
-      "server": "178.92.58.24",
-      "port": 11371,
+      "server": "167.17.64.193",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -513,35 +524,94 @@
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 38 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 36 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "91.134.35.72",
+      "server": "162.19.82.57",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 37 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "91.134.35.19",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 38 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "38.109.228.232",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
         "insecure": true
       }
     },
     {
       "tag": "🇫🇷 法国 (France) 39 - xiaohe",
       "udp": true,
-      "type": "trojan",
-      "server": "152.175.12.244",
-      "port": 55619,
-      "password": "ca51d8ac-3ad4-4266-b038-bfc478c068d5",
+      "type": "vmess",
+      "server": "46.105.222.155",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "www.biliimg.com",
+        "server_name": "46.105.222.155",
         "insecure": true
       }
     },
     {
       "tag": "🇫🇷 法国 (France) 40 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "23.162.152.245",
+      "port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "ySGkGhr2sKHV"
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 41 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.92.58.54",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 42 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "79.127.134.247",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 43 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "91.134.54.237",
@@ -556,25 +626,49 @@
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 41 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 44 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "ov-france1.09vpn.com",
-      "port": 80,
-      "uuid": "25f86cb1-2140-4085-abcb-c3a0ea7a4be0",
-      "flow": "",
-      "ws": {
-        "path": "/vless/",
-        "headers": {
-          "Host": "ov-france1.09vpn.com"
-        }
+      "type": "vmess",
+      "server": "46.105.222.157",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "46.105.222.157",
+        "insecure": true
       }
     },
     {
-      "tag": "🇫🇷 法国 (France) 42 - xiaohe",
+      "tag": "🇫🇷 法国 (France) 45 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.92.58.44",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "178.92.58.44",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 46 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "23.162.152.191",
+      "server": "79.137.99.183",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇫🇷 法国 (France) 47 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "38.109.228.110",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
