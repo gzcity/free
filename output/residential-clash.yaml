@@ -4,10 +4,10 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+- name: 🇮🇩 ID 01 (家宽) - xiaohe
   type: vmess
-  server: 87.83.235.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -15,9 +15,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 02 (家宽) - xiaohe
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   type: vmess
-  server: 87.229.48.8
+  server: leviko-eg9074.shopingggg.ir
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,31 +36,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.235.17
-- name: 🇻🇳 VN 04 (家宽) - xiaohe
-  type: ss
-  server: 171.244.3.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  - 🇮🇩 ID 02 (家宽) - xiaohe
+  - 🇮🇩 ID 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
-  - 🇻🇳 VN 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  - 🇮🇩 ID 02 (家宽) - xiaohe
+  - 🇮🇩 ID 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
-  - 🇻🇳 VN 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

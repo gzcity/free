@@ -33,6 +33,21 @@
     {
       "tag": "🇵🇱 PL 01 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "178.95.224.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇵🇱 PL 02 - xiaohe",
+      "udp": true,
       "type": "vless",
       "server": "13.141.51.162",
       "port": 443,
@@ -49,16 +64,16 @@
       }
     },
     {
-      "tag": "🇵🇱 PL 02 - xiaohe",
+      "tag": "🇵🇱 PL 03 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "178.95.224.9",
+      "server": "84.20.4.84",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇵🇱 PL 03 - xiaohe",
+      "tag": "🇵🇱 PL 04 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.95.224.15",
@@ -68,12 +83,12 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "178.95.224.15",
+        "server_name": "None",
         "insecure": true
       }
     },
     {
-      "tag": "🇵🇱 PL 04 - xiaohe",
+      "tag": "🇵🇱 PL 05 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "84.20.4.84",
@@ -88,7 +103,7 @@
       }
     },
     {
-      "tag": "🇵🇱 PL 05 - xiaohe",
+      "tag": "🇵🇱 PL 06 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.95.224.15",
@@ -98,22 +113,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇵🇱 PL 06 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "178.95.224.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
+        "server_name": "178.95.224.15",
         "insecure": true
       }
     },
@@ -121,7 +121,7 @@
       "tag": "🇵🇱 PL 07 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "84.20.4.84",
+      "server": "178.95.224.9",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="

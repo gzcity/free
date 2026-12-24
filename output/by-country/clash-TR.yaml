@@ -6,21 +6,6 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   type: vmess
-  server: 153.52.92.229
-  port: 11652
-  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: SwagMeli
-    headers:
-      Host: SwagMeli
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: vmess
   server: TR.SwagVip.sbs
   port: 11652
   uuid: a98a1e56-1e67-41a8-854d-1fab53760019
@@ -34,6 +19,47 @@ proxies:
     path: SwagMeli
     headers:
       Host: SwagMeli
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  type: vless
+  server: 162.159.249.219
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: shazam.wbciran.com
+  network: ws
+  ws-opts:
+    path: /trn7TJz
+    headers:
+      Host: shazam.wbciran.com
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  type: vmess
+  server: 153.52.92.229
+  port: 11652
+  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: SwagMeli
+    headers:
+      Host: SwagMeli
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
+  type: vless
+  server: 153.56.231.178
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +67,8 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,5 +76,7 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
 rules:
 - MATCH,PROXIES

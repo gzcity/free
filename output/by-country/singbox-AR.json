@@ -28,15 +28,6 @@
     {
       "tag": "🇦🇷 AR 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "89.40.166.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇦🇷 AR 02 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "89.40.166.6",
       "port": 11371,
@@ -48,6 +39,15 @@
         "server_name": "89.40.166.6",
         "insecure": true
       }
+    },
+    {
+      "tag": "🇦🇷 AR 02 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "89.40.166.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ]
 }
