@@ -14,8 +14,7 @@
       "outbounds": [
         "🇩🇰 DK 01 - xiaohe",
         "🇩🇰 DK 02 - xiaohe",
-        "🇩🇰 DK 03 - xiaohe",
-        "🇩🇰 DK 04 - xiaohe"
+        "🇩🇰 DK 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -31,14 +30,14 @@
       "tag": "🇩🇰 DK 01 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "31.77.118.6",
-      "port": 11371,
+      "server": "149.88.109.2",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "None",
+        "server_name": "",
         "insecure": true
       }
     },
@@ -53,27 +52,12 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "31.77.118.17",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇩🇰 DK 03 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "31.77.118.17",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
         "server_name": "",
         "insecure": true
       }
     },
     {
-      "tag": "🇩🇰 DK 04 - xiaohe",
+      "tag": "🇩🇰 DK 03 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "31.77.118.6",
@@ -83,7 +67,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "31.77.118.6",
+        "server_name": "None",
         "insecure": true
       }
     }

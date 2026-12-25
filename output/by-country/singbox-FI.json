@@ -16,8 +16,7 @@
         "🇫🇮 FI 02 - xiaohe",
         "🇫🇮 FI 03 - xiaohe",
         "🇫🇮 FI 04 - xiaohe",
-        "🇫🇮 FI 05 - xiaohe",
-        "🇫🇮 FI 06 - xiaohe"
+        "🇫🇮 FI 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -32,24 +31,6 @@
     {
       "tag": "🇫🇮 FI 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "65.109.214.14",
-      "port": 3036,
-      "method": "chacha20-ietf-poly1305",
-      "password": "vUNL2dTsuF-cox1pFoklHZ7_99DfEFei"
-    },
-    {
-      "tag": "🇫🇮 FI 02 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "65.109.214.14",
-      "port": 3036,
-      "method": "chacha20-ietf-poly1305",
-      "password": "oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w"
-    },
-    {
-      "tag": "🇫🇮 FI 03 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "107.149.35.6",
       "port": 11371,
@@ -63,7 +44,16 @@
       }
     },
     {
-      "tag": "🇫🇮 FI 04 - xiaohe",
+      "tag": "🇫🇮 FI 02 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "65.109.214.14",
+      "port": 3036,
+      "method": "chacha20-ietf-poly1305",
+      "password": "vUNL2dTsuF-cox1pFoklHZ7_99DfEFei"
+    },
+    {
+      "tag": "🇫🇮 FI 03 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "107.149.35.18",
@@ -72,22 +62,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇫🇮 FI 05 - xiaohe",
+      "tag": "🇫🇮 FI 04 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "107.149.35.15",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "65.109.214.14",
+      "port": 3036,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w"
     },
     {
-      "tag": "🇫🇮 FI 06 - xiaohe",
+      "tag": "🇫🇮 FI 05 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "107.149.35.17",

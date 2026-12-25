@@ -15,7 +15,8 @@
         "🇹🇭 TH 01 - xiaohe",
         "🇹🇭 TH 02 - xiaohe",
         "🇹🇭 TH 03 - xiaohe",
-        "🇹🇭 TH 04 - xiaohe"
+        "🇹🇭 TH 04 - xiaohe",
+        "🇹🇭 TH 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -63,12 +64,12 @@
       "type": "vless",
       "server": "aisplay.ais.co.th",
       "port": 80,
-      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
       "flow": "",
       "ws": {
-        "path": "/ggf",
+        "path": "/yay",
         "headers": {
-          "Host": "dz1wsoabehhmc.cloudfront.net"
+          "Host": "d37bawnvqx75hf.cloudfront.net"
         }
       }
     },
@@ -76,14 +77,32 @@
       "tag": "🇹🇭 TH 04 - xiaohe",
       "udp": true,
       "type": "vless",
+      "server": "119.59.98.52",
+      "port": 443,
+      "uuid": "64f1b1f0-6544-41c0-9ebf-c57997383b63",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A",
+        "short_id": ""
+      }
+    },
+    {
+      "tag": "🇹🇭 TH 05 - xiaohe",
+      "udp": true,
+      "type": "vless",
       "server": "aisplay.ais.co.th",
       "port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
       "flow": "",
       "ws": {
-        "path": "/yay",
+        "path": "/ggf",
         "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
+          "Host": "dz1wsoabehhmc.cloudfront.net"
         }
       }
     }
