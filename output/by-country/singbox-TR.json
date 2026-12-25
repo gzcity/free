@@ -14,7 +14,8 @@
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
         "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 03 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -29,17 +30,19 @@
     {
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "TR.SwagVip.sbs",
-      "port": 11652,
-      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
-      "alterId": 0,
-      "security": "auto",
-      "ws": {
-        "path": "SwagMeli",
-        "headers": {
-          "Host": "SwagMeli"
-        }
+      "type": "vless",
+      "server": "153.56.231.178",
+      "port": 443,
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "insecure": true,
+        "client_fingerprint": "random",
+        "reality": true,
+        "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+        "short_id": ""
       }
     },
     {
@@ -60,6 +63,22 @@
     },
     {
       "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "TR.SwagVip.sbs",
+      "port": 11652,
+      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "SwagMeli",
+        "headers": {
+          "Host": "SwagMeli"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "TR.SwagVip.sbs",

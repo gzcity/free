@@ -15,9 +15,7 @@
         "🇱🇹 LT 01 - xiaohe",
         "🇱🇹 LT 02 - xiaohe",
         "🇱🇹 LT 03 - xiaohe",
-        "🇱🇹 LT 04 - xiaohe",
-        "🇱🇹 LT 05 - xiaohe",
-        "🇱🇹 LT 06 - xiaohe"
+        "🇱🇹 LT 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -32,20 +30,32 @@
     {
       "tag": "🇱🇹 LT 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "164.37.216.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "164.37.216.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
     },
     {
       "tag": "🇱🇹 LT 02 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "164.37.216.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "164.37.216.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
     },
     {
       "tag": "🇱🇹 LT 03 - xiaohe",
@@ -64,36 +74,6 @@
     },
     {
       "tag": "🇱🇹 LT 04 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "164.37.216.17",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇱🇹 LT 05 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "164.37.216.17",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇱🇹 LT 06 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "164.37.216.17",
