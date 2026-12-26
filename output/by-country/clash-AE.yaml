@@ -6,114 +6,6 @@ log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - xiaohe
   type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇦🇪 阿联酋 (UAE) 02 - xiaohe
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 03 - xiaohe
-  type: vmess
-  server: 31.56.102.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 04 - xiaohe
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 05 - xiaohe
-  type: ss
-  server: 31.56.102.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 06 - xiaohe
-  type: ss
-  server: 151.242.20.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 07 - xiaohe
-  type: vmess
-  server: 82.153.62.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 08 - xiaohe
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 09 - xiaohe
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.35
-- name: 🇦🇪 阿联酋 (UAE) 10 - xiaohe
-  type: vmess
-  server: 82.153.62.169
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.169
-- name: 🇦🇪 阿联酋 (UAE) 11 - xiaohe
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 12 - xiaohe
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 13 - xiaohe
-  type: vmess
   server: 151.244.213.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -122,26 +14,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇦🇪 阿联酋 (UAE) 14 - xiaohe
-  type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 15 - xiaohe
-  type: ss
-  server: 82.153.62.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 02 - xiaohe
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   udp: true
-- name: 🇦🇪 阿联酋 (UAE) 16 - xiaohe
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 03 - xiaohe
   type: vmess
   server: 151.244.213.33
   port: 11371
@@ -152,9 +39,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.33
-- name: 🇦🇪 阿联酋 (UAE) 17 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 04 - xiaohe
   type: vmess
-  server: 82.153.62.69
+  server: 151.242.20.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.8
+- name: 🇦🇪 阿联酋 (UAE) 05 - xiaohe
+  type: vmess
+  server: 151.242.20.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 06 - xiaohe
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 07 - xiaohe
+  type: vmess
+  server: 31.56.102.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -163,9 +79,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 18 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 08 - xiaohe
   type: vmess
-  server: 151.242.20.15
+  server: 151.244.213.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -174,38 +90,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 19 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 09 - xiaohe
+  type: vmess
+  server: 82.153.62.169
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.169
+- name: 🇦🇪 阿联酋 (UAE) 10 - xiaohe
   type: ss
   server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇪 阿联酋 (UAE) 20 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 11 - xiaohe
   type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇦🇪 阿联酋 (UAE) 21 - xiaohe
-  type: vmess
-  server: 151.242.20.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 22 - xiaohe
-  type: vmess
-  server: 151.242.20.6
+  server: 151.244.213.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -214,50 +119,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 23 - xiaohe
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 24 - xiaohe
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇦🇪 阿联酋 (UAE) 25 - xiaohe
-  type: ss
-  server: 31.56.102.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 26 - xiaohe
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 27 - xiaohe
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 28 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 12 - xiaohe
   type: vmess
   server: 151.244.213.6
   port: 11371
@@ -267,17 +129,82 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 29 - xiaohe
+  servername: 151.244.213.6
+- name: 🇦🇪 阿联酋 (UAE) 13 - xiaohe
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 14 - xiaohe
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 15 - xiaohe
   type: ss
   server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇪 阿联酋 (UAE) 30 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 16 - xiaohe
   type: vmess
-  server: 82.153.62.71
+  server: 151.244.213.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.6
+- name: 🇦🇪 阿联酋 (UAE) 17 - xiaohe
+  type: vmess
+  server: 82.153.62.151
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.151
+- name: 🇦🇪 阿联酋 (UAE) 18 - xiaohe
+  type: ss
+  server: 82.153.62.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 19 - xiaohe
+  type: vmess
+  server: 82.153.62.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.89
+- name: 🇦🇪 阿联酋 (UAE) 20 - xiaohe
+  type: vmess
+  server: 82.153.62.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇪 阿联酋 (UAE) 21 - xiaohe
+  type: vmess
+  server: 151.244.213.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -286,25 +213,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 31 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 22 - xiaohe
   type: ss
-  server: 151.244.213.54
+  server: 82.153.62.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇪 阿联酋 (UAE) 32 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 23 - xiaohe
+  type: ss
+  server: 82.153.62.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 24 - xiaohe
   type: vmess
-  server: 151.244.213.60
-  port: 11371
+  server: 151.244.213.62
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇦🇪 阿联酋 (UAE) 33 - xiaohe
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 25 - xiaohe
   type: vmess
   server: 151.244.213.26
   port: 1270
@@ -314,17 +248,61 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇦🇪 阿联酋 (UAE) 34 - xiaohe
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 26 - xiaohe
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.35
+- name: 🇦🇪 阿联酋 (UAE) 27 - xiaohe
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇦🇪 阿联酋 (UAE) 28 - xiaohe
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.33
+- name: 🇦🇪 阿联酋 (UAE) 29 - xiaohe
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇦🇪 阿联酋 (UAE) 30 - xiaohe
   type: ss
-  server: 31.56.102.36
+  server: 82.153.62.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇪 阿联酋 (UAE) 35 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 31 - xiaohe
   type: vmess
-  server: 151.242.20.35
+  server: 82.153.62.80
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -333,13 +311,53 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 36 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 32 - xiaohe
   type: ss
-  server: 151.244.213.27
+  server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇪 阿联酋 (UAE) 33 - xiaohe
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
+- name: 🇦🇪 阿联酋 (UAE) 34 - xiaohe
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 35 - xiaohe
+  type: vmess
+  server: 82.153.62.189
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇪 阿联酋 (UAE) 36 - xiaohe
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
 - name: 🇦🇪 阿联酋 (UAE) 37 - xiaohe
   type: vmess
   server: 151.244.213.53
@@ -353,7 +371,7 @@ proxies:
   servername: ''
 - name: 🇦🇪 阿联酋 (UAE) 38 - xiaohe
   type: vmess
-  server: 151.244.213.51
+  server: 151.244.213.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -361,10 +379,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.51
+  servername: ''
 - name: 🇦🇪 阿联酋 (UAE) 39 - xiaohe
   type: vmess
-  server: 151.244.213.33
+  server: 82.153.62.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 40 - xiaohe
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 41 - xiaohe
+  type: vmess
+  server: 82.153.62.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -372,8 +408,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.33
-- name: 🇦🇪 阿联酋 (UAE) 40 - xiaohe
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 42 - xiaohe
+  type: vmess
+  server: 82.153.62.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.71
+- name: 🇦🇪 阿联酋 (UAE) 43 - xiaohe
   type: vmess
   server: 151.242.20.6
   port: 11371
@@ -384,7 +431,57 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 41 - xiaohe
+- name: 🇦🇪 阿联酋 (UAE) 44 - xiaohe
+  type: ss
+  server: 82.153.62.163
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 45 - xiaohe
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 46 - xiaohe
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 47 - xiaohe
+  type: vmess
+  server: 31.56.102.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇪 阿联酋 (UAE) 48 - xiaohe
+  type: vmess
+  server: 82.153.62.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.62
+- name: 🇦🇪 阿联酋 (UAE) 49 - xiaohe
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 50 - xiaohe
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -394,38 +491,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇦🇪 阿联酋 (UAE) 42 - xiaohe
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇦🇪 阿联酋 (UAE) 43 - xiaohe
-  type: ss
-  server: 31.56.102.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 44 - xiaohe
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
 proxy-groups:
 - name: PROXIES
   type: select
@@ -475,6 +541,12 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 42 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 43 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 44 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 45 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 46 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 47 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 48 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 49 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 50 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -524,5 +596,11 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 42 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 43 - xiaohe
   - 🇦🇪 阿联酋 (UAE) 44 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 45 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 46 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 47 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 48 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 49 - xiaohe
+  - 🇦🇪 阿联酋 (UAE) 50 - xiaohe
 rules:
 - MATCH,PROXIES

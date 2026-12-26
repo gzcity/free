@@ -6,49 +6,16 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - xiaohe
   type: vmess
-  server: 82.152.192.21
-  port: 11371
+  server: 82.152.192.38
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.21
+  servername: ''
 - name: 🇧🇪 BE 02 - xiaohe
-  type: vmess
-  server: 82.152.192.77
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.77
-- name: 🇧🇪 BE 03 - xiaohe
-  type: vmess
-  server: 82.152.192.110
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.110
-- name: 🇧🇪 BE 04 - xiaohe
-  type: vmess
-  server: 82.152.192.45
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 05 - xiaohe
   type: vmess
   server: 82.152.192.64
   port: 11371
@@ -59,29 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.64
-- name: 🇧🇪 BE 06 - xiaohe
-  type: vmess
-  server: 82.152.192.52
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.52
-- name: 🇧🇪 BE 07 - xiaohe
-  type: vmess
-  server: 82.152.192.52
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.52
-- name: 🇧🇪 BE 08 - xiaohe
+- name: 🇧🇪 BE 03 - xiaohe
   type: vmess
   server: 82.152.192.118
   port: 1270
@@ -92,6 +37,50 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.118
+- name: 🇧🇪 BE 04 - xiaohe
+  type: vmess
+  server: 82.152.192.94
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.94
+- name: 🇧🇪 BE 05 - xiaohe
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.110
+- name: 🇧🇪 BE 06 - xiaohe
+  type: vmess
+  server: 82.152.192.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.79
+- name: 🇧🇪 BE 07 - xiaohe
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.21
 proxy-groups:
 - name: PROXIES
   type: select
@@ -104,7 +93,6 @@ proxy-groups:
   - 🇧🇪 BE 05 - xiaohe
   - 🇧🇪 BE 06 - xiaohe
   - 🇧🇪 BE 07 - xiaohe
-  - 🇧🇪 BE 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -117,6 +105,5 @@ proxy-groups:
   - 🇧🇪 BE 05 - xiaohe
   - 🇧🇪 BE 06 - xiaohe
   - 🇧🇪 BE 07 - xiaohe
-  - 🇧🇪 BE 08 - xiaohe
 rules:
 - MATCH,PROXIES
