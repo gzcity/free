@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe"
+        "🇬🇷 GR 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,15 +25,17 @@
       "tag": "block"
     },
     {
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe",
+      "tag": "🇬🇷 GR 01 - xiaohe",
       "udp": true,
-      "type": "trojan",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "type": "vmess",
+      "server": "82.47.179.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "server_name": "82.47.179.17",
         "insecure": true
       }
     }

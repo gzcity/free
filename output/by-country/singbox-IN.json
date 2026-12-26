@@ -16,12 +16,7 @@
         "🇮🇳 印度 (India) 02 - xiaohe",
         "🇮🇳 印度 (India) 03 - xiaohe",
         "🇮🇳 印度 (India) 04 - xiaohe",
-        "🇮🇳 印度 (India) 05 - xiaohe",
-        "🇮🇳 印度 (India) 06 - xiaohe",
-        "🇮🇳 印度 (India) 07 - xiaohe",
-        "🇮🇳 印度 (India) 08 - xiaohe",
-        "🇮🇳 印度 (India) 09 - xiaohe",
-        "🇮🇳 印度 (India) 10 - xiaohe"
+        "🇮🇳 印度 (India) 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -37,14 +32,14 @@
       "tag": "🇮🇳 印度 (India) 01 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "95.134.118.8",
-      "port": 1270,
+      "server": "95.134.118.6",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true
       }
     },
@@ -52,8 +47,8 @@
       "tag": "🇮🇳 印度 (India) 02 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "95.134.118.15",
-      "port": 11371,
+      "server": "95.134.118.8",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -66,84 +61,15 @@
     {
       "tag": "🇮🇳 印度 (India) 03 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "95.134.118.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "95.134.118.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇮🇳 印度 (India) 04 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "95.134.118.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇮🇳 印度 (India) 05 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "95.134.118.15",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇮🇳 印度 (India) 06 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "95.134.118.6",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇮🇳 印度 (India) 07 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "95.134.118.6",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇮🇳 印度 (India) 08 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "95.134.118.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇮🇳 印度 (India) 09 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "95.134.118.8",
       "port": 1270,
@@ -152,12 +78,12 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true
       }
     },
     {
-      "tag": "🇮🇳 印度 (India) 10 - xiaohe",
+      "tag": "🇮🇳 印度 (India) 05 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "95.134.118.8",
