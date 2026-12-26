@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 SC 01 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,24 +25,16 @@
       "tag": "block"
     },
     {
-      "tag": "🇸🇨 SC 01 - xiaohe",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "154.211.8.227",
-      "port": 2087,
-      "uuid": "40af9131-d540-448a-bc56-5bba147a1dc3",
-      "flow": "",
+      "type": "trojan",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
       "tls": {
         "enabled": true,
-        "server_name": "proxy-34l.pages.dev",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "proxy-34l.pages.dev"
-        }
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
       }
     }
   ]

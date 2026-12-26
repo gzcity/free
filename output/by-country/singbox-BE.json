@@ -34,36 +34,6 @@
       "tag": "🇧🇪 BE 01 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "82.152.192.38",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇪 BE 02 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "82.152.192.64",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "82.152.192.64",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇪 BE 03 - xiaohe",
-      "udp": true,
-      "type": "vmess",
       "server": "82.152.192.118",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -76,22 +46,7 @@
       }
     },
     {
-      "tag": "🇧🇪 BE 04 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "82.152.192.94",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "82.152.192.94",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇪 BE 05 - xiaohe",
+      "tag": "🇧🇪 BE 02 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "82.152.192.110",
@@ -106,7 +61,22 @@
       }
     },
     {
-      "tag": "🇧🇪 BE 06 - xiaohe",
+      "tag": "🇧🇪 BE 03 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.152.192.94",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "82.152.192.94",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇧🇪 BE 04 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "82.152.192.79",
@@ -117,6 +87,36 @@
       "tls": {
         "enabled": true,
         "server_name": "82.152.192.79",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇧🇪 BE 05 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.152.192.64",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "82.152.192.64",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇧🇪 BE 06 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.152.192.38",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
         "insecure": true
       }
     },

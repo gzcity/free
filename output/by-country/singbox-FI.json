@@ -12,8 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 FI 01 - xiaohe",
-        "🇫🇮 FI 02 - xiaohe"
+        "🇫🇮 FI 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -38,27 +37,6 @@
         "enabled": true,
         "server_name": "",
         "insecure": true
-      }
-    },
-    {
-      "tag": "🇫🇮 FI 02 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "185.178.208.167",
-      "port": 443,
-      "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "trx.tools",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/api/v2/partner-ddg/",
-        "headers": {
-          "Host": "s677777.autokupol.ru"
-        }
       }
     }
   ]
