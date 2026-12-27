@@ -15,7 +15,8 @@
         "🇵🇱 PL 01 - xiaohe",
         "🇵🇱 PL 02 - xiaohe",
         "🇵🇱 PL 03 - xiaohe",
-        "🇵🇱 PL 04 - xiaohe"
+        "🇵🇱 PL 04 - xiaohe",
+        "🇵🇱 PL 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -30,6 +31,15 @@
     {
       "tag": "🇵🇱 PL 01 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "178.95.224.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇵🇱 PL 02 - xiaohe",
+      "udp": true,
       "type": "vmess",
       "server": "178.95.224.8",
       "port": 1270,
@@ -43,16 +53,16 @@
       }
     },
     {
-      "tag": "🇵🇱 PL 02 - xiaohe",
+      "tag": "🇵🇱 PL 03 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "178.95.224.9",
+      "server": "84.20.4.84",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇵🇱 PL 03 - xiaohe",
+      "tag": "🇵🇱 PL 04 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.95.224.6",
@@ -67,10 +77,10 @@
       }
     },
     {
-      "tag": "🇵🇱 PL 04 - xiaohe",
+      "tag": "🇵🇱 PL 05 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "84.20.4.84",
+      "server": "178.95.224.9",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="

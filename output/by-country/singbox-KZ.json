@@ -14,7 +14,8 @@
       "outbounds": [
         "🇰🇿 KZ 01 - xiaohe",
         "🇰🇿 KZ 02 - xiaohe",
-        "🇰🇿 KZ 03 - xiaohe"
+        "🇰🇿 KZ 03 - xiaohe",
+        "🇰🇿 KZ 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -65,6 +66,27 @@
     },
     {
       "tag": "🇰🇿 KZ 03 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "89.44.193.52",
+      "port": 443,
+      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      },
+      "ws": {
+        "path": "/7788/secret",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "🇰🇿 KZ 04 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "89.44.193.52",
