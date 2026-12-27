@@ -28,6 +28,21 @@
     {
       "tag": "🇫🇮 FI 01 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "107.149.35.6",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇮 FI 02 - xiaohe",
+      "udp": true,
       "type": "vless",
       "server": "66.151.34.234",
       "port": 443,
@@ -41,21 +56,6 @@
         "reality": true,
         "public_key": "4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY",
         "short_id": ""
-      }
-    },
-    {
-      "tag": "🇫🇮 FI 02 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "107.149.35.15",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
       }
     }
   ]

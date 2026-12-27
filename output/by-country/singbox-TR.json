@@ -13,7 +13,9 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -45,6 +47,42 @@
     },
     {
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "104.17.148.22",
+      "port": 8443,
+      "uuid": "06f8e342-d637-490e-9cb4-f47e2a53563e",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr63.msi-tech.ir",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "tr63.msi-tech.ir"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "bg.puflino.com",
+      "port": 443,
+      "uuid": "a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "bg.guildharbor.net",
+        "insecure": true,
+        "client_fingerprint": null
+      }
+    },
+    {
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "104.17.148.22",

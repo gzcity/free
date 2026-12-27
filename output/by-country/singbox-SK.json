@@ -12,7 +12,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇰 SK 01 - xiaohe"
+        "🇸🇰 SK 01 - xiaohe",
+        "🇸🇰 SK 02 - xiaohe",
+        "🇸🇰 SK 03 - xiaohe",
+        "🇸🇰 SK 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -28,6 +31,36 @@
       "tag": "🇸🇰 SK 01 - xiaohe",
       "udp": true,
       "type": "vmess",
+      "server": "178.83.150.6",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇰 SK 02 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "217.79.119.67",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇰 SK 03 - xiaohe",
+      "udp": true,
+      "type": "vmess",
       "server": "178.83.150.8",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -37,6 +70,24 @@
         "enabled": true,
         "server_name": "",
         "insecure": true
+      }
+    },
+    {
+      "tag": "🇸🇰 SK 04 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "196.245.153.111",
+      "port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "76574ct.nl8.h1clayd.click",
+        "insecure": true,
+        "client_fingerprint": "chrome",
+        "reality": true,
+        "public_key": "9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc",
+        "short_id": ""
       }
     }
   ]
