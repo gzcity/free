@@ -47,35 +47,20 @@
     {
       "tag": "🇦🇺 澳大利亚 (Australia) 02 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "203.57.51.177",
-      "port": 8443,
-      "uuid": "cc6d1712-d08a-4462-b468-772f3aa772d9",
-      "flow": "",
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "203.57.51.177"
-        }
+      "type": "vmess",
+      "server": "158.173.18.208",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "158.173.18.208",
+        "insecure": true
       }
     },
     {
       "tag": "🇦🇺 澳大利亚 (Australia) 03 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "203.57.51.177",
-      "port": 8443,
-      "uuid": "cc6d1712-d08a-4462-b468-772f3aa772d9",
-      "flow": "",
-      "ws": {
-        "path": "/",
-        "headers": {
-          "Host": "203.57.51.177"
-        }
-      }
-    },
-    {
-      "tag": "🇦🇺 澳大利亚 (Australia) 04 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "158.173.18.8",
@@ -85,9 +70,18 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "158.173.18.8",
         "insecure": true
       }
+    },
+    {
+      "tag": "🇦🇺 澳大利亚 (Australia) 04 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "158.173.18.209",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇦🇺 澳大利亚 (Australia) 05 - xiaohe",
@@ -101,8 +95,38 @@
     {
       "tag": "🇦🇺 澳大利亚 (Australia) 06 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "158.173.18.208",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇦🇺 澳大利亚 (Australia) 07 - xiaohe",
+      "udp": true,
       "type": "vless",
-      "server": "quasarzone.com",
+      "server": "203.57.51.177",
+      "port": 8443,
+      "uuid": "cc6d1712-d08a-4462-b468-772f3aa772d9",
+      "flow": "",
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "203.57.51.177"
+        }
+      }
+    },
+    {
+      "tag": "🇦🇺 澳大利亚 (Australia) 08 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "xx.jimobenpao.com",
       "port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "flow": "",
@@ -120,7 +144,7 @@
       }
     },
     {
-      "tag": "🇦🇺 澳大利亚 (Australia) 07 - xiaohe",
+      "tag": "🇦🇺 澳大利亚 (Australia) 09 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "158.173.18.208",
@@ -135,7 +159,7 @@
       }
     },
     {
-      "tag": "🇦🇺 澳大利亚 (Australia) 08 - xiaohe",
+      "tag": "🇦🇺 澳大利亚 (Australia) 10 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "203.57.51.177",
@@ -148,24 +172,6 @@
           "Host": "203.57.51.177"
         }
       }
-    },
-    {
-      "tag": "🇦🇺 澳大利亚 (Australia) 09 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "158.173.18.209",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇦🇺 澳大利亚 (Australia) 10 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "158.173.18.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "tag": "🇦🇺 澳大利亚 (Australia) 11 - xiaohe",
@@ -185,16 +191,16 @@
     {
       "tag": "🇦🇺 澳大利亚 (Australia) 12 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "158.173.18.208",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
+      "type": "vless",
+      "server": "203.57.51.177",
+      "port": 8443,
+      "uuid": "cc6d1712-d08a-4462-b468-772f3aa772d9",
+      "flow": "",
+      "ws": {
+        "path": "/",
+        "headers": {
+          "Host": "203.57.51.177"
+        }
       }
     }
   ]

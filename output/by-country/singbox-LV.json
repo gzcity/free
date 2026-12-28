@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 - xiaohe"
+        "🇱🇻 LV 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,19 +25,13 @@
       "tag": "block"
     },
     {
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 - xiaohe",
+      "tag": "🇱🇻 LV 01 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "156.245.236.104",
-      "port": 59317,
-      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
-      "flow": "",
-      "ws": {
-        "path": "/adac6223",
-        "headers": {
-          "Host": "156.245.236.104"
-        }
-      }
+      "type": "shadowsocks",
+      "server": "188.130.154.46",
+      "port": 7341,
+      "method": "chacha20-ietf-poly1305",
+      "password": "lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_"
     }
   ]
 }
