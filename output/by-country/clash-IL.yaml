@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇱 IL 01 - xiaohe
-  type: vmess
-  server: 169.150.248.97
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 79.176.255.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇱 IL 02 - xiaohe
   type: vless
   server: 193.148.253.75
@@ -29,12 +25,19 @@ proxies:
   client-fingerprint: chrome
 - name: 🇮🇱 IL 03 - xiaohe
   type: ss
-  server: 79.176.255.9
+  server: 79.176.255.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇱 IL 04 - xiaohe
+  type: ss
+  server: 169.150.248.97
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇱 IL 05 - xiaohe
   type: vless
   server: 82.24.154.22
   port: 443
@@ -46,7 +49,7 @@ proxies:
     public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
   servername: f3b21at.de23.hopnode.icu
   client-fingerprint: firefox
-- name: 🇮🇱 IL 05 - xiaohe
+- name: 🇮🇱 IL 06 - xiaohe
   type: vmess
   server: 79.176.255.15
   port: 11371
@@ -57,20 +60,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 79.176.255.15
-- name: 🇮🇱 IL 06 - xiaohe
-  type: ss
-  server: 79.176.255.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇮🇱 IL 07 - xiaohe
-  type: ss
+  type: vmess
   server: 169.150.248.97
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇱 IL 08 - xiaohe
+  type: vless
+  server: 193.148.253.75
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
+  servername: f0d7aft.nl13.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,6 +95,7 @@ proxy-groups:
   - 🇮🇱 IL 05 - xiaohe
   - 🇮🇱 IL 06 - xiaohe
   - 🇮🇱 IL 07 - xiaohe
+  - 🇮🇱 IL 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -95,5 +108,6 @@ proxy-groups:
   - 🇮🇱 IL 05 - xiaohe
   - 🇮🇱 IL 06 - xiaohe
   - 🇮🇱 IL 07 - xiaohe
+  - 🇮🇱 IL 08 - xiaohe
 rules:
 - MATCH,PROXIES

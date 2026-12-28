@@ -13,7 +13,9 @@
       "tag": "auto",
       "outbounds": [
         "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -29,8 +31,8 @@
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "87.83.235.8",
-      "port": 1270,
+      "server": "87.83.235.6",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -53,6 +55,37 @@
         "enabled": true,
         "server_name": "87.83.235.17",
         "insecure": true
+      }
+    },
+    {
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "202.85.53.7",
+      "port": 48826,
+      "uuid": "c190fa36-269d-4de8-9a34-79125242f061",
+      "flow": "",
+      "ws": {
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "202.85.53.7"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "103.225.22.54",
+      "port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "alterId": 0,
+      "security": "auto",
+      "ws": {
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
       }
     }
   ]

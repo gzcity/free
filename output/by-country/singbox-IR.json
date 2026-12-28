@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 LV 01 - xiaohe"
+        "🇮🇷 IR 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,13 +25,19 @@
       "tag": "block"
     },
     {
-      "tag": "🇱🇻 LV 01 - xiaohe",
+      "tag": "🇮🇷 IR 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "188.130.154.46",
-      "port": 7341,
-      "method": "chacha20-ietf-poly1305",
-      "password": "lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_"
+      "type": "vless",
+      "server": "v5p.sabermusic.ir",
+      "port": 443,
+      "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "v5p.sabermusic.ir",
+        "insecure": true,
+        "client_fingerprint": null
+      }
     }
   ]
 }
