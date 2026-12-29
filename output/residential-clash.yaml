@@ -4,7 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+- name: 🇮🇩 ID 01 (家宽) - xiaohe
+  type: vmess
+  server: 87.229.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   type: vmess
   server: 87.83.235.8
   port: 1270
@@ -15,18 +26,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 02 (家宽) - xiaohe
+- name: 🇮🇩 ID 03 (家宽) - xiaohe
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
+  servername: ''
+- name: 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
   type: vless
   server: 2.27.243.120
   port: 443
@@ -35,7 +46,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
   type: vmess
   server: 103.225.22.54
   port: 56780
@@ -50,26 +61,7 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇮🇩 ID 05 (家宽) - xiaohe
-  type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
-  type: trojan
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  udp: true
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 07 (家宽) - xiaohe
+- name: 🇯🇵 日本 (Japan) 06 (家宽) - xiaohe
   type: vmess
   server: 126.25.69.241
   port: 2082
@@ -84,6 +76,14 @@ proxies:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
     headers:
       Host: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe
+  type: trojan
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  udp: true
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe
   type: vmess
   server: 87.83.235.17
@@ -95,31 +95,43 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.83.235.17
+- name: 🇹🇷 土耳其 (Turkey) 09 (家宽) - xiaohe
+  type: vmess
+  server: 185.255.94.206
+  port: 64208
+  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  - 🇮🇩 ID 02 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
-  - 🇮🇩 ID 05 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
-  - 🇯🇵 日本 (Japan) 07 (家宽) - xiaohe
+  - 🇮🇩 ID 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇮🇩 ID 03 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
+  - 🇯🇵 日本 (Japan) 06 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 09 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  - 🇮🇩 ID 02 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
-  - 🇮🇩 ID 05 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
-  - 🇯🇵 日本 (Japan) 07 (家宽) - xiaohe
+  - 🇮🇩 ID 01 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇮🇩 ID 03 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
+  - 🇯🇵 日本 (Japan) 06 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 09 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

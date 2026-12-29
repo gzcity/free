@@ -4,31 +4,27 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇮 SI 01 - xiaohe
-  type: vless
-  server: 157.90.163.56
-  port: 443
-  uuid: fc66f21f-419c-41ff-8753-2c4c96a29dfd
+- name: 🇹🇷 土耳其 (Turkey) 01 (家宽) - xiaohe
+  type: vmess
+  server: 185.255.94.206
+  port: 64208
+  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: nam.node-37.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: nam.node-37.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇮 SI 01 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇮 SI 01 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

@@ -12,7 +12,8 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 02 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -27,20 +28,27 @@
     {
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "b555a3t.de17.dunmore.icu",
-      "port": 443,
-      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-      "flow": "",
+      "type": "vmess",
+      "server": "154.53.164.187",
+      "port": 5117,
+      "uuid": "4f7db265-b3df-4eee-982e-4d3e16afbb21",
+      "alterId": 0,
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "b555a3t.de17.dunmore.icu",
-        "insecure": true,
-        "client_fingerprint": "chrome",
-        "reality": true,
-        "public_key": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA",
-        "short_id": ""
+        "server_name": "",
+        "insecure": true
       }
+    },
+    {
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "185.255.94.206",
+      "port": 64208,
+      "uuid": "73b02ddf-75c5-4692-86b0-3255375bd938",
+      "alterId": 0,
+      "security": "auto"
     }
   ]
 }
