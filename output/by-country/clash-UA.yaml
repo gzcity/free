@@ -5,16 +5,9 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - xiaohe
-  type: ss
-  server: 91.124.168.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 02 - xiaohe
   type: vmess
-  server: 91.124.168.15
-  port: 11371
+  server: 91.124.168.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -22,6 +15,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇺🇦 UA 02 - xiaohe
+  type: ss
+  server: 91.124.168.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇺🇦 UA 03 - xiaohe
   type: vmess
   server: 91.124.168.15
@@ -35,8 +35,8 @@ proxies:
   servername: ''
 - name: 🇺🇦 UA 04 - xiaohe
   type: vmess
-  server: 91.124.168.6
-  port: 11371
+  server: 91.124.168.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -46,8 +46,8 @@ proxies:
   servername: ''
 - name: 🇺🇦 UA 05 - xiaohe
   type: vmess
-  server: 91.124.168.8
-  port: 1270
+  server: 91.124.168.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -67,20 +67,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇺🇦 UA 07 - xiaohe
-  type: ss
-  server: 194.38.23.137
-  port: 51348
-  cipher: chacha20-ietf-poly1305
-  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
-  udp: true
-- name: 🇺🇦 UA 08 - xiaohe
-  type: ss
-  server: 91.124.168.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 09 - xiaohe
   type: vmess
   server: 91.124.168.15
   port: 11371
@@ -91,7 +77,36 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇺🇦 UA 08 - xiaohe
+  type: vmess
+  server: 91.124.168.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇺🇦 UA 09 - xiaohe
+  type: vmess
+  server: 91.124.168.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇺🇦 UA 10 - xiaohe
+  type: ss
+  server: 194.38.23.137
+  port: 51348
+  cipher: chacha20-ietf-poly1305
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+  udp: true
+- name: 🇺🇦 UA 11 - xiaohe
   type: vmess
   server: 178.94.237.8
   port: 1270
@@ -102,13 +117,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.94.237.8
-- name: 🇺🇦 UA 11 - xiaohe
-  type: ss
-  server: 91.124.168.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇺🇦 UA 12 - xiaohe
   type: vmess
   server: 91.124.168.15
@@ -121,6 +129,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇺🇦 UA 13 - xiaohe
+  type: ss
+  server: 91.124.168.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 14 - xiaohe
   type: vmess
   server: 91.124.168.15
   port: 11371
@@ -131,28 +146,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇺🇦 UA 14 - xiaohe
-  type: vmess
-  server: 91.124.168.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇺🇦 UA 15 - xiaohe
-  type: vmess
-  server: 91.124.168.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 91.124.168.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select

@@ -36,66 +36,6 @@
       "tag": "🇧🇪 BE 01 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "82.152.192.110",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "82.152.192.110",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇪 BE 02 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "82.152.192.92",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "82.152.192.92",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇪 BE 03 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "82.152.192.21",
-      "port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "82.152.192.21",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇪 BE 04 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "82.152.192.118",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "82.152.192.118",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇧🇪 BE 05 - xiaohe",
-      "udp": true,
-      "type": "vmess",
       "server": "82.152.192.64",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -108,7 +48,22 @@
       }
     },
     {
-      "tag": "🇧🇪 BE 06 - xiaohe",
+      "tag": "🇧🇪 BE 02 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.152.192.110",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "82.152.192.110",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇧🇪 BE 03 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "82.152.192.66",
@@ -123,13 +78,58 @@
       }
     },
     {
-      "tag": "🇧🇪 BE 07 - xiaohe",
+      "tag": "🇧🇪 BE 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.152.192.38",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇧🇪 BE 05 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.152.192.21",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "82.152.192.21",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇧🇪 BE 06 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
       "server": "82.152.192.39",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇧🇪 BE 07 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "82.152.192.92",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "82.152.192.92",
+        "insecure": true
+      }
     },
     {
       "tag": "🇧🇪 BE 08 - xiaohe",
@@ -150,14 +150,14 @@
       "tag": "🇧🇪 BE 09 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "82.152.192.38",
+      "server": "82.152.192.118",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "82.152.192.118",
         "insecure": true
       }
     }
