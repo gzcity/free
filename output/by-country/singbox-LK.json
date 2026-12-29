@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇾 CY 01 - xiaohe"
+        "🇱🇰 LK 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,13 +25,19 @@
       "tag": "block"
     },
     {
-      "tag": "🇨🇾 CY 01 - xiaohe",
+      "tag": "🇱🇰 LK 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "2.56.179.86",
-      "port": 1080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "UtWhjh720Kl0Lsi5C8Y6qa65WZI5I4sW"
+      "type": "vmess",
+      "server": "158.173.246.98",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
     }
   ]
 }

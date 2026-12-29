@@ -19,7 +19,9 @@
         "🇨🇿 CZ 05 - xiaohe",
         "🇨🇿 CZ 06 - xiaohe",
         "🇨🇿 CZ 07 - xiaohe",
-        "🇨🇿 CZ 08 - xiaohe"
+        "🇨🇿 CZ 08 - xiaohe",
+        "🇨🇿 CZ 09 - xiaohe",
+        "🇨🇿 CZ 10 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -65,43 +67,37 @@
       "tag": "🇨🇿 CZ 03 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "95.129.236.176",
-      "port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "server": "arubcheck2.footballfantasyforum.com",
+      "port": 8443,
+      "uuid": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.playremote.stream",
+        "server_name": "arubcheck2.footballfantasyforum.com",
         "insecure": true,
         "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.playremote.stream"
-        }
       }
     },
     {
       "tag": "🇨🇿 CZ 04 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "91.146.124.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
+      "type": "vless",
+      "server": "arubcheck2.footballfantasyforum.com",
+      "port": 8443,
+      "uuid": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "91.146.124.8",
-        "insecure": true
+        "server_name": "arubcheck2.footballfantasyforum.com",
+        "insecure": true,
+        "client_fingerprint": null
       }
     },
     {
       "tag": "🇨🇿 CZ 05 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "cdn.dobrotogether.fun",
+      "server": "91.215.42.128",
       "port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "flow": "",
@@ -130,6 +126,21 @@
     {
       "tag": "🇨🇿 CZ 07 - xiaohe",
       "udp": true,
+      "type": "vmess",
+      "server": "91.146.124.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "91.146.124.8",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 08 - xiaohe",
+      "udp": true,
       "type": "vless",
       "server": "91.215.42.128",
       "port": 443,
@@ -149,7 +160,28 @@
       }
     },
     {
-      "tag": "🇨🇿 CZ 08 - xiaohe",
+      "tag": "🇨🇿 CZ 09 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "95.129.236.176",
+      "port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.playremote.stream",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.playremote.stream"
+        }
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 10 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "81.2.237.88",

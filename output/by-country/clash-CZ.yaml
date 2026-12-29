@@ -24,32 +24,25 @@ proxies:
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 03 - xiaohe
   type: vless
-  server: 95.129.236.176
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn.playremote.stream
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
+  servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 04 - xiaohe
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 91.146.124.8
+  servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 05 - xiaohe
   type: vless
-  server: cdn.dobrotogether.fun
+  server: 91.215.42.128
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
@@ -69,6 +62,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇿 CZ 07 - xiaohe
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.146.124.8
+- name: 🇨🇿 CZ 08 - xiaohe
   type: vless
   server: 91.215.42.128
   port: 443
@@ -82,7 +86,21 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇨🇿 CZ 08 - xiaohe
+- name: 🇨🇿 CZ 09 - xiaohe
+  type: vless
+  server: 95.129.236.176
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.playremote.stream
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- name: 🇨🇿 CZ 10 - xiaohe
   type: vless
   server: 81.2.237.88
   port: 8443
@@ -104,6 +122,8 @@ proxy-groups:
   - 🇨🇿 CZ 06 - xiaohe
   - 🇨🇿 CZ 07 - xiaohe
   - 🇨🇿 CZ 08 - xiaohe
+  - 🇨🇿 CZ 09 - xiaohe
+  - 🇨🇿 CZ 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -117,5 +137,7 @@ proxy-groups:
   - 🇨🇿 CZ 06 - xiaohe
   - 🇨🇿 CZ 07 - xiaohe
   - 🇨🇿 CZ 08 - xiaohe
+  - 🇨🇿 CZ 09 - xiaohe
+  - 🇨🇿 CZ 10 - xiaohe
 rules:
 - MATCH,PROXIES
