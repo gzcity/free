@@ -19,7 +19,8 @@
         "🇦🇺 澳大利亚 (Australia) 05 - xiaohe",
         "🇦🇺 澳大利亚 (Australia) 06 - xiaohe",
         "🇦🇺 澳大利亚 (Australia) 07 - xiaohe",
-        "🇦🇺 澳大利亚 (Australia) 08 - xiaohe"
+        "🇦🇺 澳大利亚 (Australia) 08 - xiaohe",
+        "🇦🇺 澳大利亚 (Australia) 09 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -51,18 +52,24 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true
       }
     },
     {
       "tag": "🇦🇺 澳大利亚 (Australia) 03 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "158.173.18.209",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "server": "158.173.18.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
     },
     {
       "tag": "🇦🇺 澳大利亚 (Australia) 04 - xiaohe",
@@ -75,7 +82,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -106,23 +113,32 @@
     {
       "tag": "🇦🇺 澳大利亚 (Australia) 07 - xiaohe",
       "udp": true,
+      "type": "shadowsocks",
+      "server": "158.173.18.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇦🇺 澳大利亚 (Australia) 08 - xiaohe",
+      "udp": true,
       "type": "vmess",
-      "server": "158.173.18.8",
+      "server": "158.173.18.208",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
     {
-      "tag": "🇦🇺 澳大利亚 (Australia) 08 - xiaohe",
+      "tag": "🇦🇺 澳大利亚 (Australia) 09 - xiaohe",
       "udp": true,
       "type": "shadowsocks",
-      "server": "158.173.18.9",
+      "server": "158.173.18.209",
       "port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="

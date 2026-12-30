@@ -16,7 +16,8 @@
         "🇵🇱 PL 02 - xiaohe",
         "🇵🇱 PL 03 - xiaohe",
         "🇵🇱 PL 04 - xiaohe",
-        "🇵🇱 PL 05 - xiaohe"
+        "🇵🇱 PL 05 - xiaohe",
+        "🇵🇱 PL 06 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -31,24 +32,6 @@
     {
       "tag": "🇵🇱 PL 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "84.20.4.84",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇵🇱 PL 02 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "178.95.224.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇵🇱 PL 03 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "178.95.224.6",
       "port": 11371,
@@ -62,7 +45,7 @@
       }
     },
     {
-      "tag": "🇵🇱 PL 04 - xiaohe",
+      "tag": "🇵🇱 PL 02 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "178.95.224.8",
@@ -77,7 +60,7 @@
       }
     },
     {
-      "tag": "🇵🇱 PL 05 - xiaohe",
+      "tag": "🇵🇱 PL 03 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "80.47.13.5",
@@ -95,6 +78,39 @@
         "headers": {
           "Host": "pl01.importmsk.org"
         }
+      }
+    },
+    {
+      "tag": "🇵🇱 PL 04 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "178.95.224.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇵🇱 PL 05 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "84.20.4.84",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇵🇱 PL 06 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "178.95.224.15",
+      "port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
       }
     }
   ]
