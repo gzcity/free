@@ -39,7 +39,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "None",
         "insecure": true
       }
     },
@@ -54,7 +54,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "31.77.118.17",
+        "server_name": "",
         "insecure": true
       }
     },
@@ -62,14 +62,14 @@
       "tag": "🇩🇰 DK 03 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "31.77.118.6",
-      "port": 11371,
+      "server": "31.77.118.17",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "None",
+        "server_name": "31.77.118.17",
         "insecure": true
       }
     },
@@ -77,8 +77,8 @@
       "tag": "🇩🇰 DK 04 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "31.77.118.17",
-      "port": 1270,
+      "server": "31.77.118.6",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",

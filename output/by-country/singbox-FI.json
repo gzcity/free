@@ -31,21 +31,6 @@
       "tag": "🇫🇮 FI 01 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "107.149.35.17",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇫🇮 FI 02 - xiaohe",
-      "udp": true,
-      "type": "vmess",
       "server": "107.149.35.6",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -55,6 +40,21 @@
         "enabled": true,
         "server_name": "",
         "insecure": true
+      }
+    },
+    {
+      "tag": "🇫🇮 FI 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "s.vnexjet.ir",
+      "port": 9443,
+      "uuid": "VnexVpn",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "s.vnexjet.ir",
+        "insecure": true,
+        "client_fingerprint": null
       }
     },
     {
@@ -75,16 +75,16 @@
     {
       "tag": "🇫🇮 FI 04 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "s.vnexjet.ir",
-      "port": 9443,
-      "uuid": "VnexVpn",
-      "flow": "",
+      "type": "vmess",
+      "server": "107.149.35.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "s.vnexjet.ir",
-        "insecure": true,
-        "client_fingerprint": null
+        "server_name": "None",
+        "insecure": true
       }
     }
   ]

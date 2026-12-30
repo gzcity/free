@@ -40,27 +40,6 @@
       "tag": "🇨🇿 CZ 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "cdn.dobrotogether.fun",
-      "port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.dobrotogether.fun"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇿 CZ 02 - xiaohe",
-      "udp": true,
-      "type": "vless",
       "server": "arubcheck2.footballfantasyforum.com",
       "port": 8443,
       "uuid": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
@@ -73,43 +52,7 @@
       }
     },
     {
-      "tag": "🇨🇿 CZ 03 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "81.2.237.88",
-      "port": 8443,
-      "uuid": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "arubcheck2.footballfantasyforum.com",
-        "insecure": true,
-        "client_fingerprint": null
-      }
-    },
-    {
-      "tag": "🇨🇿 CZ 04 - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "cdn.playremote.stream",
-      "port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.playremote.stream",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇿 CZ 05 - xiaohe",
+      "tag": "🇨🇿 CZ 02 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "91.215.42.128",
@@ -130,7 +73,7 @@
       }
     },
     {
-      "tag": "🇨🇿 CZ 06 - xiaohe",
+      "tag": "🇨🇿 CZ 03 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "arubcheck2.footballfantasyforum.com",
@@ -145,7 +88,37 @@
       }
     },
     {
-      "tag": "🇨🇿 CZ 07 - xiaohe",
+      "tag": "🇨🇿 CZ 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "91.146.124.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "91.146.124.8",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 05 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "81.2.237.88",
+      "port": 8443,
+      "uuid": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "arubcheck2.footballfantasyforum.com",
+        "insecure": true,
+        "client_fingerprint": null
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 06 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "91.146.124.8",
@@ -160,7 +133,7 @@
       }
     },
     {
-      "tag": "🇨🇿 CZ 08 - xiaohe",
+      "tag": "🇨🇿 CZ 07 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "95.129.236.176",
@@ -181,6 +154,21 @@
       }
     },
     {
+      "tag": "🇨🇿 CZ 08 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "81.2.237.88",
+      "port": 8443,
+      "uuid": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "arubcheck2.footballfantasyforum.com",
+        "insecure": true,
+        "client_fingerprint": null
+      }
+    },
+    {
       "tag": "🇨🇿 CZ 09 - xiaohe",
       "udp": true,
       "type": "vmess",
@@ -198,21 +186,6 @@
     {
       "tag": "🇨🇿 CZ 10 - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "91.146.124.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "91.146.124.8",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇿 CZ 11 - xiaohe",
-      "udp": true,
       "type": "shadowsocks",
       "server": "152.233.16.130",
       "port": 19999,
@@ -220,7 +193,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇨🇿 CZ 12 - xiaohe",
+      "tag": "🇨🇿 CZ 11 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "81.2.237.88",
@@ -232,6 +205,27 @@
         "server_name": "arubcheck2.footballfantasyforum.com",
         "insecure": true,
         "client_fingerprint": null
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 12 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "91.215.42.128",
+      "port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.dobrotogether.fun",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.dobrotogether.fun"
+        }
       }
     },
     {
