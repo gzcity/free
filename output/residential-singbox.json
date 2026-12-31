@@ -13,13 +13,13 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇩 ID 01 (家宽) - xiaohe",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
-        "🇮🇩 ID 03 (家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 04 (家宽) - xiaohe",
-        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe",
+        "🇮🇩 ID 02 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
+        "🇯🇵 日本 (Japan) 05 (家宽) - xiaohe",
         "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe",
-        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe",
-        "🇺🇸 美国 (United States) 08 (家宽) - xiaohe"
+        "🇱🇺 LU 07 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -35,6 +35,21 @@
       "tag": "🇮🇩 ID 01 (家宽) - xiaohe",
       "udp": true,
       "type": "vmess",
+      "server": "87.229.48.17",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇮🇩 ID 02 (家宽) - xiaohe",
+      "udp": true,
+      "type": "vmess",
       "server": "87.229.48.8",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -47,25 +62,25 @@
       }
     },
     {
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "87.83.235.17",
-      "port": 1270,
+      "server": "87.83.235.15",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "87.83.235.17",
+        "server_name": "None",
         "insecure": true
       }
     },
     {
-      "tag": "🇮🇩 ID 03 (家宽) - xiaohe",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "87.229.48.15",
+      "server": "87.83.235.6",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -77,7 +92,7 @@
       }
     },
     {
-      "tag": "🇯🇵 日本 (Japan) 04 (家宽) - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 05 (家宽) - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "126.25.69.241",
@@ -93,7 +108,7 @@
       }
     },
     {
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "202.85.53.7",
@@ -108,22 +123,16 @@
       }
     },
     {
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe",
+      "tag": "🇱🇺 LU 07 (家宽) - xiaohe",
       "udp": true,
-      "type": "vmess",
-      "server": "87.83.235.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "server": "92.223.88.176",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "103.225.22.54",
@@ -136,21 +145,6 @@
         "headers": {
           "Host": "www.bing.com"
         }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 (United States) 08 (家宽) - xiaohe",
-      "udp": true,
-      "type": "vless",
-      "server": "2.27.243.120",
-      "port": 443,
-      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "germanyhetz.onlineblog.ir",
-        "insecure": true,
-        "client_fingerprint": null
       }
     }
   ]
