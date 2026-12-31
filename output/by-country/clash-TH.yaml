@@ -4,11 +4,11 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
+- name: 🇹🇭 TH 01 - xiaohe
   type: vmess
-  server: 126.25.69.241
-  port: 2082
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  server: 8.213.195.38
+  port: 31674
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
   alterId: 0
   cipher: auto
   udp: true
@@ -16,20 +16,20 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    path: /111
     headers:
-      Host: ''
+      Host: None
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
+  - 🇹🇭 TH 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
+  - 🇹🇭 TH 01 - xiaohe
 rules:
 - MATCH,PROXIES
