@@ -30,18 +30,9 @@
     {
       "tag": "🇨🇴 CO 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "78.105.114.18",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇨🇴 CO 02 - xiaohe",
-      "udp": true,
       "type": "vmess",
-      "server": "78.105.114.8",
-      "port": 1270,
+      "server": "78.105.114.15",
+      "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",
@@ -52,11 +43,20 @@
       }
     },
     {
+      "tag": "🇨🇴 CO 02 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "78.105.114.18",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "tag": "🇨🇴 CO 03 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "78.105.114.15",
-      "port": 11371,
+      "server": "78.105.114.8",
+      "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "security": "auto",

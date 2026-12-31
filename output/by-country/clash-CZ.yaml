@@ -6,34 +6,6 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - xiaohe
   type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇨🇿 CZ 02 - xiaohe
-  type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇨🇿 CZ 03 - xiaohe
-  type: vless
   server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -46,6 +18,27 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
+- name: 🇨🇿 CZ 02 - xiaohe
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇿 CZ 03 - xiaohe
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 - name: 🇨🇿 CZ 04 - xiaohe
   type: vless
   server: cdn.dobrotogether.fun
@@ -70,7 +63,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇨🇿 CZ 06 - xiaohe
   type: vmess
   server: 91.146.124.8
@@ -81,14 +74,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇨🇿 CZ 07 - xiaohe
-  type: ss
-  server: 152.233.16.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: PROXIES
   type: select
