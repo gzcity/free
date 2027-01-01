@@ -12,31 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇿 CZ 02 - xiaohe
-  type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇨🇿 CZ 03 - xiaohe
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇿 CZ 04 - xiaohe
   type: vmess
   server: 91.146.124.8
   port: 1270
@@ -47,7 +22,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 91.146.124.8
-- name: 🇨🇿 CZ 05 - xiaohe
+- name: 🇨🇿 CZ 03 - xiaohe
   type: vless
   server: 91.215.42.128
   port: 443
@@ -61,7 +36,21 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇨🇿 CZ 06 - xiaohe
+- name: 🇨🇿 CZ 04 - xiaohe
+  type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: 🇨🇿 CZ 05 - xiaohe
   type: vless
   server: 95.129.236.176
   port: 443
@@ -75,6 +64,17 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
+- name: 🇨🇿 CZ 06 - xiaohe
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select

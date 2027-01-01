@@ -41,42 +41,6 @@
     {
       "tag": "🇨🇿 CZ 02 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "91.215.42.128",
-      "port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
-        "insecure": true,
-        "client_fingerprint": null
-      },
-      "ws": {
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.dobrotogether.fun"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇿 CZ 03 - xiaohe",
-      "udp": true,
-      "type": "vmess",
-      "server": "91.146.124.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇨🇿 CZ 04 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "91.146.124.8",
       "port": 1270,
@@ -90,7 +54,7 @@
       }
     },
     {
-      "tag": "🇨🇿 CZ 05 - xiaohe",
+      "tag": "🇨🇿 CZ 03 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "91.215.42.128",
@@ -111,7 +75,28 @@
       }
     },
     {
-      "tag": "🇨🇿 CZ 06 - xiaohe",
+      "tag": "🇨🇿 CZ 04 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "91.215.42.128",
+      "port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.dobrotogether.fun",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.dobrotogether.fun"
+        }
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 05 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "95.129.236.176",
@@ -129,6 +114,21 @@
         "headers": {
           "Host": "cdn.playremote.stream"
         }
+      }
+    },
+    {
+      "tag": "🇨🇿 CZ 06 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "91.146.124.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true
       }
     }
   ]

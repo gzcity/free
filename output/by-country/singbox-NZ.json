@@ -31,15 +31,6 @@
     {
       "tag": "🇳🇿 NZ 01 - xiaohe",
       "udp": true,
-      "type": "shadowsocks",
-      "server": "151.241.36.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇳🇿 NZ 02 - xiaohe",
-      "udp": true,
       "type": "vmess",
       "server": "151.241.36.15",
       "port": 11371,
@@ -53,16 +44,7 @@
       }
     },
     {
-      "tag": "🇳🇿 NZ 03 - xiaohe",
-      "udp": true,
-      "type": "shadowsocks",
-      "server": "151.241.36.9",
-      "port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "tag": "🇳🇿 NZ 04 - xiaohe",
+      "tag": "🇳🇿 NZ 02 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "151.241.36.15",
@@ -77,7 +59,7 @@
       }
     },
     {
-      "tag": "🇳🇿 NZ 05 - xiaohe",
+      "tag": "🇳🇿 NZ 03 - xiaohe",
       "udp": true,
       "type": "vmess",
       "server": "151.241.36.6",
@@ -90,6 +72,24 @@
         "server_name": "None",
         "insecure": true
       }
+    },
+    {
+      "tag": "🇳🇿 NZ 04 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "151.241.36.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇳🇿 NZ 05 - xiaohe",
+      "udp": true,
+      "type": "shadowsocks",
+      "server": "151.241.36.9",
+      "port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ]
 }
