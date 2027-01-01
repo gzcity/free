@@ -12,7 +12,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - xiaohe"
+        "🇪🇪 EE 01 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -25,18 +25,24 @@
       "tag": "block"
     },
     {
-      "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
+      "tag": "🇪🇪 EE 01 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "2.27.243.120",
-      "port": 443,
-      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
+      "server": "141.0.187.228",
+      "port": 2083,
+      "uuid": "71b9b927-f2bd-4443-bd61-85518410be69",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "germanyhetz.onlineblog.ir",
+        "server_name": "speedtestmark.com",
         "insecure": true,
         "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/vless-ws",
+        "headers": {
+          "Host": "141.0.187.228"
+        }
       }
     }
   ]
