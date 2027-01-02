@@ -14,7 +14,9 @@
       "outbounds": [
         "🌐 其他地区 (Other) 01 - xiaohe",
         "🌐 其他地区 (Other) 02 - xiaohe",
-        "🌐 其他地区 (Other) 03 - xiaohe"
+        "🌐 其他地区 (Other) 03 - xiaohe",
+        "🌐 其他地区 (Other) 04 - xiaohe",
+        "🌐 其他地区 (Other) 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -29,42 +31,42 @@
     {
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "188.114.96.3",
-      "port": 443,
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
-      "flow": "",
+      "type": "vmess",
+      "server": "172.64.155.209",
+      "port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "alterId": 0,
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "jp3.yohototo.top",
-        "insecure": true,
-        "client_fingerprint": null
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": true
       },
       "ws": {
-        "path": "/tyxyws",
+        "path": "/lMnsZUN4/",
         "headers": {
-          "Host": "jp3.yohototo.top"
+          "Host": "v2ray1.dozapp.xyz"
         }
       }
     },
     {
       "tag": "🌐 其他地区 (Other) 02 - xiaohe",
       "udp": true,
-      "type": "vless",
-      "server": "104.21.46.87",
-      "port": 443,
-      "uuid": "1bcc3093-5dc5-45a1-becc-4bf133cb1267",
-      "flow": "",
+      "type": "vmess",
+      "server": "104.24.0.1",
+      "port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "alterId": 0,
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "lunex.zonexbest.xyz",
-        "insecure": true,
-        "client_fingerprint": null
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": true
       },
       "ws": {
-        "path": "/Lunex",
+        "path": "/lMnsZUN4/",
         "headers": {
-          "Host": "lunex.zonexbest.xyz"
+          "Host": "v2ray1.dozapp.xyz"
         }
       }
     },
@@ -72,7 +74,49 @@
       "tag": "🌐 其他地区 (Other) 03 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "104.18.37.116",
+      "server": "172.64.80.1",
+      "port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": true
+      },
+      "ws": {
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
+      "tag": "🌐 其他地区 (Other) 04 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "104.27.0.1",
+      "port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": true
+      },
+      "ws": {
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
+      "tag": "🌐 其他地区 (Other) 05 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "104.25.0.1",
       "port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
       "alterId": 0,
