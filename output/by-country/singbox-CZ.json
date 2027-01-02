@@ -38,20 +38,20 @@
       "tag": "🇨🇿 CZ 02 - xiaohe",
       "udp": true,
       "type": "vless",
-      "server": "95.129.236.176",
-      "port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "server": "153.76.190.31",
+      "port": 2083,
+      "uuid": "d65fb384-5029-4edf-bdc7-0f5960600e3d",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.playremote.stream",
+        "server_name": "speedtestmark.com",
         "insecure": true,
         "client_fingerprint": null
       },
       "ws": {
-        "path": "/session-ws",
+        "path": "/vless-ws",
         "headers": {
-          "Host": "cdn.playremote.stream"
+          "Host": "153.76.190.31"
         }
       }
     }

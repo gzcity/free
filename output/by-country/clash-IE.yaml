@@ -6,38 +6,6 @@ log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - xiaohe
   type: vless
-  server: 34.255.236.200
-  port: 443
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws23-5f99.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-    headers:
-      Host: 34.255.236.200
-- name: 🇮🇪 IE 02 - xiaohe
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 03 - xiaohe
-  type: vmess
-  server: 185.204.92.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇪 IE 04 - xiaohe
-  type: vless
   server: aws23-5f99.ir-learn.com
   port: 443
   uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
@@ -50,7 +18,80 @@ proxies:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
       Host: aws23-5f99.ir-learn.com
+- name: 🇮🇪 IE 02 - xiaohe
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 03 - xiaohe
+  type: vmess
+  server: 185.204.92.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇪 IE 04 - xiaohe
+  type: vmess
+  server: 185.204.92.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇪 IE 05 - xiaohe
+  type: vmess
+  server: 185.204.92.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇪 IE 06 - xiaohe
+  type: vmess
+  server: 185.204.92.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇪 IE 07 - xiaohe
+  type: vmess
+  server: 185.204.92.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇪 IE 08 - xiaohe
+  type: vmess
+  server: 185.204.92.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇪 IE 09 - xiaohe
   type: vless
   server: 34.255.236.200
   port: 443
@@ -64,29 +105,7 @@ proxies:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
       Host: 34.255.236.200
-- name: 🇮🇪 IE 06 - xiaohe
-  type: vmess
-  server: 185.204.92.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇪 IE 07 - xiaohe
-  type: vmess
-  server: 185.204.92.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇪 IE 08 - xiaohe
+- name: 🇮🇪 IE 10 - xiaohe
   type: vmess
   server: 185.204.92.17
   port: 1270
@@ -97,18 +116,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇪 IE 09 - xiaohe
+- name: 🇮🇪 IE 11 - xiaohe
+  type: ss
+  server: 185.204.92.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 12 - xiaohe
   type: vmess
-  server: 185.204.92.15
-  port: 11371
+  server: 151.245.149.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇪 IE 10 - xiaohe
+  servername: None
+- name: 🇮🇪 IE 13 - xiaohe
   type: vless
   server: 34.255.236.200
   port: 443
@@ -122,58 +148,18 @@ proxies:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
       Host: aws23-5f99.ir-learn.com
-- name: 🇮🇪 IE 11 - xiaohe
-  type: vmess
-  server: 185.204.92.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇪 IE 12 - xiaohe
-  type: vmess
-  server: 151.245.149.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇪 IE 13 - xiaohe
-  type: vmess
-  server: 185.204.92.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇪 IE 14 - xiaohe
   type: vmess
-  server: 185.204.92.17
-  port: 1270
+  server: 185.204.92.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇪 IE 15 - xiaohe
-  type: ss
-  server: 185.204.92.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 16 - xiaohe
   type: vless
   server: 34.255.236.200
   port: 443
@@ -187,6 +173,17 @@ proxies:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
       Host: 34.255.236.200
+- name: 🇮🇪 IE 16 - xiaohe
+  type: vmess
+  server: 185.204.92.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇪 IE 17 - xiaohe
   type: vless
   server: 34.255.236.200
@@ -201,17 +198,6 @@ proxies:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
       Host: aws23-5f99.ir-learn.com
-- name: 🇮🇪 IE 18 - xiaohe
-  type: vmess
-  server: 185.204.92.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -234,7 +220,6 @@ proxy-groups:
   - 🇮🇪 IE 15 - xiaohe
   - 🇮🇪 IE 16 - xiaohe
   - 🇮🇪 IE 17 - xiaohe
-  - 🇮🇪 IE 18 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -257,6 +242,5 @@ proxy-groups:
   - 🇮🇪 IE 15 - xiaohe
   - 🇮🇪 IE 16 - xiaohe
   - 🇮🇪 IE 17 - xiaohe
-  - 🇮🇪 IE 18 - xiaohe
 rules:
 - MATCH,PROXIES

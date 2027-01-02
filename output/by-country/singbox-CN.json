@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇨🇳 CN 01 - xiaohe"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    },
+    {
+      "tag": "🇨🇳 CN 01 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "120.55.99.53",
+      "port": 5600,
+      "uuid": "7618daa4-08c3-4b40-a581-c9a9457be263",
+      "flow": ""
+    }
+  ]
+}

@@ -12,7 +12,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 EE 01 - xiaohe"
+        "🇪🇪 EE 01 - xiaohe",
+        "🇪🇪 EE 02 - xiaohe",
+        "🇪🇪 EE 03 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
@@ -26,6 +28,48 @@
     },
     {
       "tag": "🇪🇪 EE 01 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "141.0.187.228",
+      "port": 2083,
+      "uuid": "71b9b927-f2bd-4443-bd61-85518410be69",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "speedtestmark.com",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/vless-ws",
+        "headers": {
+          "Host": "141.0.187.228"
+        }
+      }
+    },
+    {
+      "tag": "🇪🇪 EE 02 - xiaohe",
+      "udp": true,
+      "type": "vless",
+      "server": "141.0.187.228",
+      "port": 2083,
+      "uuid": "71b9b927-f2bd-4443-bd61-85518410be69",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "speedtestmark.com",
+        "insecure": true,
+        "client_fingerprint": null
+      },
+      "ws": {
+        "path": "/vless-ws",
+        "headers": {
+          "Host": "141.0.187.228"
+        }
+      }
+    },
+    {
+      "tag": "🇪🇪 EE 03 - xiaohe",
       "udp": true,
       "type": "vless",
       "server": "141.0.187.228",

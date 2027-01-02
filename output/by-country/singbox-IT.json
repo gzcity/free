@@ -35,7 +35,7 @@
       "tag": "🇮🇹 意大利 (Italy) 01 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "185.164.175.151",
+      "server": "185.164.175.78",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -50,7 +50,7 @@
       "tag": "🇮🇹 意大利 (Italy) 02 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "185.164.175.133",
+      "server": "185.164.175.151",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -65,7 +65,7 @@
       "tag": "🇮🇹 意大利 (Italy) 03 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "185.164.175.78",
+      "server": "185.164.175.133",
       "port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -113,21 +113,6 @@
       "tag": "🇮🇹 意大利 (Italy) 07 - xiaohe",
       "udp": true,
       "type": "vmess",
-      "server": "81.22.36.8",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true
-      }
-    },
-    {
-      "tag": "🇮🇹 意大利 (Italy) 08 - xiaohe",
-      "udp": true,
-      "type": "vmess",
       "server": "185.164.175.153",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -136,6 +121,21 @@
       "tls": {
         "enabled": true,
         "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇮🇹 意大利 (Italy) 08 - xiaohe",
+      "udp": true,
+      "type": "vmess",
+      "server": "81.22.36.8",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
         "insecure": true
       }
     }
